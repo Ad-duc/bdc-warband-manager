@@ -21,7 +21,7 @@ Cette section contient toutes les règles pour recruter une bande (*warband*) de
 
 ## Origines (*Origins*)
 
-Avant d'engager le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) impose un Chef (*Leader*) et donne un repaire (*stronghold*) différents. Vous trouverez les repaires (*stronghold*) à la page suivante.
+Avant de recruter le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) impose un Chef (*Leader*) et donne un repaire (*stronghold*) différents. Vous trouverez les repaires (*stronghold*) à la page suivante.
 
 ### Épées à louer (*Swords for Hire*)
 
@@ -121,7 +121,7 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 
 > Vous aménagez une petite cour pour loger et dresser les chiens de la bande (*warband*). Avec des enclos solides et un endroit où se dépenser, les bêtes sont tenues prêtes pour la chasse.
 
-**Chien élevé (*Raised Canine*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), vous pouvez lancer un dé. Sur 5+, vous pouvez recruter (*recruit*) 1 Chien de chasse (*Hunting Dog*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*).
+**Chien élevé (*Raised Canine*) :** tenez un décompte du chenil (*kennels tally*) sur votre feuille de bande (*Warband Roster*). À l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez un dé et ajoutez-le au décompte (*tally*). Ensuite, si le décompte (*tally*) est de 5 ou plus, vous pouvez recruter (*recruit*) 1 Chien de chasse (*Hunting Dog*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*) et remettre le décompte (*tally*) à zéro.
 
 ### Atelier d'arquebusier (*Gunsmith's Workshop*)
 
@@ -139,7 +139,7 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 
 > Vous employez un armurier pour garder l'équipement de la bande (*warband*) en bon état. Une petite forge est bâtie à l'arrière du repaire (*stronghold*), et jour et nuit résonne le tintement de son marteau.
 
-**Infanterie lourde (*Heavy Infantry*) :** jusqu'à 3 Hommes de main (*Henchman*) de votre bande (*warband*) peuvent être équipés d'une Armure de plates (*Full-Plate*).
+**Infanterie lourde (*Heavy Infantry*) :** jusqu'à 3 Hommes de main (*Henchman*) de votre bande (*warband*) peuvent être équipés d'une Armure de plates (*Full-Plate*). De plus, tenez un décompte de l'armurier (*armourer tally*) sur votre feuille de bande (*Warband Roster*). À l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez un dé et ajoutez-le au décompte (*tally*). Ensuite, si le décompte (*tally*) est de 10 ou plus, vous pouvez ajouter une Armure de plates (*Full-Plate*) à votre butin (*stash*) et remettre le décompte (*tally*) à zéro.
 
 ## Liste des combattants des Mercenaires de la Guilde (*Guild Mercenaries Fighters List*)
 
@@ -194,7 +194,7 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 | Dague (*Dagger*) | 10 pa |
 | Fléau (*Flail*) | 14 pa |
 | Hallebarde (*Halberd*) | 34 pa |
-| Hache lourde (*Heavy Axe*) | 40 pa |
+| Hache lourde (*Heavy Axe*) | 42 pa |
 | Lance (*Spear*) | 16 pa |
 | Épée (*Sword*) | 18 pa |
 | Marteau de guerre (*Warhammer*) | 38 pa |
@@ -223,6 +223,7 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 | Nom | Pièces d'argent |
 |---|---|
 | Grappin (*Grappling Hook*) | 5 pa |
+| Bannière de la Guilde (*Guild Banner*) | 15 pa |
 | Bouclier (*Shield*) | 10 pa |
 
 ### Liste d'armement (*Munitions List*)
@@ -232,7 +233,7 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 | Nom | Pièces d'argent |
 |---|---|
 | Arbalète lourde (*Arbalest*) | 90 pa |
-| Lance-flammes (*Flamethrower*) | 80 pa |
+| Lance-flammes (*Flamethrower*) | 70 pa |
 | Bombes incendiaires (*Fire Bombs*) | 34 pa |
 | Fusil à salves (*Volley Rifle*) | 75 pa |
 
@@ -262,7 +263,6 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 
 | Nom | Pièces d'argent |
 |---|---|
-| Bannière de la Guilde (*Guild Banner*) | 25 pa |
 | Compagnon fidèle (*Loyal Companion*) | 20 pa |
 
 ### Liste des Ogres (*Ogre List*)
@@ -327,9 +327,10 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 
 | Nom | Pièces d'argent |
 |---|---|
-| Lanterne/Torche (*Lantern/Torch*) | 4 pa |
-| Pieux en bois (*Wooden Stakes*) | 5 pa |
 | Carreau explosif (*Bomb-bolt*) | 25 pa |
+| Lanterne/Torche (*Lantern/Torch*) | 4 pa |
+| Balles d'argent (*Silver Bullets*) | 20 pa |
+| Pieux en bois (*Wooden Stakes*) | 5 pa |
 
 ### Liste des Magiciens (*Wizard List*)
 
@@ -366,17 +367,16 @@ Pendant la campagne, les bandes (*warband*) de Mercenaires de la Guilde (*Guild 
 | Arme ensorcelée (*Ensorcelled Weapon*) | 3 | -1 | 1 | 1D3 | Arcanique (*Arcane*) | 26 pa |
 | Fléau (*Flail*) | 3 | - | 1 | 1D3 | Main secondaire (*Off-hand*), Contournement (*Wrap*) | 14 pa |
 | Hallebarde (*Halberd*) | 3 | -1 | 1 | 1D3+1 | Contre-charge (*Brace*), Arme d'hast (*Polearm*), À deux mains (*Two-handed*) | 34 pa |
-| Hache lourde (*Heavy Axe*) | 3 | -2 | 2 | 1D3+1 | À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 40 pa |
+| Hache lourde (*Heavy Axe*) | 3 | -2 | 2 | 1D3+1 | À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 42 pa |
 | Lame d'ogre (*Ogre Blade*) | 3 | -1 | 2 | 1D3+1 | Main secondaire (*Off-hand*) | 36 pa |
 | Grande arme d'ogre (*Ogre Great Weapon*) | 3 | -2 | 3 | 1D3+2 | À deux mains (*Two-handed*) | 50 pa |
-| Rapière de noble (*Noble's Rapier*)* | 4 | -1 | 1 | 1D3 | Garde (*Guard*), Main secondaire (*Off-hand*) | 40 pa |
+| Rapière de noble (*Noble's Rapier*) | 4 | -1 | 1 | 1D3 | Garde (*Guard*), Main secondaire (*Off-hand*) | - |
 | Masse d'ogre (*Ogre Mace*) | 3 | -1 | 2 | 1D3+1 | Contondant (*Bludgeon*), Main secondaire (*Off-hand*) | 38 pa |
 | Lance (*Spear*) | 3 | - | 1 | 1D3 | Contre-charge (*Brace*), Arme d'hast (*Polearm*), À deux mains (*Two-handed*) | 16 pa |
 | Épée (*Sword*) | 3 | - | 1 | 1D3 | Garde (*Guard*), Main secondaire (*Off-hand*) | 18 pa |
+| Morsure féroce (*Vicious Bite*) | 3 | - | 1 | 1D3 | Arme naturelle (*Natural Weapon*) | - |
 | Marteau de guerre (*Warhammer*) | 3 | -1 | 2 | 1D3+1 | Contondant (*Bludgeon*), À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 38 pa |
 | Espadon (*Zweihander*) | 3 | -1 | 2 | 1D3+1 | Garde (*Guard*), À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 42 pa |
-
-*Cette arme ne peut pas être achetée.
 
 **Rappels des traits d'armes (*Weapon Trait Reminders*)**
 
@@ -388,6 +388,7 @@ Voir les règles complètes aux pages xx-xx.
 | Contondant (*Bludgeon*) | Les touches critiques sauvegardées infligent 1 dégât |
 | Contre-charge (*Brace*) | Initiative contre les combattants qui chargent |
 | Garde (*Guard*) | 1 échec peut parer une touche |
+| Arme naturelle (*Natural Weapon*) | Ne peut pas parer |
 | Main secondaire (*Off-hand*) | Utilisable en main secondaire : 1 attaque |
 | Arme d'hast (*Polearm*) | Peut être équipée avec un objet tenu, gagne Encombrant |
 | À deux mains (*Two-handed*) | 1 par combattant. Pas d'attaque de main secondaire |
@@ -405,7 +406,7 @@ Voir les règles complètes aux pages xx-xx.
 | Paire de pistolets (*Brace of Pistols*) | 12" | 2 | -1 | 2 | 1D6+1 | Incident de tir (*Misfire*), Rechargement (*Reload*), À deux mains (*Two-handed*) | 30 pa |
 | Arbalète (*Crossbow*) | 20" | 1 | -1 | 1 | 1D6 | Rechargement (*Reload*), À deux mains (*Two-handed*) | 20 pa |
 | Bombes incendiaires (*Fire Bombs*) | 8" | 1 | - | 1D3+1 | - | Explosion (*Blast*), Usage unique (*One-use*), Rare 0-1, Effroi (*Scare*) | 34 pa |
-| Lance-flammes (*Flamethrower*) | Flamme (*Flame*) | 1 | - | 1D3+1 | - | Flamme (*Flame*), Rare 0-1, Rechargement (*Reload*), Effroi (*Scare*), À deux mains (*Two-handed*) | 80 pa |
+| Lance-flammes (*Flamethrower*) | Flamme (*Flame*) | 1 | - | 1D3+1 | - | Flamme (*Flame*), Rare 0-1, Rechargement (*Reload*), Effroi (*Scare*), À deux mains (*Two-handed*) | 70 pa |
 | Arbalète de poing (*Hand Crossbow*) | 12" | 1 | - | 1 | 1D6 | Rechargement (*Reload*) | 16 pa |
 | Arc long (*Longbow*) | 28" | 1 | -1 | 1D3 | 1D6 | Lourd (*Heavy*), À deux mains (*Two-handed*) | 26 pa |
 | Fusil long (*Long Rifle*) | 30" | 1 | -2 | 2 | 1D6+2 | Lourd (*Heavy*), Incident de tir (*Misfire*), À deux mains (*Two-handed*) | 70 pa |
@@ -461,7 +462,7 @@ Objet (*Item*), Rare 0-1
 
 Cet objet (*item*) exige que le combattant (*fighter*) soit équipé d'une Arbalète (*Crossbow*).
 
-Une fois par bataille, ce combattant (*fighter*) peut effectuer une action d'Attaque à distance (*Ranged Attack Action*) avec l'arme suivante :
+Une fois par bataille, ce combattant (*fighter*) peut effectuer une action d'Attaque à distance (*Ranged Attack Action*) avec l'arme à distance (*ranged weapon*) suivante :
 
 | Portée | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
 |---|---|---|---|---|---|
@@ -479,7 +480,7 @@ Objet (*Item*), Rare : 0-1
 
 Une fois par bataille, après que ce combattant (*fighter*) a effectué un jet de lancement (*casting roll*), vous pouvez relancer (*re-roll*) le jet de lancement (*casting roll*).
 
-### Bannière de la Guilde (*Guild Banner*) - 25 pa
+### Bannière de la Guilde (*Guild Banner*) - 15 pa
 
 Objet tenu (*Held Item*), Rare : 0-1
 
@@ -491,7 +492,7 @@ Vous pouvez relancer (*re-roll*) les tests de Volonté (*Willpower*) effectués 
 
 Objet (*Item*), Rare : 0-1
 
-Chaque fois que le porteur (*bearer*) effectue une attaque au corps à corps (*melee attack*), il peut effectuer 1 attaque (*attack*) supplémentaire avec l'arme suivante :
+Chaque fois que le porteur (*bearer*) effectue une attaque au corps à corps (*melee attack*), il peut effectuer 1 attaque (*attack*) supplémentaire avec l'arme de corps à corps (*melee weapon*) suivante :
 
 | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
 |---|---|---|---|
@@ -510,6 +511,17 @@ Améliorez de 1 la valeur d'Armure (*Armour*) de ce combattant (*fighter*), jusq
 Objet tenu (*Held Item*)
 
 Dégradez de 1 la valeur d'Armure (*Armour*) des combattants ennemis (*enemy fighter*) Démons (*Demon*) et Morts-vivants (*Undead*) tant qu'ils sont engagés (*engaged*) avec au moins un combattant (*fighter*) équipé de cet objet (*item*).
+
+### Balles d'argent (*Silver Bullets*) - 20 pa
+
+Objet (*Item*)
+
+Si le combattant (*fighter*) est équipé de l'une des armes à distance (*ranged weapon*) suivantes, ces armes gagnent le trait d'arme (*weapon trait*) Arcanique (*Arcane*) :
+
+- Pistolet à poudre noire (*Blackpowder Pistol*)
+- Paire de pistolets (*Brace of Pistols*)
+- Pistolet de duel de famille (*Heirloom Duelling Pistol*)
+- Pistolet à répétition (*Repeater Pistol*)
 
 ### Pieux en bois (*Wooden Stakes*) - 5 pa
 
@@ -627,7 +639,7 @@ Sort de Soin (*Healing Spell*)
 
 Choisissez comme cible (*target*) un combattant allié (*friendly fighter*) visible à 15" ou moins du lanceur (*caster*). La cible (*target*) est soignée (*heal*) de 1D3 points de vie (*life point*).
 
-**Lancement critique (*Critical Cast*) [10+] :** la cible (*target*) est soignée (*heal*) de 3 points de vie (*life point*) à la place de 1D3.
+**Lancement critique (*Critical Cast*) [9+] :** la cible (*target*) est soignée (*heal*) de 3 points de vie (*life point*) à la place de 1D3.
 
 ### 2 - Bénédiction des lames (*Bless Thy Blade*)
 
@@ -693,7 +705,7 @@ Chefs (*Leader*) et Champions Mercenaires (*Mercenary*) uniquement
 
 Une fois par bataille, ce combattant (*fighter*) peut utiliser l'action bonus (*bonus action*) suivante :
 
-**Cri de ralliement (*Rallying Cry*) [Action bonus (*Bonus Action*)] :** ce combattant (*fighter*) est soigné (*heal*) de 1 dégât (*damage*). De plus, à la fin du round, si ce combattant (*fighter*) est toujours sur le champ de bataille (*battlefield*), le joueur qui contrôle le combattant (*commanding player*) n'a pas besoin d'effectuer de test de déroute (*flee test*) pour sa bande (*warband*).
+**Cri de ralliement (*Rallying Cry*) [Action bonus (*Bonus Action*)] :** chaque combattant allié (*friendly fighter*) à 6" ou moins de ce combattant (*fighter*) est soigné (*heal*) de 1 point de vie (*life*). De plus, à la fin du round, si ce combattant (*fighter*) est toujours sur le champ de bataille (*battlefield*), le joueur qui contrôle le combattant (*commanding player*) n'a pas besoin d'effectuer de test de déroute (*flee test*) pour sa bande (*warband*).
 
 ### Tir à bout portant (*Point Blank Shot*)
 
@@ -733,7 +745,7 @@ Ajoutez 3" à la valeur de Portée (*Range*) des armes à distance (*ranged weap
 
 ### Se battre jusqu'au bout (*Fight Till the End*)
 
-Tant que ce combattant (*fighter*) est ensanglanté (*bloodied*), ajoutez 1 à la valeur de Dégâts (*Damage*) et de Dégâts critiques (*Critical Damage*) de ses armes de corps à corps (*melee weapon*).
+Si ce combattant (*fighter*) est mis hors de combat (*taken down*) pendant une action d'Attaque au corps à corps (*Melee Attack Action*), il n'est mis hors de combat (*taken down*) qu'à la fin de l'action et peut continuer à effectuer des attaques (*attack*) et à parer (*parry*).
 
 ### Béni des Saints (*Blessed by the Saints*)
 
@@ -1034,6 +1046,15 @@ Vous pouvez utiliser les tables ci-dessous pour générer rapidement le nom d'un
 | Chasseur de sorcières (*Witch Hunter*) List | Liste des Chasseurs de sorcières (*Witch Hunter*) | Armureries et listes d'équipement |
 | Torchlight/Lantern | Lanterne/Torche | Objets |
 
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| armourer tally | décompte de l'armurier | Repaires et règles de repaire |
+| kennels tally | décompte du chenil | Repaires et règles de repaire |
+| tally | décompte | Campagne et feuille de bande |
+| Silver Bullets | Balles d'argent | Objets |
+
 ## Notes du traducteur
 
 Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes marquées (v1.11).
@@ -1099,3 +1120,11 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 60 (v1.11) : le Carreau explosif (*Bomb-bolt*) figure désormais aussi dans la Liste des Chasseurs de sorcières, en plus de la Liste d'armement. La VO écrit "Longbow" et "Shortbow" en un mot : terme original mis à jour, VF inchangée.
 - p. 75 (v1.11) : la page des noms passe à la fin de la faction, après les parchemins, et compte trois tables D66 : "Male Names" (Georg y est remplacé par Gormen), "Female Names" et "Surnames", rendus par Prénoms masculins, Prénoms féminins et Noms de famille. Leur contenu n'est pas traduit, comme convenu. La section garde sa place dans ce fichier.
 - p. 56 à 66 (v1.11) : corrections de la VO sans effet en VF : "You must recruit a Noble", "You must recruit a High Wizard", "Up to 3 Henchmen", "In step 6", "a Demon or Undead fighter" (Pieux en bois), "Critical Cast [10+]".
+- Les notes marquées (v1.20) citent les pages imprimées de la VO v1.20 : toute la faction commence 4 pages plus loin (p. 59 à 80).
+- p. 60 (v1.20) : "Before recruiting any fighters" remplace "Before hiring" : "Avant de recruter".
+- p. 62 (v1.20) : Chenil et Armurier utilisent désormais un "tally" tenu sur la feuille de bande : "décompte". Le Chien de chasse est obtenu quand le décompte atteint 5 (ex : sur 5+ à chaque après-bataille) ; l'Armurier donne en plus une Armure de plates quand son décompte atteint 10. Le Cabinet du chirurgien passe avant l'Armurier sur la page ; l'ordre de la VF n'est pas modifié.
+- p. 64 (v1.20) : listes : la Bannière de la Guilde passe de la Liste des Champions à la Liste principale, à 15 pa (ex 25 pa) ; Hache lourde à 42 pa (ex 40 pa) ; Lance-flammes à 70 pa (ex 80 pa) ; les Balles d'argent (*Silver Bullets*, 20 pa) entrent dans la Liste des Chasseurs de sorcières, désormais triée par ordre alphabétique de la VO.
+- p. 65 (v1.20) : la Rapière de noble n'a plus de prix ("-") et la note du concepteur qui la disait non achetable disparaît ; la Morsure féroce du Chien de chasse entre dans le tableau, sans prix, avec le rappel Arme naturelle.
+- p. 67 et 68 (v1.20) : la VO sépare désormais "Guild Armoury - Armour" et "Guild Armoury - Items" ; la VF garde une seule section. Le Carreau explosif précise "ranged weapon" et le Compagnon fidèle "melee weapon". Nouvel objet Balles d'argent : il cite le "Heirloom Duelling Pistol", arme relique du chapitre 5.
+- p. 70 (v1.20) : Essence curative : lancement critique sur 9+ (ex 10+).
+- p. 71 et 72 (v1.20) : Cri de ralliement soigne chaque combattant allié à 6" ou moins de 1 point de vie ("heals 1 life", ex "heals 1 damage" pour le seul combattant). Se battre jusqu'au bout est remplacé : le combattant mis hors de combat pendant une action d'Attaque au corps à corps termine l'action. Tireur d'élite passe avant Tenir bon sur la page.

@@ -78,7 +78,7 @@ Si vous n'avez pas de dé de direction (*direction dice*), un dé à douze faces
 
 ## Visibilité (*Visibility*)
 
-Vous devrez souvent déterminer si un combattant (*fighter*) est **visible** pour un autre.
+Vous devrez souvent déterminer si un combattant (*fighter*) est **visible** pour un autre combattant (*fighter*).
 
 Un combattant (*fighter*) est visible si une ligne droite peut être tracée depuis n'importe quelle partie de son **corps** (tête, torse ou membres) jusqu'à la tête du combattant observateur (*observing fighter*), sans que cette ligne traverse un décor solide (*solid terrain*) ou un autre combattant (*fighter*). La direction dans laquelle le combattant observateur (*observing fighter*) est tourné n'a pas d'importance : tous les combattants (*fighter*) sont considérés comme ayant un champ de vision à 360 degrés.
 
@@ -99,6 +99,10 @@ Légende : ce combattant (*fighter*) est visible pour le combattant observateur 
 ## Ordre de résolution (*Sequencing*)
 
 Dans la plupart des cas, les règles sont résolues une par une. Cependant, il arrive que des règles semblent entrer en jeu au même moment, sans que l'on sache clairement laquelle est résolue en premier. Si cela se produit pendant un round, le joueur dont c'est le tour (*turn*) d'activer (*activate*) un combattant (*fighter*) choisit l'ordre dans lequel les règles sont résolues. Dans tous les autres cas, les joueurs effectuent un jet de départage (*roll-off*) et le vainqueur choisit.
+
+## Le combattant ennemi le plus proche (*The Closest Enemy Fighter*)
+
+Certaines règles mentionnent "le combattant ennemi (*enemy fighter*) le plus proche". Si plusieurs combattants ennemis (*enemy fighter*) sont les plus proches, le joueur qui contrôle le combattant (*commanding player*) en cours d'activation choisit celui qui est considéré comme le plus proche.
 
 ## Parchemins de combattants (*Fighter Scrolls*)
 
@@ -194,7 +198,7 @@ Une règle peut ne s'appliquer qu'aux combattants (*fighter*) dotés d'un certai
 
 ### Règles spéciales (*Special Rules*)
 
-Les combattants (*fighter*) puissants ont souvent 1 ou plusieurs règles spéciales (*special rule*) sur leur profil de combattant (*fighter*). Par exemple, le Magicien de la Guilde (*Guild Wizard*) est capable de lancer des sorts (*cast a spell*) du domaine de magie (*Spell Lore*) de la Magie autorisée (*Sanctioned Magic*).
+Les combattants (*fighter*) puissants ont souvent une ou plusieurs règles spéciales (*special rule*) sur leur parchemin (*scroll*). Par exemple, le Magicien de la Guilde (*Guild Wizard*) est capable de lancer des sorts (*cast a spell*) du Domaine de la Magie autorisée (*Lore of Sanctioned Magic*).
 
 ### Limites (*Limits*)
 
@@ -202,7 +206,7 @@ Certains combattants (*fighter*) sont limités dans votre bande (*warband*), com
 
 ### Coût de recrutement (*Recruit Cost*)
 
-Chaque combattant (*fighter*) exige de dépenser un certain nombre de pièces d'argent (*silver*) pour pouvoir l'engager dans une bande (*warband*). Plus le combattant (*fighter*) est habile, plus le coût est élevé.
+Chaque combattant (*fighter*) exige de dépenser une certaine somme de pièces d'argent (*silver*) pour pouvoir être recruté dans une bande (*warband*). Plus le combattant (*fighter*) est habile, plus la somme est élevée.
 
 ### Équipement (*Wargear*)
 
@@ -210,7 +214,7 @@ Chaque combattant (*fighter*) est limité dans l'équipement (*wargear*) dont il
 
 ### Expérience de départ (*Starting Experience*)
 
-Pendant la campagne, chaque combattant (*fighter*) d'une bande (*warband*) commence avec une certaine quantité d'expérience (*experience*), comme indiqué.
+Quand un combattant (*fighter*) est recruté dans votre bande (*warband*), il possède une certaine quantité d'expérience (*experience*), comme indiqué.
 
 > La Cité (*the City*) a faim d'orgueil...
 
@@ -255,7 +259,7 @@ Chaque **arme** possède un profil qui détaille ses valeurs et ses traits d'arm
 
 ### Portée (*Range*)
 
-Les armes de corps à corps (*melee weapon*) n'ont pas de valeur de Portée (*Range*), contrairement aux armes à distance (*ranged weapon*). La valeur de Portée (*Range*) d'une arme détermine la distance maximale, en pouces, à laquelle une cible (*target*) peut se trouver pour une attaque à distance (*ranged attack*).
+Les armes de corps à corps (*melee weapon*) n'ont pas de valeur de Portée (*Range*), contrairement aux armes à distance (*ranged weapon*). La valeur de Portée (*Range*) d'une arme détermine la distance maximale, en pouces, à laquelle une cible (*target*) peut se trouver de l'attaquant (*attacking fighter*).
 
 ### Attaques (*Attacks*)
 
@@ -458,6 +462,12 @@ De nombreux éléments de décor (*terrain feature*) sont montés sur un **socle
 | type of terrain | type de terrain | Terrain |
 | Sanctioned Magic | Magie autorisée | Domaines de magie et sorts |
 
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| The Closest Enemy Fighter | Le combattant ennemi le plus proche | Général |
+
 ## Notes du traducteur
 
 Les numéros de page sont ceux imprimés dans la VO v1.11.
@@ -507,3 +517,8 @@ Points relevés page par page :
 - p. 15 (v1.11) : Grimoire : "after a casting roll has been made for this fighter" devient "after this fighter has made a casting roll" : même VF.
 - p. 16 (v1.11) : la VO change l'ordre des types de terrain sur la page (Plateformes en tête de colonne) ; l'ordre de la VF n'est pas modifié.
 - p. 8 et 9 (v1.11) : corrections d'orthographe de la VO ("storey", "the rules ask", "tens" et "units" pour le D66, "12 o'clock"), sans effet en VF.
+- p. 8 (v1.20) : la VO déplace le paragraphe sur la déviation en tête de la rubrique des dés et écrit "two types of dice" en toutes lettres : la VF, qui garde la rubrique Déviation, n'est pas modifiée.
+- p. 9 (v1.20) : nouvelle rubrique "The Closest Enemy Fighter". "the commanding player of the activating fighter" est rendu par "le joueur qui contrôle le combattant en cours d'activation".
+- p. 12 et 13 (v1.20) : "on their scroll" remplace "on their fighter profile", "Lore of Sanctioned Magic" remplace "Sanctioned Magic spell lore", "recruited" remplace "hired" et l'expérience de départ est celle du combattant "when recruited" : VF alignée. Les nombres écrits en toutes lettres ("one", "four", "seven") restent en chiffres en VF.
+- p. 14 (v1.20) : Portée : "from the attacking fighter" remplace "for a ranged attack".
+- p. 15 (v1.20) : les trois armures changent de place sur la page (Cuirasse, Armure de plates, Robe de protection), sans changement de texte ; l'ordre de la VF n'est pas modifié.

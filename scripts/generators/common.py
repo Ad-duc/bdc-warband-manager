@@ -30,8 +30,11 @@ def clean(s):
 # The page numbers typed in the generators are the printed pages of playtest
 # v1.10. Since v1.11 every chapter after the Guild Mercenaries (Verminkin,
 # Death Covens, The Blighted Cloister) starts 4 pages later: scenario VII and
-# the Guild name tables each add 2 pages before them.
-PAGE_SHIFT = 4
+# the Guild name tables each add 2 pages before them. Since v1.20 scenarios
+# VIII and IX add 4 more pages; a faction that moved further (The Blighted
+# Cloister) or that is new (Nachtwraiths, typed with its v1.20 pages) gives
+# its own shift to Source.
+PAGE_SHIFT = 8
 
 
 def cap(s):
@@ -45,12 +48,13 @@ def tr(*keys):
 class Source:
     """One translation file, read as lines."""
 
-    def __init__(self, path, name):
+    def __init__(self, path, name, shift=PAGE_SHIFT):
         self.md = open(path, encoding="utf8").read().split("\n")
         self.name = name
+        self.shift = shift
 
     def ref(self, page, heading):
-        return {"page": page + PAGE_SHIFT, "md": f"{self.name} > {heading}"}
+        return {"page": page + self.shift, "md": f"{self.name} > {heading}"}
 
     def section(self, heading, level=3):
         mark = "#" * level + " "
@@ -199,6 +203,18 @@ class Source:
     def wargear_text(lines):
         w = clean(next(l for l in lines if l.startswith("**Équipement :**")).split(":**", 1)[1])
         return cap(w)
+
+
+def profile_sentence(src, heading):
+    """French one-line form of the first characteristics table of a section (Skeleton Guard, wardens)."""
+    lines = src.section(heading)
+    i = next(k for k, l in enumerate(lines) if l.startswith("| Mouvement |"))
+    names = [c.strip() for c in lines[i].strip("|").split("|")]
+    values = [c.strip() for c in lines[i + 2].strip("|").split("|")]
+    return ", ".join(f"{n} {v}" for n, v in zip(names, values)) + "."
+
+
+HOLLOW_EN = "This fighter cannot:\n- Earn experience.\n- Make off-hand attacks."
 
 
 def rule(rid, en_name, fr_name, en, fr, tag=None):

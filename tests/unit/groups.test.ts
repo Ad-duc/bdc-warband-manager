@@ -58,6 +58,23 @@ describe("group campaigns", () => {
     expect(removeBattle(c, last).battles).toHaveLength(2);
   });
 
+  it("stores a battle of any scenario of the book, up to scenario IX (v1.20)", () => {
+    let c = campaignWithTwo();
+    const [a, b] = c.participants.map((p) => p.id) as [string, string];
+    for (const scenario of [7, 8, 9])
+      c = addBattle(c, {
+        date: "2026-12-06T09:00:00.000Z",
+        scenario,
+        twist: 6,
+        underdogId: null,
+        notes: "",
+        participantIds: [a, b],
+        winnerId: a,
+      });
+    expect(CampaignSchema.parse(c).battles.map((x) => x.scenario)).toEqual([7, 8, 9]);
+    expect(() => CampaignSchema.parse({ ...c, battles: [{ ...c.battles[0], scenario: 0 }] })).toThrow();
+  });
+
   it("removes and renames participants", () => {
     const c = campaignWithTwo();
     const guest = c.participants[1]?.id ?? "";

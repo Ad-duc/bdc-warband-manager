@@ -8,16 +8,19 @@ Chaque bataille de Black Death City se joue selon un **scénario**. Le scénario
 
 Pour déterminer le scénario, faites un jet sur la table ci-dessous :
 
-**Scénario - 1D6**
+**Scénario - 2D6**
 
 | Résultat | Effet |
 |---|---|
-| 1 | Une rencontre mortelle (*A Deadly Encounter*) (p. xx) |
-| 2 | Lueurs dans les ténèbres (*Glimmers in the Dark*) (p. xx) |
-| 3 | Pas de quartier (*No Quarter*) (p. xx) |
-| 4 | La Chapelle (*The Chapel*) (p. xx) |
-| 5 | La Trouvaille (*The Find*) (p. xx) |
-| 6 | Lancez un dé. 1-3 : La Rue de la mort (*Street of Death*) (p. xx). 4-6 : Les Salles en ruine (*Ruined Halls*) (p. xx) |
+| 2-3 | Scénario VIII : Brûlez la sorcière (*Burn the Witch*) (p. xx) |
+| 4 | Scénario VI : La Rue de la mort (*Street of Death*) (p. xx) |
+| 5 | Scénario IV : La Chapelle (*The Chapel*) (p. xx) |
+| 6 | Scénario II : Lueurs dans les ténèbres (*Glimmers in the Dark*) (p. xx) |
+| 7 | Scénario I : Une rencontre mortelle (*A Deadly Encounter*) (p. xx) |
+| 8 | Scénario III : Pas de quartier (*No Quarter*) (p. xx) |
+| 9 | Scénario V : La Trouvaille (*The Find*) (p. xx) |
+| 10 | Scénario VII : Les Salles en ruine (*Ruined Halls*) (p. xx) |
+| 11-12 | Scénario IX : Rumeurs de reliques (*Rumours of Relics*) (p. xx) |
 
 ## Groupes de combat (*Battle Groups*)
 
@@ -39,7 +42,7 @@ Les renforts (*reinforcements*) arrivent pendant l'**étape de début de round**
 
 | Résultat | Effet |
 |---|---|
-| 1-2 | **Ni vu ni entendu (*No Sight, No Sound*) :** le combattant (*fighter*) n'arrive pas pendant ce round. Effectuez un autre jet de renforts (*reinforcement roll*) pour lui au round suivant. |
+| 1-2 | **Retardé (*Delayed*) :** le combattant (*fighter*) n'arrive pas pendant ce round. Il arrive automatiquement au round suivant, avec le résultat "Arrivée (*Arrival*)" ci-dessous. |
 | 3-5 | **Arrivée (*Arrival*) :** placez le combattant (*fighter*) à 3" ou moins horizontalement d'un bord du champ de bataille (*battlefield edge*) relié à son point d'entrée (*entry point*) et à plus de 6" de tous les combattants ennemis (*enemy fighter*). |
 | 6 | **Débordement (*Outflank*) :** placez le combattant (*fighter*) n'importe où sur le champ de bataille (*battlefield*), entièrement à 3" ou moins d'un bord du champ de bataille (*battlefield edge*), à plus de 6" de tous les combattants ennemis (*enemy fighter*). |
 
@@ -55,7 +58,7 @@ Quand un combattant (*fighter*) ramasse (*pick up*) un trésor (*treasure*), ret
 
 Un combattant (*fighter*) ne peut porter que 1 trésor (*treasure*) à la fois.
 
-Les combattants (*fighter*) suivants ne peuvent ni ramasser (*pick up*) ni porter de trésor (*treasure*) : Bêtes (*Beast*), Asservis (*Thrall*).
+Les Bêtes (*Beast*) ne peuvent ni ramasser (*pick up*) ni porter de trésor (*treasure*).
 
 ### Lâcher un trésor (*Dropping Treasure*)
 
@@ -262,7 +265,7 @@ Les joueurs placent en alternance des pions trésor (*treasure token*) jusqu'à 
 
 Pour chaque pion trésor (*treasure token*), la première fois qu'un combattant (*fighter*) se déplace (*move*) à 3" ou moins de lui, un dé est lancé. Sur 1-2, le pion trésor (*treasure token*) se révèle sans valeur et il est retiré du jeu.
 
-#### 3 - Voleurs dans les ténèbres (*Thieves in the Dark*)
+#### 3 - Voleurs dans la nuit (*Thieves in the Night*)
 
 La bataille a lieu en pleine nuit. Les combattants (*fighter*) ne voient qu'à 9". Les autres combattants (*fighter*) et les points du champ de bataille (*battlefield*) ne sont pas visibles pour un combattant (*fighter*) tant qu'ils se trouvent à plus de 9" de lui.
 
@@ -509,13 +512,13 @@ Aucune bataille ne ressemble à une autre. Un joueur fait un jet sur la table de
 
 #### Le champ de bataille (*The Battlefield*)
 
-Les joueurs mettent en place le champ de bataille (*battlefield*) avec une **possession** (*holding*) au centre. La possession (*holding*) est une zone de 8" sur 8", délimitée par quatre ruines d'angle ou par d'autres éléments de décor (*terrain feature*) appropriés.
+Les joueurs mettent en place le champ de bataille (*battlefield*) avec une **possession en ruine** (*ruined holding*) au centre. La possession en ruine (*ruined holding*) est une zone de 8" sur 8", délimitée par quatre ruines d'angle ou par d'autres éléments de décor (*terrain feature*) appropriés.
 
-L'extérieur de la possession (*holding*) devrait se composer de rues étroites et de bâtiments en ruine.
+Au-delà de la possession en ruine (*ruined holding*), le champ de bataille (*battlefield*) devrait se composer de rues étroites et de bâtiments en ruine.
 
 #### Trésor (*Treasure*)
 
-Le Défenseur (*Defender*) place 5 pions trésor (*treasure token*) à 3" ou moins du centre de la possession (*holding*).
+Le Défenseur (*Defender*) place 5 pions trésor (*treasure token*) à 3" ou moins du centre de la possession en ruine (*ruined holding*).
 
 #### Groupes de combat (*Battle Groups*)
 
@@ -527,7 +530,7 @@ L'Assaillant (*Attacker*) choisit 1 des points d'entrée (*entry point*) comme �
 
 Le point d'entrée (*entry point*) diagonalement opposé est celui du Défenseur (*Defender*).
 
-Le Défenseur (*Defender*) choisit au hasard l'un de ses groupes de combat (*battle group*) et place les combattants (*fighter*) de ce groupe entièrement à **3" ou moins horizontalement** de la possession (*holding*).
+Le Défenseur (*Defender*) choisit au hasard l'un de ses groupes de combat (*battle group*) et place les combattants (*fighter*) de ce groupe entièrement à **3" ou moins horizontalement** de la possession en ruine (*ruined holding*).
 
 Les autres groupes de combat (*battle group*) commencent en réserve (*in reserve*).
 
@@ -586,9 +589,9 @@ Lors de la mise en place du champ de bataille (*battlefield*), mettez de côté 
 
 Quand le Défenseur (*Defender*) place des combattants (*fighter*) pendant le Déploiement (*Deployment*), il peut lancer un 1D3 et placer autant de sections de mur (*wall*) sur le bord de la possession (*holding*).
 
-#### 4 - Arrivée retardée (*Delayed Arrival*)
+#### 4 - Retardataires (*Stragglers*)
 
-Lors des jets de renforts (*reinforcement roll*), les résultats de 3 sont "Ni vu ni entendu (*No Sight, No Sound*)" à la place de "Arrivée (*Arrival*)".
+Lors des jets de renforts (*reinforcement roll*), les résultats de 3 sont "Retardé (*Delayed*)" à la place de "Arrivée (*Arrival*)".
 
 #### 5 - Encerclés de toutes parts (*Surrounded on All Sides*)
 
@@ -822,6 +825,240 @@ Chaque fois qu'un combattant (*fighter*) **fouille** (*search*) une salle (*hall
 | 4-5 | **Salle du trésor (*Treasure Chamber*) :** désormais, le combattant (*fighter*) qui fouille (*search*) la salle porte un trésor (*holding treasure*). S'il ne peut pas porter de trésor (*treasure*), le joueur qui contrôle le combattant (*commanding player*) place, à la place, un pion trésor (*treasure token*) dans la salle (*hall*). |
 | 6 | **Bureau du maître de guilde (*Guildmaster's Office*) :** à la fin de chaque round, un joueur qui contrôle (*control*) cette salle (*hall*) obtient 1 marque de victoire (*victory mark*) supplémentaire. De plus, à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), le vainqueur de la bataille peut effectuer 1 jet supplémentaire sur la table des curiosités (*Curiosity table*) (p. xx). Il n'y a qu'un seul Bureau du maître de guilde (*Guildmaster's Office*). Traitez tout autre résultat de 6 sur cette table comme un 3 à la place. |
 
+## Scénario VIII - Brûlez la sorcière (*Scenario VIII - Burn the Witch*)
+
+**Des procès des Chasseurs de sorcières (*Witch Hunter*) aux sacrifices sanglants des cultes obscurs, la fumée des bûchers (*pyre*) et les cris des condamnés emplissent souvent le ciel au-dessus de la Cité (*the City*). Cette nuit, pourtant, tandis qu'une bande (*warband*) garde son bûcher (*pyre*), une autre cherche à perturber le rituel...**
+
+### Avant la bataille (*Before the Battle*)
+
+#### Perturbateur et Ritualiste (*Disruptor & Ritualist*)
+
+Dans cette bataille, une bande (*warband*) est le **Perturbateur** (*Disruptor*) et son adversaire est le **Ritualiste** (*Ritualist*). L'outsider (*underdog*) choisit quelle bande (*warband*) est le Perturbateur (*Disruptor*).
+
+#### Le Rebondissement (*The Twist*)
+
+Aucune bataille ne ressemble à une autre. Un joueur fait un jet sur la table des rebondissements (*twist table*) ci-dessous pour déterminer quel coup du sort inattendu s'est abattu sur les bandes (*warband*).
+
+#### Le champ de bataille (*The Battlefield*)
+
+Au centre du champ de bataille (*battlefield*) se trouve une **place publique** (*town square*), dépourvue d'éléments de décor (*terrain feature*) à l'exception du **bûcher** (*pyre*) en son centre. Sur le bûcher (*pyre*) brûle la sorcière (*witch*).
+
+Le bûcher (*pyre*) devrait être représenté par un **élément de décor infranchissable** (*impassable terrain feature*). Si les joueurs n'ont rien d'approprié, un socle rond de 40mm peut être utilisé.
+
+Au-delà de la place publique (*town square*), le reste du champ de bataille (*battlefield*) se compose de groupes de bâtiments en ruine séparés par des rues étroites et sinueuses.
+
+#### Groupes de combat (*Battle Groups*)
+
+Chaque bande (*warband*) est divisée en **3 groupes de combat** (*battle group*).
+
+Quand il forme ses groupes de combat (*battle group*), le Ritualiste (*Ritualist*) choisit 1 de ses combattants (*fighter*) comme **Maître du rituel** (*Ritual Master*). Ce combattant (*fighter*) doit être un Prêtre (*Priest*) ou un Magicien (*Wizard*), si possible. Aucun autre Chef (*Leader*) ni Champion ne peut faire partie du même groupe de combat (*battle group*) que le Maître du rituel (*Ritual Master*).
+
+#### Déploiement (*Deployment*)
+
+Le Ritualiste (*Ritualist*) place les combattants (*fighter*) du groupe de combat (*battle group*) qui comprend le Maître du rituel (*Ritual Master*) **dans la place publique** (*town square*).
+
+Le Perturbateur (*Disruptor*) choisit ensuite 1 des points d'entrée (*entry point*) comme étant le sien. Ce joueur choisit ensuite au hasard l'un de ses groupes de combat (*battle group*) et place les combattants (*fighter*) de ce groupe entièrement à **6" ou moins horizontalement** de son point d'entrée (*entry point*).
+
+Le point d'entrée (*entry point*) diagonalement opposé est celui du Ritualiste (*Ritualist*) ; il sert pour les renforts (*reinforcements*).
+
+Les autres groupes de combat (*battle group*) commencent en réserve (*in reserve*).
+
+### Pendant la bataille (*During the Battle*)
+
+#### Arrivée des renforts (*Arriving Reinforcements*)
+
+Les renforts (*reinforcements*) du Perturbateur (*Disruptor*) commencent à arriver à partir du début du **2e round**. Les renforts (*reinforcements*) du Ritualiste (*Ritualist*) commencent à arriver à partir du début du **3e round**.
+
+#### Le bûcher brûle (*The Pyre Burns*)
+
+Le bûcher (*pyre*) a un **score de combustion** (*burn score*), qui commence la bataille à 0. À la fin de chaque round, le Ritualiste (*Ritualist*) effectue un **jet de bûcher** (*pyre roll*) en lançant un dé. Le résultat est ajouté au score de combustion (*burn score*). Dès que le score de combustion (*burn score*) atteint 25 ou plus, la sorcière (*witch*) périt.
+
+Tant que le Maître du rituel (*Ritual Master*) est à 3" ou moins du bûcher (*pyre*) et n'est pas engagé au corps à corps (*engaged in melee*), le Ritualiste (*Ritualist*) peut relancer (*re-roll*) le jet de bûcher (*pyre roll*).
+
+#### Remporter la bataille (*Winning the Battle*)
+
+À la fin de n'importe quel round, avant d'effectuer le jet de bûcher (*pyre roll*), s'il n'y a aucun combattant (*fighter*) de la bande (*warband*) du Ritualiste (*Ritualist*) à 3" ou moins du bûcher (*pyre*) et qu'il y a 1 ou plusieurs combattants (*fighter*) de la bande (*warband*) du Perturbateur (*Disruptor*) à 3" ou moins du bûcher (*pyre*), la bataille prend fin et le Perturbateur (*Disruptor*) l'emporte.
+
+Une fois le jet de bûcher (*pyre roll*) effectué, si la sorcière (*witch*) périt, la bataille prend fin et le Ritualiste (*Ritualist*) l'emporte.
+
+Sinon, la bataille prend fin quand une bande (*warband*) part en déroute (*flee*) : la bande (*warband*) adverse l'emporte.
+
+### Campagne (*Campaign*)
+
+Le vainqueur de la bataille peut choisir 1 des récompenses suivantes :
+
+**Le Perturbateur (*The Disruptor*)**
+
+- **Rejoindre les rangs (*Join the Ranks*) :** la sorcière (*witch*) rejoint la bande (*warband*). À l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), la bande (*warband*) qui était le Perturbateur (*Disruptor*) peut recruter un Champion Magicien (*Wizard*) ou un Champion Prêtre (*Priest*) pour 0 pièce d'argent (*silver*).
+- **Un coffre d'argent (*A Chest of Silver*) :** le Perturbateur (*Disruptor*) reçoit 2D6x10 pièces d'argent (*silver*).
+
+**Le Ritualiste (*The Ritualist*)**
+
+- **Rituel de purification (*Cleansing Ritual*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), retirez tous les niveaux de Pourriture noire (*Black Rot*) de chaque combattant (*fighter*) de la bande (*warband*) du Ritualiste (*Ritualist*).
+- **Faveur des dieux (*Favour of the Gods*) :** le Maître du rituel (*Ritual Master*) gagne 50 d'expérience bonus (*bonus experience*).
+
+[Schéma : carte du champ de bataille (*battlefield*), vue de dessus. Deux zones en quart de cercle sont tracées dans deux coins diagonalement opposés. Au centre, un carré contient un cercle.]
+
+- Point d'entrée (*Entry Point*), à chacun des quatre coins
+- 6", rayon de la zone du coin supérieur gauche
+- 12", largeur et hauteur du carré central : Place publique (*Town Square*)
+- Cercle au centre du carré : Le Bûcher (*The Pyre*)
+- 6", rayon de la zone du coin inférieur droit
+
+### Rebondissements (*Twists*) - 1D6
+
+#### 1 - Vents hurlants (*Howling Winds*)
+
+Pendant la bataille, les combattants (*fighter*) et les points du champ de bataille (*battlefield*) situés à plus de 12" du combattant (*fighter*) en cours d'activation ne peuvent pas être choisis comme cible (*target*) d'une action d'Attaque à distance (*Ranged Attack Action*).
+
+À partir du début du 2e round, lancez un dé au début de chaque round. Sur 6, le vent retombe un instant et ce rebondissement (*twist*) ne s'applique pas pendant ce round.
+
+#### 2 - Une lame dans les ténèbres (*Blade in the Dark*)
+
+Pendant le déploiement, quand le Ritualiste (*Ritualist*) place ses combattants (*fighter*), il peut placer 1 combattant (*fighter*) n'importe où sur le champ de bataille (*battlefield*), au contact d'un décor (*terrain*) et hors de la place publique (*town square*). Ce combattant (*fighter*) commence la bataille caché (*hidden*) (voir p. xx).
+
+#### 3 - Seaux d'eau (*Pails of Water*)
+
+Lors de la mise en place du champ de bataille (*battlefield*), un puits ou une fontaine est placé sur le champ de bataille (*battlefield*), à un emplacement choisi par le Ritualiste (*Ritualist*). Il doit se trouver à plus de 3" de la place publique (*town square*), mais à 6" au plus de celle-ci.
+
+Pendant la bataille, si un combattant (*fighter*) de la bande (*warband*) du Perturbateur (*Disruptor*) termine un Mouvement (*Move*) au contact de cet élément de décor (*terrain feature*), il peut ramasser (*pick up*) un seau d'eau (*pail of water*). Les seaux d'eau (*pail of water*) sont des pions trésor (*treasure token*) qui ne valent aucune pièce d'argent (*silver*).
+
+Si un combattant (*fighter*) qui porte un seau d'eau (*pail of water*) termine un Mouvement (*Move*) à 1" ou moins du bûcher (*pyre*) et n'est pas engagé au corps à corps (*engaged in melee*), il peut jeter le seau d'eau (*pail of water*) sur le feu. Dans ce cas, le seau d'eau (*pail of water*) est retiré et le score de combustion (*burn score*) est réduit de 1D3 (jusqu'à un minimum de 1).
+
+#### 4 - Le Cadavre curieux (*The Curious Corpse*)
+
+Après la mise en place du champ de bataille (*battlefield*), un joueur lance le dé de direction (*direction dice*) et place un pion trésor (*treasure token*) sur le sol du champ de bataille (*battlefield floor*), à exactement 12" du centre du champ de bataille (*battlefield*). Si les joueurs ont une figurine appropriée, un petit cadavre est placé à côté de ce pion trésor (*treasure token*) pour le décor.
+
+Ce pion trésor (*treasure token*) ne vaut aucune pièce d'argent (*silver*). Cependant, à la fin de la bataille, une bande (*warband*) qui le revendique (*claim*) peut effectuer 1 jet sur la table des curiosités (*Curiosity table*) (p. xx).
+
+#### 5 - La Lune rouge se lève (*Red Moon Rises*)
+
+Une lune rouge est suspendue haut dans le ciel. Elle baigne le champ de bataille (*battlefield*) d'une lumière écarlate et plonge les deux bandes (*warband*) dans une frénésie sanguinaire. Ajoutez 1 à la valeur d'Attaques (*Attacks*) des armes de corps à corps (*melee weapon*) pendant cette bataille.
+
+#### 6 - La Sorcière parle (*The Witch Speaks*)
+
+Entre deux hurlements de douleur, la sorcière (*witch*) commence à proférer des incantations magiques. À partir du 3e round, le Perturbateur (*Disruptor*) lance un dé au début de chaque round. Sur 6, la sorcière (*witch*) sur le bûcher (*pyre*) lance un sort (*cast a spell*).
+
+Dans ce cas, le Perturbateur (*Disruptor*) choisit un domaine de magie (*Spell Lore*) parmi ceux de sa faction et y détermine un sort (*spell*) au hasard. Ce sort (*spell*) est résolu comme s'il avait été lancé avec succès (*successfully cast*). Utilisez le bûcher (*pyre*) comme position du lanceur (*caster*).
+
+## Scénario IX - Rumeurs de reliques (*Scenario IX - Rumours of Relics*)
+
+**Votre bande (*warband*) a entendu des rumeurs (*rumour*) au sujet d'une relique (*relic*) conservée ici, dans la vieille Cité (*the City*). Alors que vous fouillez les ruines à sa recherche, vous apprenez que vos rivaux ne sont qu'à quelques pas derrière vous. Emparez-vous de la relique (*relic*) et veillez à ce qu'elle ne tombe pas entre les mains de l'ennemi.**
+
+### Avant la bataille (*Before the Battle*)
+
+#### Le Rebondissement (*The Twist*)
+
+Aucune bataille ne ressemble à une autre. Un joueur fait un jet sur la table des rebondissements (*twist table*) ci-dessous pour déterminer quel coup du sort inattendu s'est abattu sur les bandes (*warband*).
+
+#### Les Rumeurs (*The Rumours*)
+
+L'outsider (*underdog*) fait 3 jets sur la table des reliques (*Relic table*) (p. xx) et annonce les résultats. Ce sont les **rumeurs** (*rumour*) sur la relique (*relic*) que l'on peut trouver ici. L'outsider (*underdog*) a appris que 1 des rumeurs (*rumour*) est fausse : il choisit 1 des rumeurs (*rumour*), qui est retirée. Il désigne les 2 rumeurs (*rumour*) restantes comme la **1re rumeur** (*1st rumour*) et la **2e rumeur** (*2nd rumour*).
+
+Si l'une des rumeurs (*rumour*) est la Lame légendaire (*Legendary Blade*) (p. xx), ne déterminez ses propriétés qu'après la bataille.
+
+#### Le champ de bataille (*The Battlefield*)
+
+Le champ de bataille (*battlefield*) comporte 2 **chambres fortes** (*vault*). Chaque chambre forte (*vault*) devrait être représentée par un **élément de décor infranchissable** (*impassable terrain feature*), comme un sarcophage (*sarcophagus*), un mécanisme ou une trappe. Si les joueurs n'ont rien d'approprié, des socles ronds de 40mm peuvent être utilisés.
+
+Autour de chaque chambre forte (*vault*), il faudrait placer les ruines d'une structure plus vaste.
+
+Le reste du champ de bataille (*battlefield*) se compose de groupes de bâtiments en ruine séparés par des rues étroites et sinueuses.
+
+#### Groupes de combat (*Battle Groups*)
+
+Chaque bande (*warband*) est divisée en **2 groupes de combat** (*battle group*).
+
+#### Déploiement (*Deployment*)
+
+Les joueurs effectuent un jet de départage (*roll-off*). Le vainqueur choisit 1 des points d'entrée (*entry point*) comme étant le sien (notez qu'il n'y a que 2 points d'entrée (*entry point*) dans ce scénario). Ce joueur choisit ensuite au hasard l'un de ses groupes de combat (*battle group*) et place les combattants (*fighter*) de ce groupe entièrement à **12" ou moins horizontalement** de son point d'entrée (*entry point*). Le point d'entrée (*entry point*) diagonalement opposé est celui de son adversaire, qui fait de même.
+
+Les autres groupes de combat (*battle group*) commencent en réserve (*in reserve*).
+
+### Pendant la bataille (*During the Battle*)
+
+#### Arrivée des renforts (*Arriving Reinforcements*)
+
+Les renforts (*reinforcements*) commencent à arriver à partir du début du **2e round**. Les renforts (*reinforcements*) ne peuvent pas être placés à 12" ou moins d'une chambre forte (*vault*).
+
+#### Revendiquer les chambres fortes (*Claim the Vaults*)
+
+À partir du **2e round**, à la fin du round, si une bande (*warband*) a plus de combattants alliés (*friendly fighter*) autres que des Bêtes (*Beast*) à 3" ou moins d'une chambre forte (*vault*) qu'il n'y a de combattants ennemis (*enemy fighter*) autres que des Bêtes (*Beast*) à 3" ou moins de celle-ci, elle **revendique** (*claim*) cette chambre forte (*vault*).
+
+Tant qu'une bande (*warband*) revendique (*claim*) une chambre forte (*vault*), elle n'a pas à effectuer de test de déroute (*flee test*).
+
+#### Ouvrir les chambres fortes (*Opening the Vaults*)
+
+Après avoir déterminé quelles bandes (*warband*) revendiquent (*claim*) chaque chambre forte (*vault*), les bandes (*warband*) peuvent tenter d'ouvrir toute chambre forte (*vault*) qu'elles revendiquent (*claim*) et qui n'a pas encore été ouverte.
+
+Si les deux joueurs revendiquent (*claim*) chacun une chambre forte (*vault*) différente qui n'a pas encore été ouverte, l'outsider (*underdog*) peut tenter d'ouvrir une chambre forte (*vault*) en premier.
+
+Pour tenter d'ouvrir une chambre forte (*vault*), le joueur qui contrôle la bande (*commanding player*) lance un dé. Il ajoute au jet le nombre de combattants alliés (*friendly fighter*) autres que des Bêtes (*Beast*) à 3" ou moins de la chambre forte (*vault*) et en soustrait le nombre de combattants ennemis (*enemy fighter*) autres que des Bêtes (*Beast*) à 3" ou moins de la chambre forte (*vault*).
+
+Si le résultat est de 6 ou plus, la chambre forte (*vault*) est ouverte. Quand la chambre forte (*vault*) est ouverte, faites un jet sur la table ci-dessous. Sinon, la tentative échoue.
+
+**Chambre forte ouverte (*Opened Vault*) - 1D6**
+
+| Résultat | Effet |
+|---|---|
+| 1-2 | **Vide (*Empty*) :** elle ne contient aucune relique (*relic*). Si l'autre chambre forte (*vault*) s'est déjà révélée vide, relancez (*re-roll*) ce résultat jusqu'à obtenir un résultat différent. |
+| 3-4 | **La 1re rumeur est vraie (*The 1st Rumour is True*) :** la relique (*relic*) de la 1re rumeur (*1st rumour*) se trouve à l'intérieur. Si la relique (*relic*) de la 1re rumeur (*1st rumour*) a déjà été trouvée dans l'autre chambre forte (*vault*), traitez ce résultat comme "Vide (*Empty*)" à la place. |
+| 5-6 | **La 2e rumeur est vraie (*The 2nd Rumour is True*) :** la relique (*relic*) de la 2e rumeur (*2nd rumour*) se trouve à l'intérieur. Si la relique (*relic*) de la 2e rumeur (*2nd rumour*) a déjà été trouvée dans l'autre chambre forte (*vault*), traitez ce résultat comme "Vide (*Empty*)" à la place. |
+
+#### Remporter la bataille (*Winning the Battle*)
+
+À partir du **2e round**, une fois les tentatives d'ouverture des chambres fortes (*vault*) effectuées, les joueurs obtiennent des marques de victoire (*victory mark*) comme suit :
+
+- Revendiquer (*claim*) une chambre forte (*vault*) qui n'a pas encore été ouverte : **1 marque de victoire** (*victory mark*).
+- Revendiquer (*claim*) une chambre forte (*vault*) qui contient une relique (*relic*) : **3 marques de victoire** (*victory mark*).
+
+À la fin de n'importe quel round, si une bande (*warband*) a 10 marques de victoire (*victory mark*) ou plus et que le score n'est pas à égalité, la bataille prend fin et la bande (*warband*) qui a le plus de marques de victoire (*victory mark*) l'emporte.
+
+Sinon, la bataille prend fin quand une bande (*warband*) part en déroute (*flee*) : la bande (*warband*) adverse l'emporte.
+
+### Campagne (*Campaign*)
+
+Quand la bataille prend fin, chaque joueur reçoit la relique (*relic*) de toute chambre forte (*vault*) qu'il revendique (*claim*). Si une bande (*warband*) part en déroute (*flee*), elle ne revendique (*claim*) aucune chambre forte (*vault*).
+
+Si la bataille prend fin alors qu'une chambre forte (*vault*) n'a pas encore été ouverte, la bande (*warband*) qui la revendique (*claim*) l'ouvre immédiatement.
+
+#### Expérience bonus (*Bonus Experience*)
+
+**+5 Ouvrir une chambre forte (*Opening a Vault*).** Un combattant (*fighter*) gagne 5 d'expérience bonus (*bonus experience*) s'il était à 3" ou moins d'une chambre forte (*vault*) revendiquée (*claim*) par sa bande (*warband*) au moment où elle a été ouverte.
+
+[Schéma : carte du champ de bataille (*battlefield*), vue de dessus. Deux zones en quart de cercle sont tracées dans deux coins diagonalement opposés. Deux cercles sont placés sur l'autre diagonale, de part et d'autre du centre.]
+
+- Point d'entrée (*Entry Point*), dans le coin supérieur gauche et dans le coin inférieur droit
+- 12", rayon de chacune des deux zones
+- Chambre forte (*Vault*), chacun des deux cercles
+- 8", distance de chaque chambre forte (*vault*) aux deux bords du champ de bataille (*battlefield edge*) les plus proches
+
+### Rebondissements (*Twists*) - 1D6
+
+#### 1 - Nuit noire (*Dead of Night*)
+
+La bataille a lieu en pleine nuit. Les combattants (*fighter*) ne voient qu'à 9". Les autres combattants (*fighter*) et les points du champ de bataille (*battlefield*) ne sont pas visibles pour un combattant (*fighter*) tant qu'ils se trouvent à plus de 9" de lui.
+
+#### 2 - Protections arcaniques (*Arcane Wards*)
+
+Chaque fois qu'une tentative d'ouverture de la chambre forte (*vault*) échoue, chaque combattant (*fighter*) à 3" ou moins de la chambre forte (*vault*) subit 1 dégât (*damage*).
+
+#### 3 - Clés des chambres fortes (*Vault Keys*)
+
+Des clés sont nécessaires pour ouvrir chaque chambre forte (*vault*). En commençant par l'outsider (*underdog*), chaque joueur place 1 pion trésor (*treasure token*) à 6" ou moins horizontalement du centre du champ de bataille (*battlefield*). Ces pions trésor (*treasure token*) ne valent aucune pièce d'argent (*silver*) ; cependant, une bande (*warband*) ne peut tenter d'ouvrir une chambre forte (*vault*) que si un combattant allié (*friendly fighter*) qui porte un pion trésor (*treasure token*) se trouve à 3" ou moins de la chambre forte (*vault*).
+
+#### 4 - Premiers arrivés (*First to Arrive*)
+
+Pendant le déploiement, l'outsider (*underdog*) peut placer les combattants (*fighter*) de son groupe de combat (*battle group*) entièrement à 12" ou moins horizontalement de son point d'entrée (*entry point*), à la place de 6".
+
+#### 5 - Tempête occulte (*Eldritch Storm*)
+
+Une violente tempête magique fait rage dans le ciel. Ajoutez 1 aux jets de lancement (*casting roll*) pendant cette bataille. De plus, chaque fois qu'un sort (*spell*) subit un fiasco (*miscast*), le résultat est Déflagration arcanique (*Arcane Explosion*) (ne faites pas de jet sur la table des fiascos (*miscast table*)).
+
+#### 6 - Richesses à foison (*Riches Galore*)
+
+3 pions trésor (*treasure token*) sont placés à 3" ou moins de chaque chambre forte (*vault*). Les joueurs placent ces pions trésor (*treasure token*) à tour de rôle, en commençant par l'outsider (*underdog*).
+
 ---
 
 ## Ajouts au glossaire
@@ -856,6 +1093,53 @@ Chaque fois qu'un combattant (*fighter*) **fouille** (*search*) une salle (*hall
 | Blackpowder Storage Room | Réserve de poudre noire | Rebondissements et tables de scénario |
 | Treasure Chamber | Salle du trésor | Rebondissements et tables de scénario |
 | Guildmaster's Office | Bureau du maître de guilde | Rebondissements et tables de scénario |
+
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| Delayed | Retardé | Scénarios : termes généraux |
+| ruined holding | possession en ruine | Scénarios : termes généraux |
+| burn score | score de combustion | Scénarios : termes généraux |
+| Disruptor | Perturbateur | Scénarios : termes généraux |
+| pail of water | seau d'eau | Scénarios : termes généraux |
+| pyre | bûcher | Scénarios : termes généraux |
+| pyre roll | jet de bûcher | Scénarios : termes généraux |
+| Ritual Master | Maître du rituel | Scénarios : termes généraux |
+| Ritualist | Ritualiste | Scénarios : termes généraux |
+| rumour | rumeur | Scénarios : termes généraux |
+| town square | place publique | Scénarios : termes généraux |
+| vault | chambre forte | Scénarios : termes généraux |
+| witch | sorcière | Scénarios : termes généraux |
+| Burn the Witch | Brûlez la sorcière | Scénarios : titres et objectifs |
+| Claim the Vaults | Revendiquer les chambres fortes | Scénarios : titres et objectifs |
+| Disruptor & Ritualist | Perturbateur et Ritualiste | Scénarios : titres et objectifs |
+| Opening the Vaults | Ouvrir les chambres fortes | Scénarios : titres et objectifs |
+| Rumours of Relics | Rumeurs de reliques | Scénarios : titres et objectifs |
+| The Pyre Burns | Le bûcher brûle | Scénarios : titres et objectifs |
+| The Rumours | Les Rumeurs | Scénarios : titres et objectifs |
+| A Chest of Silver | Un coffre d'argent | Rebondissements et tables de scénario |
+| Arcane Wards | Protections arcaniques | Rebondissements et tables de scénario |
+| Blade in the Dark | Une lame dans les ténèbres | Rebondissements et tables de scénario |
+| Cleansing Ritual | Rituel de purification | Rebondissements et tables de scénario |
+| Dead of Night | Nuit noire | Rebondissements et tables de scénario |
+| Eldritch Storm | Tempête occulte | Rebondissements et tables de scénario |
+| Empty | Vide | Rebondissements et tables de scénario |
+| Favour of the Gods | Faveur des dieux | Rebondissements et tables de scénario |
+| First to Arrive | Premiers arrivés | Rebondissements et tables de scénario |
+| Howling Winds | Vents hurlants | Rebondissements et tables de scénario |
+| Join the Ranks | Rejoindre les rangs | Rebondissements et tables de scénario |
+| Opened Vault | Chambre forte ouverte | Rebondissements et tables de scénario |
+| Pails of Water | Seaux d'eau | Rebondissements et tables de scénario |
+| Red Moon Rises | La Lune rouge se lève | Rebondissements et tables de scénario |
+| Riches Galore | Richesses à foison | Rebondissements et tables de scénario |
+| Stragglers | Retardataires | Rebondissements et tables de scénario |
+| The 1st Rumour is True | La 1re rumeur est vraie | Rebondissements et tables de scénario |
+| The 2nd Rumour is True | La 2e rumeur est vraie | Rebondissements et tables de scénario |
+| The Curious Corpse | Le Cadavre curieux | Rebondissements et tables de scénario |
+| The Witch Speaks | La Sorcière parle | Rebondissements et tables de scénario |
+| Thieves in the Night | Voleurs dans la nuit | Rebondissements et tables de scénario |
+| Vault Keys | Clés des chambres fortes | Rebondissements et tables de scénario |
 
 ## Notes du traducteur
 
@@ -913,3 +1197,9 @@ Points relevés page par page :
 - p. 50 (v1.11) : "Guild Hall" désigne le siège de l'une des guildes de la Cité, pas la Guilde des Mercenaires : "Maison de guilde", sans majuscule à "guilde". Le jeu de mots de la VO avec "hall" est perdu.
 - p. 50 (v1.11) : les trois tables de fouille ont un titre dans la VO : repris sur la ligne en gras, avant le dé. Les précisions "There is only one..." sont placées à la fin de la ligne du résultat 6, un tableau Markdown ne pouvant pas contenir plusieurs paragraphes.
 - p. 50 (v1.11) : dans la Réserve de poudre noire, la VO écrit "with any of the following Weapon Traits; Blast, Flame, Misfire" : rendu par deux-points.
+- p. 35 (v1.20) : la table des scénarios se lance désormais avec 2D6 et chaque ligne porte le numéro du scénario ; le second jet du résultat 6 disparaît.
+- p. 36 (v1.20) : table des renforts : le résultat 1-2 s'appelle "Delayed" ("Retardé") et le combattant arrive automatiquement au round suivant. La rubrique Trésor passe avant "Unclaimed Treasure" sur la page, sans changement de texte. Seules les Bêtes ne peuvent plus ramasser ni porter de trésor (les Asservis sont retirés de la phrase).
+- p. 40 (v1.20) : scénario II, rebondissement 3 renommé "Thieves in the Night" : "Voleurs dans la nuit".
+- p. 45 et 46 (v1.20) : scénario V : "holding" devient "ruined holding" ("possession en ruine") et "Outside" devient "Beyond". Le rebondissement 4 est renommé "Stragglers" ("Retardataires") et cite le résultat "Delayed".
+- p. 51 et 52 (v1.20) : nouveau scénario VIII. "town square" est rendu par "place publique", "burn score" par "score de combustion", "pyre roll" par "jet de bûcher". Les récompenses de campagne sont imprimées sur deux colonnes, sous "The Disruptor" et "The Ritualist" : rendues par deux listes. Seaux d'eau : le score est réduit "to a minimum of 1", alors qu'il commence à 0 : traduit tel quel. La VO écrit "Random Direction dice" : "dé de direction".
+- p. 53 et 54 (v1.20) : nouveau scénario IX. "vault" est rendu par "chambre forte", comme la Chambre forte cachée du scénario VII, et "claim" par "revendiquer". La VO écrit "Relic table" (ailleurs "Relics table"), "only 2 entry point", "1 of rumours", "subract" et "enemy non-Beast fighter" au singulier : sans effet en VF. Premiers arrivés parle de 12" "instead of 6"", alors que le déploiement du scénario se fait déjà à 12" : traduit tel quel (voir RULES_ASSUMPTIONS.md).

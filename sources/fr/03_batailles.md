@@ -548,7 +548,7 @@ Cette arme utilise le gabarit de flamme (*flame template*) (p. xx).
 
 *(1 échec peut parer une touche)*
 
-Quand un combattant (*fighter*) effectue une parade (*parry*), au lieu d'utiliser une touche (*hit*), il peut utiliser un échec (*miss*) de cette arme. Il peut le faire une fois par attaque au corps à corps (*melee attack*).
+Chaque fois que cette arme est utilisée lors d'une attaque au corps à corps (*melee attack*), 1 échec (*miss*) de cette arme peut servir à parer (*parry*) une touche (*hit*), mais pas une touche critique (*critical hit*).
 
 ### Lourd (*Heavy*)
 
@@ -619,6 +619,12 @@ Cette arme commence la bataille chargée. Chaque fois que cette arme est utilis�
 *(Les combattants non engagés réussissent un test de Volonté ou dévient de 1D6")*
 
 Une fois qu'une attaque (*attack*) de cette arme a été résolue, chaque combattant (*fighter*) touché (*hit*) par l'attaque (*attack*) et qui n'est pas engagé au corps à corps (*engaged in melee*) effectue un test de Volonté (*Willpower*). S'il le rate, il dévie (*scatter*) de 1D6".
+
+### Fauchage (*Sweep*)
+
+*(Les touches critiques infligent aussi 1 dégât à un autre combattant ennemi à 2" ou moins de l'attaquant)*
+
+Si un combattant (*fighter*) subit des dégâts (*damage*) à cause d'une touche critique (*critical hit*) effectuée avec cette arme, le joueur qui contrôle le combattant (*commanding player*) qui effectue l'attaque (*attack*) peut choisir un autre combattant ennemi (*enemy fighter*) à 2" ou moins de son combattant (*fighter*). Ce combattant ennemi (*enemy fighter*) subit 1 dégât (*damage*).
 
 ### À deux mains (*Two-Handed*)
 
@@ -930,3 +936,5 @@ Points relevés page par page :
 - p. 23 (v1.11) : "Count how many more enemy fighters they are engaged in melee with than their opponent" : j'ai compris la différence entre le nombre d'ennemis engagés avec l'un et avec l'autre, ce que confirme l'exemple (3 contre 1, infériorité de 2).
 - p. 25 et 26 (v1.11) : corrections de la VO dans l'exemple ("charged this activation", "dismay" au lieu de "disdain", échange IV replacé) : la VF, traduite selon le sens, n'est pas modifiée.
 - p. 29 (v1.11) : Arcanique : "score critical hits on a natural roll of 5 or 6" devient "of a natural 5 or 6 are successful and score a critical hit" : le 5 est désormais explicitement réussi, quelle que soit la valeur de Lame ou d'Arc.
+- p. 29 (v1.20) : Garde : la règle est réécrite ("1 miss from this weapon can be used to parry a hit, (but not a critical hit)") : un échec ne peut plus parer une touche critique. "is used to in a melee attack" (mot en trop). Les tables de l'incident de tir et de la Contre-charge sont déplacées sur la page, sans changement de texte.
+- p. 30 (v1.20) : nouveau trait Fauchage (*Sweep*), placé avant À deux mains comme dans la VO. La VO coupe la règle en deux phrases ("...with this weapon. The commanding player...") : rendu par une seule phrase. L'ordre des autres traits de la page change, sans changement de texte.

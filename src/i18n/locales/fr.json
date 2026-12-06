@@ -448,7 +448,7 @@
       "addInjury": "Ajouter une blessure",
       "advancements": "Progression",
       "history": "Historique ({{count}})",
-      "noExperience": "Ne gagne pas d'expérience (Asservi)."
+      "noExperience": "Ne gagne pas d'expérience (Existence creuse)."
     },
     "battle": {
       "title": "Journal de batailles",
@@ -546,7 +546,7 @@
   },
   "reminder": {
     "title": "Aide de jeu",
-    "intro": "La feuille d'aide de jeu officielle traduite en français : mise en place, séquence du round, traits d'armes, actions, tables de dés. Les numéros de page renvoient aux règles de la version de test 1.11. Le bouton d'impression la met en page sur une feuille A4.",
+    "intro": "La feuille d'aide de jeu officielle traduite en français : mise en place, séquence du round, traits d'armes, actions, tables de dés. Les numéros de page renvoient aux règles de la version de test 1.20. Le bouton d'impression la met en page sur une feuille A4.",
     "print": "Imprimer la feuille A4"
   },
   "compendium": {
@@ -617,7 +617,7 @@
   },
   "reader": {
     "title": "Règles en français",
-    "notice": "Traduction française non officielle des règles de la version de test 1.11.",
+    "notice": "Traduction française non officielle des règles de la version de test 1.20.",
     "chapter": "Chapitre",
     "chapters": "Chapitres",
     "contents": "Sommaire",
@@ -648,7 +648,7 @@
       "loading": "Préparation des chapitres...",
       "coverTitle": "Black Death City",
       "coverLabel": "Page de titre",
-      "coverRules": "Règles de la version de test 1.11",
+      "coverRules": "Règles de la version de test 1.20",
       "coverAuthor": "Par Sam Pearson",
       "coverSource": "Imprimé depuis BDC Warband Manager, outil de fan non officiel : https://ad-duc.github.io/bdc-warband-manager/"
     },
@@ -682,7 +682,7 @@
     },
     "map": "Plan du champ de bataille",
     "twists": "Rebondissements ({{die}})",
-    "roll": "Jet de 1D6"
+    "roll": "Jet de 2D6"
   },
   "battle": {
     "title": "Préparer une bataille",
@@ -718,7 +718,7 @@
     "rollOff": "Jet de départage",
     "rollOffResult": "Jet de départage : {{a}} contre {{b}}.",
     "underdog": "Outsider : {{name}}",
-    "rollScenario": "Lancer 1D6 sur la table des scénarios",
+    "rollScenario": "Lancer 2D6 sur la table des scénarios",
     "orChoose": "Ou choisir",
     "fullScenario": "Lire le scénario complet",
     "rollTwist": "Lancer {{die}} sur la table des rebondissements",

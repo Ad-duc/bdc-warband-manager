@@ -30,7 +30,7 @@ const fixed =
 
 const book = (id: string): BookNameTables => {
   const faction = gameData.factions.find((f) => f.id === id);
-  if (faction === undefined) throw new Error(id);
+  if (faction === undefined || faction.nameTable === null) throw new Error(id);
   return {
     male: faction.nameTable.entries,
     female: faction.femaleNameTable?.entries ?? null,

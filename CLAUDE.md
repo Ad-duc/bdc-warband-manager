@@ -11,7 +11,7 @@
 # Agent instructions
 
 BDC Warband Manager is a static React PWA for Black Death City (playtest
-v1.11, Sam Pearson): warband builder, campaign tracking, print sheets, battle
+v1.20, Sam Pearson): warband builder, campaign tracking, print sheets, battle
 set-up, group campaigns and a French rules reader. It is published on GitHub
 Pages at https://ad-duc.github.io/bdc-warband-manager/ from `main`. Owner and
 only reviewer: Adrien Duclaud (French speaker).
@@ -64,7 +64,7 @@ npm run check               # check:fast, lint, generated files, unit tests with
 npm run test:coverage       # 100% required on src/rules, src/db, src/store; 90% on src/print
 npm run test:e2e            # Playwright, Chromium and Firefox, with axe-core
 npm run test:mutation       # Stryker on src/rules, about 20 minutes, report in reports/mutation/
-npm run generate:data       # rebuild verminkin, death-covens, the-blighted-cloister
+npm run generate:data       # rebuild verminkin, death-covens, the-blighted-cloister, nachtwraiths
 npm run fix:dice            # write every die with its count (1D6)
 npm run format              # Prettier on the whole repository
 ```
@@ -104,8 +104,8 @@ Run the e2e tests for any change to a screen. With a preinstalled Chromium:
   book (house name tables, for example) stays out of the faction data files
   and is marked as not official in the interface.
 - **Game data.** `common.json` and `guild-mercenaries.json` are edited by
-  hand. `verminkin.json`, `death-covens.json` and `the-blighted-cloister.json`
-  are generated from `sources/fr/` by `scripts/generators/`: change the
+  hand. `verminkin.json`, `death-covens.json`, `the-blighted-cloister.json`
+  and `nachtwraiths.json` are generated from `sources/fr/` by `scripts/generators/`: change the
   generator or the translation, never the JSON. The schemas are strict: a new
   field needs a schema change.
 - **Identifiers** are English kebab-case and never change once published.

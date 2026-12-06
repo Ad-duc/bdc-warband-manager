@@ -1,7 +1,8 @@
 """
 File:     scripts/generators/generate.py
-Role:     Rebuilds src/data/<faction>.json for the Verminkin, the Death Covens
-          and The Blighted Cloister from the French translation files, then
+Role:     Rebuilds src/data/<faction>.json for the Verminkin, the Death Covens,
+          The Blighted Cloister and the Nachtwraiths from the French
+          translation files, then
           formats them with Prettier. The Guild Mercenaries and common.json
           are kept by hand and never overwritten.
 Usage:    npm run generate:data [-- --sources "<Traduction FR folder>"] [--only verminkin]
@@ -22,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import blighted_cloister  # noqa: E402
 import death_covens  # noqa: E402
+import nachtwraiths  # noqa: E402
 import verminkin  # noqa: E402
 from common import to_json  # noqa: E402
 
@@ -33,6 +35,7 @@ FACTIONS = {
     "verminkin": (verminkin, "07_verminkin.md"),
     "death-covens": (death_covens, "08_death-covens.md"),
     "the-blighted-cloister": (blighted_cloister, "09_the-blighted-cloister.md"),
+    "nachtwraiths": (nachtwraiths, "13_nachtwraiths.md"),
 }
 
 

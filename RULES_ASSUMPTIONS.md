@@ -477,6 +477,8 @@ VI. The scenario reader keeps the number of the book (1 to 7) in its
 addresses, so an address or a saved battle set-up written before v1.11 with
 scenario 5 or 6 now opens the other of the two scenarios. The battle
 assistant rolls the second dice by itself when the first is a 6.
+Since v1.20 the table is rolled with 2D6 (p. 35) and each row names one
+scenario: the second roll is gone and the battle assistant adds its two dice.
 
 ### A59 - List of the four actions (open)
 
@@ -489,7 +491,66 @@ paragraph.
 
 p. 172: the reminder sheet of v1.11 still prints the v1.10 text for the run
 and charge moves and has no line for the consolidation move or the
-Outnumbered rule. Kept as printed in the translation.
+Outnumbered rule. Kept as printed in the translation. Same in v1.20
+(p. 196), which only follows the reinforcements table and adds Sweep.
+
+### A61 - Keywords of the Executioner and the Wraith Champion (open)
+
+p. 155 and 158 (v1.20): the Executioner is printed "Leader, Mercenary, Human,
+Witch Hunter" and the Wraith Champion "Champion, Mercenary, Human", with no
+Wraith, Undead or Fly keyword, although both have the Ethereal rule, belong
+to the Nachtwraiths and pick a skill when recruited, while both Nachtwraith
+skill tables ask for the Wraith keyword. Probably left over from another
+scroll. Read as printed: the data keeps these keywords, so these two profiles
+can only pick Veteran Skills, roll on the normal injury table and are
+affected by the Cursed Candelabra and the Twilight Lantern as Humans. The
+other reading (Leader or Champion, Wraith, Undead, Fly) is one line in
+`scripts/generators/nachtwraiths.py`.
+
+### A62 - Cost of the Banshee Witch (open)
+
+p. 147 and 157 (v1.20): 145 silver in the fighters list, 135 silver on her
+scroll. Read as 145, the cost of the fighters list, which is the one the data
+checker compares the data with. The translation keeps both values.
+
+### A63 - The Shade of the Old Village Hall (open)
+
+p. 145 (v1.20): Place of Gathering lets the warband "recruit a Shade", a
+profile that is in neither the fighters list nor the scrolls (a Grave Wretch,
+or a profile yet to come). The rule text is kept as printed and no profile is
+added.
+
+### A64 - List prices of the Spectral Armoury (open)
+
+p. 148 (v1.20): the Cursed Candelabra costs 15 silver in the Champion List
+and on its description, 25 in the Wretch List; the Flail costs 14 in the
+Wraith List and in the weapon table, 18 in the Wretch List. Read as printed:
+each list keeps its price (`armouryLists`), as the format allows; the checker
+reports both as warnings.
+
+### A65 - Halberd and Ensorcelled Scythe of the Nachtwraiths (open)
+
+p. 149 and 154 (v1.20): the Halberd is in the Spectral Armoury weapon table
+but in no armoury list, so no profile can buy it; the Reaper skill names an
+"Ensorcelled Scythe" that is not in the armoury. The Halberd is in the data
+without a list (warning of the checker); no Ensorcelled Scythe is added and
+the Reaper bonus is not computed.
+
+### A66 - Champion List items also printed in a Henchman's list (data)
+
+Since v1.20 some items of a Champion List are also printed in a list a
+Henchman uses: the Ancient Banner in the Skeleton Warrior List (p. 106), the
+Cursed Candelabra in the Wretch List (p. 148). Read as: the Henchman may take
+the item through his own list. `henchman.championItem` is only reported when
+no other list of the scroll holds the item.
+
+### A67 - Texts of scenarios VIII and IX (open)
+
+p. 52 (v1.20): Pails of Water reduces the burn score "to a minimum of 1",
+while the score starts at 0. p. 54: First to Arrive lets the underdog deploy
+within 12" "instead of 6"", while the scenario already deploys within 12".
+Both kept as printed in the translation; the battle assistant shows the text
+and computes nothing from it.
 
 ## Data decisions
 
@@ -618,3 +679,47 @@ from the translation: seven scenarios, scenario table with a second roll
 and charge rolls, consolidation move, Outnumbered, victory marks, experience
 of the defending fighter, wargear sold for half its cost rounded up (A54),
 trinkets 12 to 16 reordered.
+
+### D14 - Move to playtest v1.20 (data)
+
+Decision 2026-12-06: the app follows v1.20. Changes carried into the data:
+`sourceVersion` and the page numbers (chapter 4, the Guild Mercenaries and
+the Verminkin 4 pages later, the Death Covens 4 or 5, The Blighted Cloister
+6, the campaign chapter 24; the generators add 8 to the v1.10 pages they
+hold, 10 for The Blighted Cloister); new faction Nachtwraiths
+(`nachtwraiths.json`, generated from `13_nachtwraiths.md`, shield cut from
+the "Factions of the City" page), named "Spectres de la Nuit" in French
+(glossary decision H22); `nameTable` may be null (the Nachtwraiths have no
+name table, the random fighter name button is hidden); new weapon trait
+Sweep and keywords Wraith and Banshee in `common.json`.
+
+Hollow Existence: p. 174 no longer says that Thralls earn no experience;
+the Skeleton Warrior, Zombie, Zombie Ogre, Gargoyle and Grave Wretch have the
+Hollow Existence special rule instead ("cannot earn experience, cannot make
+off-hand attacks"). `gainsNoExperience()` reads the special rule id
+`hollow-existence`; the Thrall keyword loses its `gainsNoExperience` flag.
+The off-hand part is text only.
+
+Existing factions: Guild Mercenaries (Guild Banner in the Main List at 15,
+Heavy Axe 42, Flamethrower 70, Silver Bullets, Noble's Rapier without a
+price, Kennels and Armourer tallies, Rallying Cry, Fight Till the End,
+Healing Essence 9+); Verminkin (Assassin List, Uncanny Dodge, Ensorcelled
+Throwing Stars, Cuirass, Scrap-heap Armourer in place of the Smuggler's Den,
+Run the Roofs, costs); Death Covens (Manservant 0-1, Master's Bidding,
+Skeleton Guard, Mesmeric Gaze, Death March, Ancient Banner 15); The Blighted
+Cloister (Ram Horns as an attack line inside the rule text, as in D09, Black
+Blood, Vessel of Black Rot, Cloister Icon 15, Sling 12). Tallies of the
+stronghold upgrades and the Skeleton Guard and warden profiles are text only:
+no tracker is added to the warband yet.
+
+Scenarios are read from the translation: nine scenarios, scenario table
+rolled with 2D6 (A58). Rules with no data or code yet, carried in the
+translation only: The Closest Enemy Fighter, Guard against critical hits,
+the Delayed reinforcement result, treasure carried by Thralls, the
+Legendary Blade properties limited to the weapon.
+
+The page numbers of the diagnostics (`src/rules/catalog.ts`), which still
+held the v1.10 pages, now follow v1.20 too (chapter 4 and the Guild
+Mercenaries 6 pages later than in v1.10, the Death Covens 8); the message
+for experience given to a fighter that earns none points to the Skeleton
+Warrior scroll (p. 118), where Hollow Existence is printed.

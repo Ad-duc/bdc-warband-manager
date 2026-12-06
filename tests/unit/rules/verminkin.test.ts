@@ -45,7 +45,7 @@ const codes = (w: Warband, mode: ValidationMode = "recruitment"): string[] => ru
 const warrior = (i: number): WarbandFighter =>
   fighter("verminkin-warrior", { instanceId: `w${i}`, wargearIds: ["spear"], experience: 3 });
 
-/** Merciless Tyrant reference warband: 927 silver spent, rating 927 + experience. */
+/** Merciless Tyrant reference warband: 937 silver spent (v1.20), rating 937 + experience. */
 function mercilessTyrant(): Warband {
   return warband(
     [
@@ -101,10 +101,10 @@ describe("Verminkin reference warband", () => {
     expect(run(mercilessTyrant())).toEqual([]);
   });
 
-  it("costs 927 silver and rates cost plus experience", () => {
+  it("costs 937 silver and rates cost plus experience (v1.20: Poison Blade 25, Assassin's Apprentice 95)", () => {
     const rating = warbandRating(index, mercilessTyrant());
-    expect(rating.cost).toBe(927);
-    expect(rating.total).toBe(927 + 62 + 41 + 44 + 15 + 24);
+    expect(rating.cost).toBe(937);
+    expect(rating.total).toBe(937 + 62 + 41 + 44 + 15 + 24);
   });
 });
 
@@ -222,5 +222,37 @@ describe("skills and spells", () => {
     expect(codes(two)).not.toContain("spell.recruitmentCount");
     const wrongLore = withFighter(w, "priest", { spellIds: ["fetid-blades", "doom"] });
     expect(codes(wrongLore)).toContain("spell.notKnownLore");
+  });
+});
+
+describe("playtest v1.20", () => {
+  it("the assassins use the Main List and the Assassin List, no longer the Champion List (p. 95, 98)", () => {
+    expect(index.fighters.get("nightfang-assassin")?.allowedWargearLists).toEqual(["main", "assassin"]);
+    const stars = withFighter(mercilessTyrant(), "apprentice", {
+      wargearIds: ["sword", "ensorcelled-throwing-stars"],
+    });
+    expect(codes(stars)).not.toContain("wargear.notAllowed");
+    const plate = withFighter(mercilessTyrant(), "apprentice", { wargearIds: ["sword", "full-plate"] });
+    expect(codes(plate)).toContain("wargear.notAllowed");
+  });
+
+  it("the assassins gain Uncanny Dodge and the Apprentice hits on 3+", () => {
+    const apprentice = index.fighters.get("assassins-apprentice");
+    expect(apprentice?.specialRules.map((r) => r.id)).toEqual(["one-cut-one-kill", "uncanny-dodge"]);
+    expect(apprentice?.stats.bl).toBe(3);
+    expect(apprentice?.cost).toBe(95);
+  });
+
+  it("the Clan Banner is in the Main List at 15 silver and the Flame-Canister costs 40", () => {
+    const list = (id: string) => faction.armouryLists.find((l) => l.id === id)?.entries ?? [];
+    expect(list("main")).toContainEqual({ wargearId: "clan-banner", cost: 15 });
+    expect(list("champion").some((e) => e.wargearId === "clan-banner")).toBe(false);
+    expect(index.wargear.get("flame-canister")?.cost).toBe(40);
+  });
+
+  it("the Scrap-heap Armourer replaces the Smuggler's Den (p. 84)", () => {
+    const ids = faction.strongholdUpgrades.map((u) => u.id);
+    expect(ids).toContain("scrap-heap-armourer");
+    expect(ids).not.toContain("smugglers-den");
   });
 });
