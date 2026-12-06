@@ -11,12 +11,15 @@
 Les changements notables du projet sont listés ici. Le format suit
 [Keep a Changelog 1.1.0](https://keepachangelog.com/fr/1.1.0/) et le projet
 applique le [versionnage sémantique](https://semver.org/lang/fr/spec/v2.0.0.html).
-La version des règles du jeu est indiquée à part (version de test 1.11).
+La version des règles du jeu est indiquée à part (version de test 1.20).
 
 ## [Non publié]
 
 ### Ajouté
 
+- Nouvelle faction : les Spectres de la Nuit (Nachtwraiths), avec leurs 4 origines et repaires, 12 combattants, l'Armurerie spectrale, deux domaines de magie et deux tables de compétences (version de test 1.20). Le livre ne leur donne pas de table de noms : le bouton de nom au hasard des combattants est masqué pour cette faction.
+- Scénarios : nouveaux scénarios VIII, Brûlez la sorcière, et IX, Rumeurs de reliques (version de test 1.20).
+- Liseuse des règles : nouveaux chapitres "Spectres de la Nuit" et "Modifications de la v1.20".
 - Scénarios : nouveau scénario VII, Les Salles en ruine, avec ses trois rebondissements et leurs tables de fouille (version de test 1.11).
 - Liseuse des règles : nouveau chapitre "Modifications de la v1.11", qui liste ce que change la version de test 1.11.
 - Mercenaires de la Guilde : les noms au hasard utilisent désormais les trois tables du livre, prénoms masculins, prénoms féminins et noms de famille (un prénom suivi d'un nom de famille).
@@ -26,7 +29,18 @@ La version des règles du jeu est indiquée à part (version de test 1.11).
 - Passage à la version de test 1.11 de Black Death City : traduction française, glossaire (31 nouveaux termes) et données mis à jour. Principaux changements de règles : jets de course et de charge, Mouvement de consolidation après une charge qui ne peut pas atteindre d'ennemi, règle d'infériorité numérique au corps à corps, marques de victoire dans tous les scénarios.
 - Scénarios : La Trouvaille devient le scénario V et La Rue de la mort le scénario VI ; un 6 sur la table des scénarios demande un second dé (1-3 La Rue de la mort, 4-6 Les Salles en ruine), que l'assistant de bataille lance de lui-même. Tous les scénarios suivent les objectifs, les rounds et les rebondissements de la v1.11.
 - Mercenaires de la Guilde : le Carreau explosif peut aussi être acheté dans la Liste des Chasseurs de sorcières. Le Cloître gangrené : Familier démoniaque à 30 pa partout.
-- Les numéros de page affichés dans l'application suivent le livre de la v1.11.
+- Passage à la version de test 1.20 de Black Death City : traduction française, glossaire (169 nouveaux termes) et données mis à jour. Principaux changements de règles : nouveau trait d'arme Fauchage, la Garde ne pare plus une touche critique, un renfort retardé arrive automatiquement au round suivant, les améliorations de repaire qui donnent un combattant ou un objet gratuit remplissent désormais un décompte, les Asservis ne sont plus privés de trésor.
+- Scénarios : la table des scénarios se lance avec 2D6, ce que l'assistant de bataille fait de lui-même ; La Trouvaille se joue autour d'une possession en ruine et deux rebondissements changent de nom.
+- Mercenaires de la Guilde : Bannière de la Guilde dans la Liste principale à 15 pa, Hache lourde 42, Lance-flammes 70, nouvelles Balles d'argent pour les Chasseurs de sorcières, Cri de ralliement et Se battre jusqu'au bout réécrits, lancement critique d'Essence curative sur 9+.
+- Vermineux : nouvelle Liste des Assassins et Esquive surnaturelle pour les assassins, Étoiles de jet ensorcelées, Cuirasse, Armurier de ferraille à la place du Repaire de contrebandiers, Courir les toits réécrit, plusieurs coûts modifiés (Maître artificier 125, Apprenti assassin 95, Apprenti artificier 80, Lame empoisonnée 25, Bonbonne à flammes 40, Bannière de clan 15).
+- Cabales de la Mort : Serviteur 0-1 avec Aux ordres du maître, Existence creuse pour les Asservis, Gardes squelettes de l'Ossuaire, Regard hypnotique et Marche de la mort réécrits, Bannière ancienne à 15 pa, aussi pour les Guerriers squelettes.
+- Le Cloître gangrené : les Cornes de bélier deviennent une arme utilisée après une charge, Sang noir et Réceptacle de la Pourriture noire réécrits, Icône du Cloître 15, Fronde 12, Hache lourde 42.
+- Un Homme de main peut prendre un objet de la Liste des Champions quand une liste de son propre parchemin le contient aussi, sans avertissement.
+- Les numéros de page affichés dans l'application suivent le livre de la v1.20.
+
+### Corrigé
+
+- Campagnes de groupe : une bataille du scénario VII ou d'un scénario suivant ne pouvait pas être enregistrée depuis l'assistant de bataille ; tous les scénarios du livre sont désormais acceptés.
 
 ## [1.4.0] - 2026-11-11
 

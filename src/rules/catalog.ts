@@ -31,102 +31,102 @@ export const RULES = {
   "data.unknownFaction": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 49, md: `${GENERAL} > Étape 1 - Choisir une faction` },
+    ref: { page: 55, md: `${GENERAL} > Étape 1 - Choisir une faction` },
   },
   "data.unknownOrigin": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 49, md: `${GENERAL} > Étape 2 - Choisir une origine` },
+    ref: { page: 55, md: `${GENERAL} > Étape 2 - Choisir une origine` },
   },
   "data.unknownFighter": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
+    ref: { page: 56, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
   },
   "data.unknownWargear": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 4 - Acheter l'équipement` },
+    ref: { page: 56, md: `${GENERAL} > Étape 4 - Acheter l'équipement` },
   },
   "data.unknownOption": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 108, md: `${DC} > Misbegotten` },
+    ref: { page: 116, md: `${DC} > Misbegotten` },
   },
-  "data.unknownSkill": { severity: "error", modes: BOTH, ref: { page: 51, md: `${GENERAL} > Compétences` } },
+  "data.unknownSkill": { severity: "error", modes: BOTH, ref: { page: 57, md: `${GENERAL} > Compétences` } },
   "data.unknownSpell": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 63, md: `${GM} > Domaines de magie des Guild Mercenaries` },
+    ref: { page: 69, md: `${GM} > Domaines de magie des Guild Mercenaries` },
   },
 
   "origin.missing": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 49, md: `${GENERAL} > Étape 2 - Choisir une origine` },
+    ref: { page: 55, md: `${GENERAL} > Étape 2 - Choisir une origine` },
   },
   "budget.exceeded": {
     severity: "error",
     modes: RECRUITMENT,
-    ref: { page: 49, md: `${GENERAL} > Mille pièces d'argent` },
+    ref: { page: 55, md: `${GENERAL} > Mille pièces d'argent` },
   },
   "budget.leftover": {
     severity: "warning",
     modes: RECRUITMENT,
-    ref: { page: 49, md: `${GENERAL} > Mille pièces d'argent` },
+    ref: { page: 55, md: `${GENERAL} > Mille pièces d'argent` },
   },
 
   "composition.notRecruitable": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 106, md: `${DC} > Lycanfell Beast` },
+    ref: { page: 114, md: `${DC} > Lycanfell Beast` },
     assumption: "A27",
   },
   "composition.maxFighters": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
+    ref: { page: 56, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
   },
   "composition.leaderCount": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
+    ref: { page: 56, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
   },
   "composition.leaderOrigin": {
     severity: "error",
     modes: RECRUITMENT,
-    ref: { page: 54, md: `${GM} > Origines` },
+    ref: { page: 60, md: `${GM} > Origines` },
     assumption: "A10",
   },
   "composition.promotedLeader": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 56, md: `${GM} > Mort d'un Chef` },
+    ref: { page: 62, md: `${GM} > Mort d'un Chef` },
     assumption: "A10",
   },
   "composition.categoryMax": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
+    ref: { page: 56, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
   },
   "composition.categoryMin": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
+    ref: { page: 56, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
   },
   "composition.profileLimit": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
+    ref: { page: 56, md: `${GENERAL} > Étape 3 - Recruter des combattants` },
   },
 
   "wargear.notAllowed": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 50, md: `${GENERAL} > Étape 4 - Acheter l'équipement` },
+    ref: { page: 56, md: `${GENERAL} > Étape 4 - Acheter l'équipement` },
   },
-  "wargear.fixedMissing": { severity: "error", modes: BOTH, ref: { page: 72, md: `${GM} > Hunting Dog` } },
-  "wargear.notPurchasable": { severity: "error", modes: BOTH, ref: { page: 72, md: `${GM} > Hunting Dog` } },
+  "wargear.fixedMissing": { severity: "error", modes: BOTH, ref: { page: 78, md: `${GM} > Hunting Dog` } },
+  "wargear.notPurchasable": { severity: "error", modes: BOTH, ref: { page: 78, md: `${GM} > Hunting Dog` } },
   "carry.melee": {
     severity: "error",
     modes: BOTH,
@@ -145,13 +145,13 @@ export const RULES = {
   "twoHanded.heldItemRanged": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 62, md: `${GM} > Objets tenus` },
+    ref: { page: 68, md: `${GM} > Objets tenus` },
     assumption: "A05",
   },
   "twoHanded.heldItemMelee": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 62, md: `${GM} > Objets tenus` },
+    ref: { page: 68, md: `${GM} > Objets tenus` },
     assumption: "A05",
   },
   "polearm.heldItem": {
@@ -169,9 +169,9 @@ export const RULES = {
   "wargear.restriction": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 61, md: `${GM} > Armure de plates` },
+    ref: { page: 67, md: `${GM} > Armure de plates` },
   },
-  "wargear.requires": { severity: "error", modes: BOTH, ref: { page: 61, md: `${GM} > Carreau explosif` } },
+  "wargear.requires": { severity: "error", modes: BOTH, ref: { page: 67, md: `${GM} > Carreau explosif` } },
   "rarity.exceeded": {
     severity: "error",
     modes: BOTH,
@@ -193,66 +193,66 @@ export const RULES = {
   "henchman.championItem": {
     severity: "info",
     modes: BOTH,
-    ref: { page: 58, md: `${GM} > Liste des Champions` },
+    ref: { page: 64, md: `${GM} > Liste des Champions` },
   },
 
   "skill.duplicate": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 51, md: `${GENERAL} > Pas de doublon` },
+    ref: { page: 57, md: `${GENERAL} > Pas de doublon` },
     assumption: "A08",
   },
-  "skill.notEligible": { severity: "error", modes: BOTH, ref: { page: 51, md: `${GENERAL} > Restrictions` } },
+  "skill.notEligible": { severity: "error", modes: BOTH, ref: { page: 57, md: `${GENERAL} > Restrictions` } },
   "skill.categoryOnly": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 104, md: `${DC} > Garde royale` },
+    ref: { page: 112, md: `${DC} > Garde royale` },
   },
   "skill.fixedMissing": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 67, md: `${GM} > Noble` },
+    ref: { page: 73, md: `${GM} > Noble` },
     assumption: "A08",
   },
   "skill.recruitmentCount": {
     severity: "error",
     modes: RECRUITMENT,
-    ref: { page: 51, md: `${GENERAL} > Étape 5 - Choisir les compétences` },
+    ref: { page: 57, md: `${GENERAL} > Étape 5 - Choisir les compétences` },
     assumption: "A08",
   },
 
   "spell.notKnownLore": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 63, md: `${GM} > Domaines de magie des Guild Mercenaries` },
+    ref: { page: 69, md: `${GM} > Domaines de magie des Guild Mercenaries` },
   },
   "spell.duplicateOnFighter": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 68, md: `${GM} > High Wizard of the Guild` },
+    ref: { page: 74, md: `${GM} > High Wizard of the Guild` },
     assumption: "A09",
   },
   "spell.recruitmentCount": {
     severity: "error",
     modes: RECRUITMENT,
-    ref: { page: 68, md: `${GM} > High Wizard of the Guild` },
+    ref: { page: 74, md: `${GM} > High Wizard of the Guild` },
   },
   "spell.sharedSignature": {
     severity: "info",
     modes: BOTH,
-    ref: { page: 68, md: `${GM} > High Wizard of the Guild` },
+    ref: { page: 74, md: `${GM} > High Wizard of the Guild` },
     assumption: "A09",
   },
 
   "fighter.optionCount": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 108, md: `${DC} > Misbegotten` },
+    ref: { page: 116, md: `${DC} > Misbegotten` },
   },
   "experience.notGained": {
     severity: "error",
     modes: BOTH,
-    ref: { page: 96, md: `${DC} > Squelettes et Asservis` },
+    ref: { page: 118, md: `${DC} > Guerrier squelette` },
     assumption: "A29",
   },
 

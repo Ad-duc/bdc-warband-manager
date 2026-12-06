@@ -419,7 +419,7 @@ export function BattleSetupPage({
             type="button"
             className="btn btn-solid"
             onClick={() => {
-              // v1.11, p. 35: a 6 asks for a second dice (Street of Death or Ruined Halls).
+              // v1.20, p. 35: the scenario table is rolled with 2D6, the two dice are added.
               pickScenario(scenarioNumberForRoll(chapter.table, rollD6(), rollD6()));
             }}
           >

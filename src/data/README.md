@@ -26,7 +26,7 @@ an error, so a typo cannot slip through.
 | French texts          | Clean text without the `(*original term*)` parentheses of the translation files. The interface shows the original term in a tooltip from the keyword and trait tables.                                                                                             |
 | Typography            | Straight quotes and apostrophes, simple hyphen, no em dash, no non-breaking or invisible space. The checker scans every file.                                                                                                                                      |
 | Header                | JSON has no comments, so each file starts with a `_header` object (file, role, author, created, license).                                                                                                                                                          |
-| Traceability          | Every entity has a `sourceRef`: `page` is the page printed in the VO playtest v1.10, `md` is `<file> > <heading>` in the French translation.                                                                                                                       |
+| Traceability          | Every entity has a `sourceRef`: `page` is the page printed in the VO playtest v1.20, `md` is `<file> > <heading>` in the French translation.                                                                                                                       |
 | Book cross references | "pg xx" / "p. xx" are kept as printed: the playtest has no page numbers there.                                                                                                                                                                                     |
 
 ## Value encoding
@@ -53,7 +53,7 @@ an error, so a typo cannot slip through.
 | `unarmedStrike` | Profile used by a fighter without a melee weapon (p. 24).                                      |
 | `rosterLimits`  | 5 holdings, 3 Black Rot boxes (Warband Roster).                                                |
 | `keywords`      | Every keyword with its kind: `category` (Leader...), `fighter` (Human...), `item` (Held Item). |
-| `weaponTraits`  | The 19 traits: key, bilingual name, unique reminder (glossary annex A), page of the full rule. |
+| `weaponTraits`  | The 21 traits: key, bilingual name, unique reminder (glossary annex A), page of the full rule. |
 | `conditions`    | Bloodied, Hidden, Poisoned.                                                                    |
 | `skillTables`   | Veteran Skills, open to any fighter.                                                           |
 | `campaign`      | Chapter 5 placeholders: status `not-published` and empty tables ready to be filled.            |
@@ -75,7 +75,7 @@ once. Readings of the preview are entries A44 to A51 and D11 of
 | `origins`                           | Imposed leader (`requiredLeaderId`, may be null), starting stronghold, extra rules.                                                                                                                                                |
 | `strongholds`                       | Flavour, income formula, rules, roster trackers (eg. bottles of vintage wine, initial `2d6`).                                                                                                                                      |
 | `campaignRules`, `leaderSuccession` | Faction campaign rules; who can replace a dead leader.                                                                                                                                                                             |
-| `nameTable`                         | D66 table, keys `"11"` to `"66"`.                                                                                                                                                                                                  |
+| `nameTable`                         | D66 table, keys `"11"` to `"66"`; null without one (Nachtwraiths).                                                                                                                                                                 |
 | `femaleNameTable`, `surnameTable`   | Book D66 tables of female names and surnames, null when the faction has none (Guild Mercenaries only, since v1.11).                                                                                                                |
 | `fighters`                          | Profiles: category, keywords, cost, `limit` (1 for "0-1"), stats, allowed armoury lists, fixed wargear, starting experience, known lores, recruitment grants, special rules, quote.                                                |
 | `wargear`                           | Every weapon, armour and item of the faction armoury with its reference price, profile, traits, armour value, item keywords, rarity, requirements (`requires`), restrictions (`restrictions`), granted extra attack and rule text. |
@@ -108,7 +108,7 @@ once. Readings of the preview are entries A44 to A51 and D11 of
 - Fighter `options` (optional, default `null`): `{ max, choices }` bought at recruitment; a choice has a `cost`, a `statSet` (Move, Life) and `addKeywords` (Misbegotten mutations).
 - Fighter `formOf` (optional, default `null`): alternate form of another profile, never recruited (Lycanfell Beast).
 - Skill `onlyCategories` (optional, default `[]`): categories allowed to pick the skill (Kingsguard: champion).
-- Keyword `gainsNoExperience` (optional, default `false`): fighters with it never gain experience (Thrall).
+- Keyword `gainsNoExperience` (optional, default `false`): fighters with it never gain experience. No keyword uses it since v1.20: a fighter with the `hollow-existence` special rule never gains experience (Thralls of the Death Covens, Grave Wretch).
 - Spell types: `attack`, `enchant`, `cantrip`, `hex`, `healing`, `aura`, `summon`.
 - `profileLimits[].limit` set to `null` lifts the limit (Knights-Militant: any number of Cloister Knights).
 - Faction `epithetTable` (optional, default `null`): D66 epithets with both languages (Blighted Cloister).

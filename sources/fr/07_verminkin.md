@@ -19,7 +19,7 @@ Cette section contient toutes les règles pour recruter une bande (*warband*) de
 
 ## Origines (*Origins*)
 
-Avant d'engager le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) s'accompagne de règles spéciales (*special rule*) et de restrictions différentes. Vous trouverez les repaires (*stronghold*) à la page suivante.
+Avant de recruter le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) s'accompagne de règles spéciales (*special rule*) et de restrictions différentes. Vous trouverez les repaires (*stronghold*) à la page suivante.
 
 ### Acolytes de la peste (*Acolytes of Plague*)
 
@@ -78,10 +78,12 @@ Chaque bande (*warband*) de Vermineux (*Verminkin*) contrôle l'un des **repaire
 ### Poste d'observation caché (*Hidden Vantage*)
 
 > Située près de l'ancien district du marché de la Cité (*the City*), cette tour en ruine n'est désormais accessible que par les toits environnants.
+>
+> Avec ce poste d'observation caché pour repaire (*stronghold*) dans la Cité (*the City*), les guerriers de cette bande (*warband*) peuvent encercler leurs ennemis et leur tendre des embuscades depuis les hauteurs.
 
 **Règles spéciales (*Special Rules*)**
 
-**Courir les toits (*Run the Roofs*) :** pendant le déploiement (*deployment*), si le scénario vous demande de placer des combattants (*fighter*) près d'un point d'entrée (*entry point*), par exemple entièrement à 6" ou moins d'un point d'entrée (*entry point*), vous pouvez choisir jusqu'à 1D3 de ces combattants (*fighter*) pour les placer, à la place, sur les toits. Dans ce cas, ces combattants (*fighter*) peuvent être placés n'importe où sur le champ de bataille (*battlefield*), à un endroit qui est entièrement à 12" ou moins horizontalement du centre du champ de bataille (*centre of the battlefield*), à plus de 9" de tous les combattants ennemis (*enemy fighter*) et qui est à 3" ou plus verticalement au-dessus du sol du champ de bataille (*battlefield floor*).
+**Courir les toits (*Run the Roofs*) :** chaque fois qu'un combattant allié (*friendly fighter*) obtient le résultat "Débordement (*Outflank*)" sur la table des renforts (*Reinforcements Table*), vous pouvez placer ce combattant (*fighter*) n'importe où sur le champ de bataille (*battlefield*), à un endroit situé à 3" ou plus verticalement au-dessus du sol du champ de bataille (*battlefield floor*) et à plus de 6" de tous les combattants ennemis (*enemy fighter*).
 
 ### Atelier branlant (*Rickety Workshop*)
 
@@ -101,7 +103,7 @@ Chaque bande (*warband*) de Vermineux (*Verminkin*) contrôle l'un des **repaire
 
 **Fosses de combat (*Fighting Pits*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), vous pouvez choisir 2 combattants alliés (*friendly fighter*) Champions ou Hommes de main (*Henchman*) qui n'ont pas été mis hors de combat (*taken down*) au cours de la bataille pour qu'ils s'affrontent dans les fosses (*pit*). Résolvez le combat comme suit :
 
-Choisissez 1 des combattants (*fighter*) : vous le jouez, et votre adversaire joue l'autre. Les 2 combattants (*fighter*) sont placés engagés au corps à corps (*engaged in melee*). Effectuez un jet de départage (*roll-off*), puis alternez les actions d'Attaque au corps à corps (*Melee Attack Action*), en commençant par le vainqueur. Les combattants (*fighter*) ne peuvent effectuer aucune autre action ni aucun autre Mouvement (*Move*). Continuez d'alterner les actions d'Attaque au corps à corps (*Melee Attack Action*) jusqu'à ce que 1 combattant (*fighter*) soit mis hors de combat (*taken down*). Ce dernier subit une blessure (*injury*) normalement. L'autre combattant (*fighter*) est le vainqueur et gagne 10 d'expérience bonus (*bonus experience*).
+Choisissez 1 des combattants (*fighter*) : vous le jouez, et votre adversaire joue l'autre. Les 2 combattants (*fighter*) sont placés engagés au corps à corps (*engaged in melee*). Effectuez un jet de départage (*roll-off*), puis alternez les actions d'Attaque au corps à corps (*Melee Attack Action*), en commençant par le vainqueur. Les combattants (*fighter*) ne peuvent effectuer aucune autre action, actions bonus (*bonus action*) comprises, ni aucun autre Mouvement (*Move*). Continuez d'alterner les actions d'Attaque au corps à corps (*Melee Attack Action*) jusqu'à ce que 1 combattant (*fighter*) soit mis hors de combat (*taken down*). Ce dernier subit une blessure (*injury*) normalement. L'autre combattant (*fighter*) est le vainqueur et gagne 10 d'expérience bonus (*bonus experience*).
 
 ## Améliorations de repaire (*Stronghold Upgrades*)
 
@@ -117,7 +119,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 
 > Vous ordonnez à vos sous-fifres de construire des enclos sous le repaire (*stronghold*), où des rats géants sont gardés et élevés en grand nombre. Les jeunes sont vite prêts à rejoindre la bande (*warband*).
 
-**Rat élevé (*Raised Rat*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), vous pouvez lancer un dé. Sur 5+, vous pouvez recruter (*recruit*) 1 Rat géant (*Giant Rat*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*).
+**Rat élevé (*Raised Rat*) :** tenez un décompte d'élevage (*breeding tally*) sur votre feuille de bande (*Warband Roster*). À l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez un dé et ajoutez-le au décompte (*tally*). Ensuite, si le décompte (*tally*) est de 5 ou plus, vous pouvez recruter (*recruit*) 1 Rat géant (*Giant Rat*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*) et remettre le décompte (*tally*) à zéro.
 
 ### Antre du sorcier (*Warlock's Den*)
 
@@ -129,10 +131,11 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 
 > Un Maître artificier (*Sparkseer*) dérangé, connu pour mener d'étranges expériences sur les Rats-mutants (*Rat-Mutant*), est fait prisonnier par votre bande (*warband*). Il implore votre pitié et promet d'"améliorer" vos propres créatures, pourvu qu'on lui fournisse les matériaux nécessaires...
 
-**Coudre et greffer (*Stitch and Splice*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), pour chaque combattant allié (*friendly fighter*) qui n'est pas une Bête (*non-Beast*) et qui a été tué (*killed*) pendant cette même séquence d'après-bataille (*aftermath sequence*), vous pouvez choisir 1 des options suivantes :
+**Coudre et greffer (*Stitch and Splice*) :** chaque fois qu'un combattant allié (*friendly fighter*) qui n'est pas une Bête (*non-Beast*) est "tué" (*killed*) pendant la séquence d'après-bataille (*aftermath sequence*), vous pouvez choisir 1 des options suivantes :
 
-- **Membres recousus (*Stitched-limbs*) :** choisissez un Rat-mutant (*Rat-Mutant*) allié (*friendly*) et retirez-lui une blessure (*injury*), temporaire (*temporary*) ou permanente (*permanent*).
-- **Cerveaux greffés (*Spliced-brains*) :** choisissez un Rat-mutant (*Rat-Mutant*) allié (*friendly*) : il gagne 5 d'expérience bonus (*bonus experience*).
+- **Organes de rechange (*Spare Organs*) :** à l'étape 2 de cette même séquence d'après-bataille (*aftermath sequence*), quand vous effectuez un jet de blessure (*injury roll*) pour un Rat-mutant (*Rat-Mutant*) allié (*friendly*), faites deux jets et choisissez l'un des deux résultats.
+- **Membres recousus (*Stitched-limbs*) :** à l'étape 6 de cette même séquence d'après-bataille (*aftermath sequence*), choisissez un Rat-mutant (*Rat-Mutant*) allié (*friendly*) et retirez-lui une blessure (*injury*), temporaire (*temporary*) ou permanente (*permanent*).
+- **Cerveaux greffés (*Spliced-brains*) :** à l'étape 3 de cette même séquence d'après-bataille (*aftermath sequence*), choisissez un Rat-mutant (*Rat-Mutant*) allié (*friendly*) : il gagne 5 d'expérience bonus (*bonus experience*).
 
 ### Passerelles des toits (*Rooftop Ratways*)
 
@@ -140,11 +143,11 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 
 **Écumer la Cité (*Scour the City*) :** à chaque séquence d'après-bataille (*aftermath sequence*), vous gagnez 1 relance d'exploration (*exploration re-roll*).
 
-### Repaire de contrebandiers (*Smuggler's Den*)
+### Armurier de ferraille (*Scrap-heap Armourer*)
 
-> Vous étendez votre réseau de voleurs et de contrebandiers à travers la Cité (*the City*) et établissez un repaire caché où s'achètent et se vendent biens volés et marchandises illicites. Bientôt, toutes sortes de curieux trésors commencent à tomber entre vos mains.
+> Un amas de rebuts et de ferraille s'entasse contre le flanc de votre repaire (*stronghold*). Vous mettez vos vermineux au travail pour façonner des armures que vos guerriers porteront au combat.
 
-**Marchandises du marché noir (*Black Market Wares*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez un dé. Sur 4+, vous pouvez lancer une fois les dés sur la table des curiosités (*Curiosity table*) (p. xx).
+**Vermine cuirassée (*Armoured Vermin*) :** jusqu'à 3 Hommes de main (*Henchman*) de votre bande (*warband*) peuvent être équipés d'une Cuirasse (*Cuirass*). De plus, tenez un décompte de l'armurier (*armourer tally*) sur votre feuille de bande (*Warband Roster*). À l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez un dé et ajoutez-le au décompte (*tally*). Ensuite, si le décompte (*tally*) est de 5 ou plus, vous pouvez ajouter une Cuirasse (*Cuirass*) à votre butin (*stash*) et remettre le décompte (*tally*) à zéro.
 
 ## Liste des combattants des Vermineux (*Verminkin Fighters List*)
 
@@ -155,7 +158,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 | Prêtre Véroleux (*Pox Priest*) | 170 pa |
 | Assassin Croc-de-Nuit (*Nightfang Assassin*) | 140 pa |
 | Seigneur de guerre Croc-de-Fer (*Ironfang Warlord*) | 135 pa |
-| Maître artificier (*Sparkseer*) | 130 pa |
+| Maître artificier (*Sparkseer*) | 125 pa |
 
 **Champions (0-3)**
 
@@ -163,9 +166,9 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 |---|---|
 | 0-1 Sorcier vermineux (*Verminkin Warlock*) | 125 pa |
 | 0-1 Apprenti véroleux (*Pox Priest's Apprentice*) | 125 pa |
-| Apprenti assassin (*Assassin's Apprentice*) | 90 pa |
+| Apprenti assassin (*Assassin's Apprentice*) | 95 pa |
 | Champion vermineux (*Verminkin Champion*) | 95 pa |
-| 0-2 Apprenti artificier (*Sparkseer's Apprentice*) | 85 pa |
+| 0-2 Apprenti artificier (*Sparkseer's Apprentice*) | 80 pa |
 
 **Hommes de main (*Henchmen*) (5+)**
 
@@ -216,6 +219,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 
 | Nom | Pièces d'argent |
 |---|---|
+| Bannière de clan (*Clan Banner*) | 15 pa |
 | Masque à gaz (*Gas Mask*) | 10 pa |
 | Grappin (*Grappling Hook*) | 5 pa |
 | Filet (*Net*) | 30 pa |
@@ -238,7 +242,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 |---|---|
 | Gatling lourde (*Heavy Gatling Gun*) | 110 pa |
 | Lance-orbes (*Orb Launcher*) | 100 pa |
-| Bonbonne à flammes (*Flame-Canister*) | 50 pa |
+| Bonbonne à flammes (*Flame-Canister*) | 40 pa |
 
 **Armures (*Armour*)**
 
@@ -253,7 +257,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 | Nom | Pièces d'argent |
 |---|---|
 | Hallebarde ensorcelée (*Ensorcelled Halberd*) | 48 pa |
-| Lame empoisonnée (*Poison Blade*) | 20 pa |
+| Lame empoisonnée (*Poison Blade*) | 25 pa |
 
 **Armes à distance (*Ranged Weapons*)**
 
@@ -266,6 +270,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 
 | Nom | Pièces d'argent |
 |---|---|
+| Cuirasse (*Cuirass*) | 20 pa |
 | Armure de plates (*Full-plate*) | 40 pa |
 
 **Objets (*Items*)**
@@ -273,7 +278,26 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 | Nom | Pièces d'argent |
 |---|---|
 | Rat-bombe (*Bomb Rat*) | 25 pa |
-| Bannière de clan (*Clan Banner*) | 25 pa |
+
+### Liste des Assassins (*Assassin List*)
+
+**Armes de corps à corps (*Melee Weapons*)**
+
+| Nom | Pièces d'argent |
+|---|---|
+| Lame empoisonnée (*Poison Blade*) | 25 pa |
+
+**Armes à distance (*Ranged Weapons*)**
+
+| Nom | Pièces d'argent |
+|---|---|
+| Étoiles de jet ensorcelées (*Ensorcelled Throwing Stars*) | 20 pa |
+
+**Objets (*Items*)**
+
+| Nom | Pièces d'argent |
+|---|---|
+| Rat-bombe (*Bomb Rat*) | 25 pa |
 
 ### Liste des Artificiers (*Sparkseer List*)
 
@@ -289,7 +313,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 |---|---|
 | Lance-éclairs (*Arc-Lightning Gun*) | 90 pa |
 | Lance-roquettes (*Rocket Launcher*) | 75 pa |
-| Bonbonne à flammes (*Flame-Canister*) | 50 pa |
+| Bonbonne à flammes (*Flame-Canister*) | 40 pa |
 | Fusil long (*Long Rifle*) | 70 pa |
 
 **Objets (*Items*)**
@@ -311,7 +335,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 | Nom | Pièces d'argent |
 |---|---|
 | Lance-éclairs (*Arc-Lightning Gun*) | 90 pa |
-| Bonbonne à flammes (*Flame-Canister*) | 50 pa |
+| Bonbonne à flammes (*Flame-Canister*) | 40 pa |
 
 **Objets (*Items*)**
 
@@ -360,7 +384,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 | Griffe de fer (*Iron Claw*) | 4 | - | 1 | 1 | Main secondaire (*Off-hand*) | 12 pa |
 | Morsure infecte (*Nasty Bite*) | 4 | - | 1 | 1 | Arme naturelle (*Natural Weapon*), Poison | - |
 | Griffe démesurée (*Oversized Claw*) | 3 | - | 2 | 1D3+1 | Contondant (*Bludgeon*), Arme naturelle (*Natural Weapon*) | - |
-| Lame empoisonnée (*Poison Blade*) | 3 | -1 | 1 | 1D3 | Garde (*Guard*), Main secondaire (*Off-hand*), Poison | 20 pa |
+| Lame empoisonnée (*Poison Blade*) | 3 | -1 | 1 | 1D3 | Garde (*Guard*), Main secondaire (*Off-hand*), Poison | 25 pa |
 | Lame de Rat-mutant (*Rat-Mutant Blade*) | 3 | -1 | 2 | 1D3+1 | Main secondaire (*Off-hand*) | 36 pa |
 | Foreuse à étincelles (*Spark-Drill*) | 3 | -3 | 1 | 1D3+1 | Arcanique (*Arcane*), À deux mains (*Two-handed*) | 62 pa |
 | Poings à étincelles (*Spark-Powered Fists*) | 3 | -2 | 2 | 1D3+1 | Arcanique (*Arcane*), Contondant (*Bludgeon*), À deux mains (*Two-handed*) | 60 pa |
@@ -391,7 +415,7 @@ Voir les règles complètes aux pages xx-xx.
 |---|---|---|---|---|---|---|---|
 | Lance-éclairs (*Arc-Lightning Gun*) | 18" | 6 | - | 1 | 1D3 | Arcanique (*Arcane*), Lourd (*Heavy*), Incident de tir (*Misfire*), Rare 0-1, À deux mains (*Two-handed*), Salve (*Volley*) | 90 pa |
 | Pistolet à poudre noire (*Blackpowder Pistol*) | 12" | 1 | -1 | 2 | 1D6+1 | Incident de tir (*Misfire*), Rechargement (*Reload*) | 18 pa |
-| Bonbonne à flammes (*Flame-Canister*) | Flamme (*Flame*) | 1 | - | 1D3+1 | - | Flamme (*Flame*), Usage unique (*One-use*), Rare 0-2, Effroi (*Scare*) | 50 pa |
+| Bonbonne à flammes (*Flame-Canister*) | Flamme (*Flame*) | 1 | - | 1D3+1 | - | Flamme (*Flame*), Usage unique (*One-use*), Rare 0-2, Effroi (*Scare*) | 40 pa |
 | Gatling lourde (*Heavy Gatling Gun*) | 16" | 3 | -1 | 2 | 1D6+1 | Lourd (*Heavy*), Incident de tir (*Misfire*), Rare 0-1, À deux mains (*Two-handed*), Salve (*Volley*) | 110 pa |
 | Fusil long (*Long Rifle*) | 30" | 1 | -2 | 2 | 1D6+2 | Lourd (*Heavy*), Incident de tir (*Misfire*), À deux mains (*Two-handed*) | 70 pa |
 | Orbes explosifs (*Orb Bombs*) | 8" | 1 | - | 1D3+1 | - | Explosion (*Blast*), Usage unique (*One-use*), Rare 0-5 | 32 pa |
@@ -400,6 +424,7 @@ Voir les règles complètes aux pages xx-xx.
 | Lance-roquettes (*Rocket Launcher*) | 30" | 1 | -1 | 1D6+1 | - | Explosion (*Blast*), Lourd (*Heavy*), Incident de tir (*Misfire*), Usage unique (*One-use*), Rare 0-1, À deux mains (*Two-handed*) | 75 pa |
 | Fronde (*Sling*) | 16" | 1 | - | 1 | 1D3 | - | 12 pa |
 | Étoiles de jet (*Throwing Stars*) | 8" | 1 | - | 1 | 1D3 | Poison | 10 pa |
+| Étoiles de jet ensorcelées (*Ensorcelled Throwing Stars*) | 8" | 1 | - | 1 | 1D3 | Arcanique (*Arcane*), Poison | 20 pa |
 
 **Rappels des traits d'armes (*Weapon Trait Reminders*)**
 
@@ -421,6 +446,10 @@ Voir les règles complètes aux pages xx-xx.
 | Salve (*Volley*) | Plusieurs cibles à 3" ou moins |
 
 ## Armurerie des Vermineux - Armures et objets (*Verminkin Armoury - Armour & Items*)
+
+### Cuirasse (*Cuirass*) - 20 pa
+
+Valeur d'Armure (*Armour*) 5+
 
 ### Blindage lourd (*Heavy Plating*) - 30 pa
 
@@ -458,7 +487,7 @@ Quand la bombe explose, le gabarit d'explosion (*blast template*) est centré su
 
 Si le Rat géant (*Giant Rat*) est mis hors de combat (*taken down*) alors que la bombe n'a pas encore explosé, lancez un dé comme ci-dessus pour voir si elle explose ou non.
 
-### Bannière de clan (*Clan Banner*) - 25 pa
+### Bannière de clan (*Clan Banner*) - 15 pa
 
 Objet tenu (*Held Item*), Rare : 0-1
 
@@ -715,7 +744,7 @@ Une fois par bataille, ce combattant (*fighter*) peut utiliser l'action bonus (*
 
 ### Trop rusé pour mourir (*Too Cunning to Die*)
 
-Chaque fois que vous faites un jet sur la table des blessures (*Injury table*) pour ce combattant (*fighter*), vous pouvez faire deux jets et choisir l'un des deux résultats.
+Chaque fois que vous effectuez un jet de blessure (*injury roll*) pour ce combattant (*fighter*), faites deux jets et choisissez l'un des deux résultats.
 
 ### Maître de la sombre science (*Master of Dark Science*)
 
@@ -731,7 +760,7 @@ N'importe quel combattant (*fighter*) Vermineux (*Verminkin*)
 
 ### Impétueux (*Impetuous*)
 
-La première fois que ce combattant (*fighter*) effectue un Mouvement (*Move*) au cours de la bataille, il peut se déplacer (*move*) de 1D6" supplémentaires.
+Vous pouvez relancer (*re-roll*) les jets de charge (*charge roll*) effectués pour ce combattant (*fighter*).
 
 ### Grimpeur de murs (*Wall Scrambler*)
 
@@ -798,7 +827,7 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 |---|---|---|---|---|---|---|
 | 6" | 3+ | 4+ | 6+ | 4 | 3 | 6 |
 
-**Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste principale (*Main List*) et de la Liste des Champions (*Champion List*) de l'Armurerie des Vermineux (*Verminkin Armoury*).
+**Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste principale (*Main List*) et de la Liste des Assassins (*Assassin List*) de l'Armurerie des Vermineux (*Verminkin Armoury*).
 
 **Expérience de départ :** 60+1D6.
 
@@ -806,6 +835,7 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 
 - **Tueur accompli (*Skilled Killer*) :** quand ce combattant (*fighter*) est recruté, choisissez 1 compétence (*skill*) pour lui.
 - **Un coup, un mort (*One-cut, One-kill*) :** tant que ce combattant (*fighter*) a effectué une Charge (*Charge Move*) pendant la même activation, ses jets d'attaque (*attack roll*) des attaques au corps à corps (*melee attack*) obtiennent une touche critique (*critical hit*) sur un jet naturel (*natural roll*) de 5 ou de 6.
+- **Esquive surnaturelle (*Uncanny Dodge*) :** ignorez la valeur de Perforation (*Rend*) des attaques (*attack*) qui ciblent (*target*) ce combattant (*fighter*), sauf si l'arme a le trait d'arme (*weapon trait*) Explosion (*Blast*) ou Flamme (*Flame*).
 
 > "Éclaboussez les pavés de leur sang !"
 
@@ -829,7 +859,7 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 
 ### Maître artificier (*Sparkseer*)
 
-*Chef, Vermineux* (*Leader, Verminkin*) - 130 pa
+*Chef, Vermineux* (*Leader, Verminkin*) - 125 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
@@ -843,7 +873,7 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 
 - **Savoir-faire de bricoleur (*Tinkerer's Know-how*) :** quand ce combattant (*fighter*) est recruté, choisissez 1 compétence (*skill*) pour lui.
 - **Ingénierie folle (*Mad Engineering*) :** ce combattant (*fighter*) commence la bataille avec **1D3 points d'ingénierie** (*engineering points*). Une fois par activation, si ce combattant (*fighter*) n'est pas engagé au corps à corps (*engaged in melee*), il peut dépenser un de ses points d'ingénierie (*engineering points*) pour effectuer l'action bonus (*bonus action*) suivante :
-- **Ingénierie (*Engineer*) [Action bonus (*Bonus Action*)] :** choisissez comme cible (*target*) un combattant allié (*friendly fighter*) à 1" ou moins de ce combattant (*fighter*) et non engagé au corps à corps (*engaged in melee*), puis choisissez l'une des options suivantes :
+- **Ingénierie (*Engineer*) [Action bonus (*Bonus Action*)] :** choisissez comme cible (*target*) un combattant allié (*friendly fighter*) à 3" ou moins de ce combattant (*fighter*) et non engagé au corps à corps (*engaged in melee*), puis choisissez l'une des options suivantes :
   - Rafistoler (*Patch-up*) : si la cible (*target*) est un Engin (*Contraption*), elle est soignée (*heal*) de 1D3 points de vie (*life point*).
   - Trafiquer (*Soup-up*) : choisissez 1 des armes à distance (*ranged weapon*) de la cible (*target*) : elle est trafiquée (*souped-up*) jusqu'à la fin du round. Tant qu'une arme est trafiquée (*souped-up*), augmentez de 1 sa valeur de Perforation (*Rend*). Cependant, si elle subit un incident de tir (*misfire*), traitez le résultat comme un retour de flamme (*backfire*), sans faire de jet sur la table.
 
@@ -907,25 +937,26 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 
 ### Apprenti assassin (*Assassin's Apprentice*)
 
-*Champion, Vermineux, Assassin* (*Champion, Verminkin, Assassin*) - 90 pa
+*Champion, Vermineux, Assassin* (*Champion, Verminkin, Assassin*) - 95 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
-| 6" | 4+ | 4+ | 6+ | 4 | 3 | 5 |
+| 6" | 3+ | 4+ | 6+ | 4 | 3 | 5 |
 
-**Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste principale (*Main List*) et de la Liste des Champions (*Champion List*) de l'Armurerie des Vermineux (*Verminkin Armoury*).
+**Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste principale (*Main List*) et de la Liste des Assassins (*Assassin List*) de l'Armurerie des Vermineux (*Verminkin Armoury*).
 
 **Expérience de départ :** 40+1D6.
 
 **Règles spéciales :**
 
 - **Un coup, un mort (*One-cut, One-kill*) :** tant que ce combattant (*fighter*) a effectué une Charge (*Charge Move*) pendant la même activation, ses jets d'attaque (*attack roll*) des attaques au corps à corps (*melee attack*) obtiennent une touche critique (*critical hit*) sur un jet naturel (*natural roll*) de 5 ou de 6.
+- **Esquive surnaturelle (*Uncanny Dodge*) :** ignorez la valeur de Perforation (*Rend*) des attaques (*attack*) qui ciblent (*target*) ce combattant (*fighter*), sauf si l'arme a le trait d'arme (*weapon trait*) Explosion (*Blast*) ou Flamme (*Flame*).
 
 > "Tu ne me verras pas venir, Guildien (*Guilder*)..."
 
 ### 0-2 Apprenti artificier (*Sparkseer's Apprentice*)
 
-*Champion, Vermineux* (*Champion, Verminkin*) - 85 pa
+*Champion, Vermineux* (*Champion, Verminkin*) - 80 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
@@ -938,7 +969,7 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 **Règles spéciales :**
 
 - **Ingénierie folle (*Mad Engineering*) :** ce combattant (*fighter*) commence la bataille avec **1D3 points d'ingénierie** (*engineering points*). Une fois par activation, si ce combattant (*fighter*) n'est pas engagé au corps à corps (*engaged in melee*), il peut dépenser un de ses points d'ingénierie (*engineering points*) pour effectuer l'action bonus (*bonus action*) suivante :
-- **Ingénierie (*Engineer*) [Action bonus (*Bonus Action*)] :** choisissez comme cible (*target*) un combattant allié (*friendly fighter*) à 1" ou moins de ce combattant (*fighter*) et non engagé au corps à corps (*engaged in melee*), puis choisissez l'une des options suivantes :
+- **Ingénierie (*Engineer*) [Action bonus (*Bonus Action*)] :** choisissez comme cible (*target*) un combattant allié (*friendly fighter*) à 3" ou moins de ce combattant (*fighter*) et non engagé au corps à corps (*engaged in melee*), puis choisissez l'une des options suivantes :
   - Rafistoler (*Patch-up*) : si la cible (*target*) est un Engin (*Contraption*), elle est soignée (*heal*) de 1D3 points de vie (*life point*).
   - Trafiquer (*Soup-up*) : choisissez 1 des armes à distance (*ranged weapon*) de la cible (*target*) : elle est trafiquée (*souped-up*) jusqu'à la fin du round. Tant qu'une arme est trafiquée (*souped-up*), augmentez de 1 sa valeur de Perforation (*Rend*). Cependant, si elle subit un incident de tir (*misfire*), traitez le résultat comme un retour de flamme (*backfire*), sans faire de jet sur la table.
 
@@ -1036,6 +1067,18 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 | Vermin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement |
 | Flame Canister | Bonbonne à flammes | Armes à distance |
 
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| Armoured Vermin | Vermine cuirassée | Repaires et règles de repaire |
+| breeding tally | décompte d'élevage | Repaires et règles de repaire |
+| Scrap-heap Armourer | Armurier de ferraille | Repaires et règles de repaire |
+| Spare Organs | Organes de rechange | Repaires et règles de repaire |
+| Assassin List | Liste des Assassins | Armureries et listes d'équipement |
+| Ensorcelled Throwing Stars | Étoiles de jet ensorcelées | Armes à distance |
+| Uncanny Dodge | Esquive surnaturelle | Règles spéciales de combattants |
+
 ## Notes du traducteur
 
 Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes marquées (v1.11).
@@ -1091,3 +1134,12 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 79 (v1.10) : Hallebarde ensorcelée à 48 pa ; elle, la Hallebarde et la Lance gagnent Arme d'hast (*Polearm*), les deux hallebardes perdent Encombrant.
 - p. 85 (v1.10) : Trop rusé pour mourir : "Injury table" remplace "lasting injury table".
 - p. 79 à 96 (v1.11) : la faction est décalée de 4 pages. Corrections de la VO sans effet en VF : "3" or more" (Courir les toits), "Roll off", "Your Verminkin", "its Rend value" (Gonflage), "a Crushing Bulk melee weapon", "set up".
+- Les notes marquées (v1.20) citent les pages imprimées de la VO v1.20 : toute la faction commence 4 pages plus loin qu'en v1.11 (p. 81 à 100).
+- p. 83 (v1.20) : Poste d'observation caché : nouveau paragraphe d'ambiance et règle Courir les toits réécrite (placement en hauteur sur un résultat Débordement, au lieu de 1D3 combattants au déploiement). Fosses de combat : "(including bonus actions)" ajouté.
+- p. 84 (v1.20) : Enclos d'élevage : "breeding tally", décompte à 5. Greffeur : chaque option précise son étape et une troisième option, Organes de rechange (*Spare Organs*), est ajoutée ; la VO met "killed" entre guillemets. Le Repaire de contrebandiers (*Smuggler's Den*) disparaît, remplacé par l'Armurier de ferraille (*Scrap-heap Armourer*). L'ordre des améliorations change sur la page ; celui de la VF est conservé.
+- p. 85 (v1.20) : Maître artificier à 125 pa (ex 130), Apprenti assassin à 95 pa (ex 90), Apprenti artificier à 80 pa (ex 85). La VO écrit désormais "Rat-Mutant" partout.
+- p. 86 (v1.20) : nouvelle Liste des Assassins ; la Bannière de clan passe dans la Liste principale à 15 pa (ex 25 pa, Liste des Champions) ; la Cuirasse entre dans la Liste des Champions ; Lame empoisonnée à 25 pa (ex 20) ; Bonbonne à flammes à 40 pa (ex 50).
+- p. 88 (v1.20) : nouvelle arme Étoiles de jet ensorcelées, placée en fin de tableau par la VO ; rangée ici après les Étoiles de jet.
+- p. 89 et 90 (v1.20) : la VO sépare "Vermin Armoury - Armour" et "Vermin Armoury - Items" et ajoute la Cuirasse ; la VF garde une seule section. Le Blindage lourd écrit "Armour (5+)" et les autres armures "Armour value".
+- p. 93 et 94 (v1.20) : Trop rusé pour mourir : "make an injury roll... roll twice" (le jet double n'est plus facultatif). Impétueux est remplacé : relance des jets de charge.
+- p. 95 et 98 (v1.20) : l'Assassin Croc-de-Nuit et l'Apprenti assassin utilisent la Liste des Assassins et gagnent Esquive surnaturelle (*Uncanny Dodge*) ; l'Apprenti passe à Lame 3+. Ingénierie : portée de 3" (ex 1").

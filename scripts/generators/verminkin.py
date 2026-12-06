@@ -1,7 +1,7 @@
 """
 File:     scripts/generators/verminkin.py
 Role:     Builds the Verminkin faction data from 07_verminkin.md (French texts
-          extracted and cleaned) and the English playtest v1.11 texts typed
+          extracted and cleaned) and the English playtest v1.20 texts typed
           below (typos fixed, see RULES_ASSUMPTIONS.md D03).
 Author:   Adrien Duclaud
 Created:  2026-10-12
@@ -135,12 +135,13 @@ def build(md_path):
           ("vector-of-plague", "Vector of Plague", "Vecteur de peste",
            "Each battle, a friendly fighter gains a level of Black Rot, they earn 5 bonus experience.")]),
         ("hidden-vantage", "Hidden Vantage", "Poste d'observation caché",
-         "Situated near the City's old market district, this ruined tower is now only accessible from the surrounding rooftops.",
+         "Situated near the City's old market district, this ruined tower is now only accessible from the surrounding rooftops.\n"
+         "With this hidden vantage as their stronghold within the City, the warriors of this warband are able to encircle "
+         "their enemies and ambush them from above.",
          [("run-the-roofs", "Run the Roofs", "Courir les toits",
-           "During deployment, if the scenario instructs you to set up fighters near an entry point (for example, wholly within 6\" of an "
-           "entry point) you can pick up to d3 of those fighters to instead be set up on the roofs. If you do so, these "
-           "fighters can be set up anywhere on the battlefield that is wholly within 12\" horizontally of the centre of the "
-           "battlefield, is more than 9\" from all enemy fighters, and is 3\" or more vertically above the battlefield floor.")]),
+           "Each time a friendly fighter gets the 'Outflank' result on the reinforcement table, you can set up the "
+           "fighter anywhere on the battlefield that is 3\" or more vertically above the battlefield floor and more than "
+           "6\" from all enemy fighters.")]),
         ("rickety-workshop", "Rickety Workshop", "Atelier branlant",
          "Erupting from a chasm in the city streets, this makeshift shanty of platforms and pulleys is wreathed in smoke "
          "as the Sparkseer's lackeys toil day and night, assembling bizarre contraptions from scavenged scrap.",
@@ -157,7 +158,7 @@ def build(md_path):
            "were not taken down in the battle to fight in the pits. Resolve the fight as follows:\n"
            "Pick 1 of the fighters to command and let your opponent command the other. The 2 fighters are placed engaged "
            "in melee. Roll-off and start alternating melee attack actions starting with the winner. The fighters cannot "
-           "make any other actions or moves. Alternate making melee attack actions until 1 fighter is taken down. That "
+           "make any other actions, (including bonus actions), or moves. Alternate making melee attack actions until 1 fighter is taken down. That "
            "fighter suffers an injury as normal. The other fighter is the winner and earns 10 bonus experience.")]),
     ]
     data["strongholds"] = []
@@ -188,8 +189,9 @@ def build(md_path):
          "You order your underlings to construct pens beneath the stronghold, where giant rats are kept and bred in "
          "great numbers. The young are soon ready to join the warband.",
          [("raised-rat", "Raised Rat", "Rat élevé",
-           "In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Giant Rat to your "
-           "warband for 0 silver.")]),
+           "Keep a breeding tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it "
+           "to the tally. Then, if the tally is 5 or more, you can recruit 1 Giant Rat to your warband for 0 silver and "
+           "reset the tally to zero.")]),
         ("warlocks-den", "Warlock's Den", "Antre du sorcier",
          "You construct a second warlock's den enabling you to bring another to your domain. Unsurprisingly, the two "
          "warlocks despise each other and are always trying to one-up the other.",
@@ -198,26 +200,31 @@ def build(md_path):
            "Warlock activates while they are within 6\" of another friendly Verminkin Warlock, they can attempt to "
            "one-up the other. If they do so, you can re-roll casting rolls for them that activation.")]),
         ("splicer", "Splicer", "Greffeur",
-         "A deranged Sparkseer, known for conducting strange experiments upon Rat Mutants, is taken captive by your "
+         "A deranged Sparkseer, known for conducting strange experiments upon Rat-Mutants, is taken captive by your "
          "warband. They beg for mercy and promise to \"enhance\" your own creatures, provided they are supplied with "
          "the necessary materials...",
          [("stitch-and-splice", "Stitch and Splice", "Coudre et greffer",
-           "In step 6 of the aftermath sequence, for each friendly non-Beast fighter that was killed in the same "
-           "aftermath sequence you can pick 1 of the following:\n"
-           "- Stitched-limbs: Pick a friendly Rat Mutant, remove an injury from it (temporary or permanent).\n"
-           "- Spliced-brains: Pick a friendly Rat Mutant, it earns 5 bonus experience.")]),
+           "Each time a friendly non-Beast fighter is 'killed' in the aftermath sequence you can pick 1 of the "
+           "following:\n"
+           "- Spare Organs: In step 2 of the same aftermath sequence, when making an injury roll for a friendly "
+           "Rat-Mutant, roll twice and pick either result.\n"
+           "- Stitched-limbs: In step 6 of the same aftermath sequence, pick a friendly Rat-Mutant and remove an injury "
+           "from it (temporary or permanent).\n"
+           "- Spliced-brains: In step 3 of the same aftermath sequence, pick a friendly Rat-Mutant, it earns 5 bonus "
+           "experience.")]),
         ("rooftop-ratways", "Rooftop Ratways", "Passerelles des toits",
          "Your verminkin construct a network of wooden beams, rope bridges and iron bars between the surrounding "
          "rooftops. These precarious walkways allow them to explore the City with ease, far above the streets below.",
          [("scour-the-city", "Scour the City", "Écumer la Cité",
            "Each aftermath sequence, you gain 1 exploration re-roll.")]),
-        ("smugglers-den", "Smuggler's Den", "Repaire de contrebandiers",
-         "You expand your network of thieves and smugglers throughout the City, establishing a hidden den where "
-         "stolen goods and illicit wares are bought and sold. Before long, all manner of curious treasures begin to "
-         "find their way into your possession.",
-         [("black-market-wares", "Black Market Wares", "Marchandises du marché noir",
-           "In step 6 of the aftermath sequence, roll a dice. On a 4+, you can roll once on the Curiosity table "
-           "(pg xx).")]),
+        # Replaces the Smuggler's Den since v1.20.
+        ("scrap-heap-armourer", "Scrap-heap Armourer", "Armurier de ferraille",
+         "A mass of junk and scrap metal is piled up by the side of your stronghold. You set your verminkin to work "
+         "fashioning armour for your warriors to wear in battle.",
+         [("armoured-vermin", "Armoured Vermin", "Vermine cuirassée",
+           "Up to 3 Henchmen in your warband can be equipped with Cuirass Armour. In addition, keep an armourer tally "
+           "on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if "
+           "the tally is 5 or more, you can add a Cuirass to your stash and reset the tally to zero.")]),
     ], 76)
     names = {}
     for l in section("Noms des Vermineux", level=2):
@@ -256,7 +263,7 @@ def build(md_path):
               purchasable=False, page=92, md="Rat géant"),
         melee("oversized-claw", "Oversized Claw", "Griffe démesurée", 0, 3, 0, 2, "d3+1", ["bludgeon", "natural-weapon"],
               purchasable=False, page=91, md="Rat-mutant"),
-        melee("poison-blade", "Poison Blade", "Lame empoisonnée", 20, 3, -1, 1, "d3", ["guard", "off-hand", "poison"]),
+        melee("poison-blade", "Poison Blade", "Lame empoisonnée", 25, 3, -1, 1, "d3", ["guard", "off-hand", "poison"]),
         melee("rat-mutant-blade", "Rat-Mutant Blade", "Lame de Rat-mutant", 36, 3, -1, 2, "d3+1", ["off-hand"]),
         melee("spark-drill", "Spark-Drill", "Foreuse à étincelles", 62, 3, -3, 1, "d3+1", ["arcane", "two-handed"]),
         melee("spark-powered-fists", "Spark-Powered Fists", "Poings à étincelles", 60, 3, -2, 2, "d3+1",
@@ -267,7 +274,7 @@ def build(md_path):
                ["arcane", "heavy", "misfire", "rare", "two-handed", "volley"], 1),
         ranged("blackpowder-pistol", "Blackpowder Pistol", "Pistolet à poudre noire", 18, 12, 1, -1, 2, "d6+1",
                ["misfire", "reload"]),
-        ranged("flame-canister", "Flame-Canister", "Bonbonne à flammes", 50, "flame", 1, 0, "d3+1", None,
+        ranged("flame-canister", "Flame-Canister", "Bonbonne à flammes", 40, "flame", 1, 0, "d3+1", None,
                ["flame", "one-use", "rare", "scare"], 2),
         ranged("heavy-gatling-gun", "Heavy Gatling Gun", "Gatling lourde", 110, 16, 3, -1, 2, "d6+1",
                ["heavy", "misfire", "rare", "two-handed", "volley"], 1),
@@ -280,11 +287,14 @@ def build(md_path):
                ["blast", "heavy", "misfire", "one-use", "rare", "two-handed"], 1),
         ranged("sling", "Sling", "Fronde", 12, 16, 1, 0, 1, "d3", []),
         ranged("throwing-stars", "Throwing Stars", "Étoiles de jet", 10, 8, 1, 0, 1, "d3", ["poison"]),
+        ranged("ensorcelled-throwing-stars", "Ensorcelled Throwing Stars", "Étoiles de jet ensorcelées", 20, 8, 1, 0, 1,
+               "d3", ["arcane", "poison"]),
     ]
 
 
     ITEMS = [
         # id, en name, fr heading, kind, cost, page, armour, rarity, held, en text, extra
+        ("cuirass", "Cuirass", "Cuirasse", "armour", 20, 81, 5, None, False, None, {}),
         ("heavy-plating", "Heavy Plating", "Blindage lourd", "armour", 30, 81, 5, None, False,
          "Subtract 1 from the Move value of fighters equipped with this armour.", {"stat_modifiers": {"mv": -1}}),
         ("warded-robes", "Warded Robes", "Robe de protection", "armour", 10, 81, 6, None, False,
@@ -307,7 +317,7 @@ def build(md_path):
          "Rend -2, Damage d3.\n"
          "If the Giant Rat is taken down and the bomb has not yet detonated, roll a dice as above to see if it "
          "detonates or not.", {}),
-        ("clan-banner", "Clan Banner", "Bannière de clan", "item", 25, 81, None, 1, True,
+        ("clan-banner", "Clan Banner", "Bannière de clan", "item", 15, 81, None, 1, True,
          "While this fighter is on the battlefield, you can re-roll flee tests.\n"
          "You can re-roll Willpower tests made by friendly fighters while they are within 12\" of this fighter and this "
          "fighter is visible to them.", {}),
@@ -350,7 +360,7 @@ def build(md_path):
             )
         wargear.append(
             gear(gid, en, fr, kind, cost, page, fr, armour=armour, rarity=rarity,
-                 keywords=["held-item"] if held else [], text=T(en_text, fr_text), **extra)
+                 keywords=["held-item"] if held else [], text=None if en_text is None else T(en_text, fr_text), **extra)
         )
     data["wargear"] = wargear
 
@@ -362,6 +372,7 @@ def build(md_path):
         ("main", "Main List", "Liste principale"),
         ("rat-mutant", "Rat-Mutant List", "Liste des Rats-mutants"),
         ("champion", "Champion List", "Liste des Champions"),
+        ("assassin", "Assassin List", "Liste des Assassins"),
         ("sparkseer", "Sparkseer List", "Liste des Artificiers"),
         ("contraption", "Contraption List", "Liste des Engins"),
         ("practitioner", "Practitioner List", "Liste des Praticiens"),
@@ -390,7 +401,7 @@ def build(md_path):
     ENGINEER_EN = (
         "This fighter begins the battle with d3 engineering points. Once per activation, if this fighter is not engaged "
         "in melee, they can spend one of their engineering points to make the following bonus action:\n"
-        "Engineer [Bonus Action]: Pick a friendly fighter within 1\" of this fighter, that is not engaged in melee, to be "
+        "Engineer [Bonus Action]: Pick a friendly fighter within 3\" of this fighter, that is not engaged in melee, to be "
         "the target and then pick one of the following options:\n"
         "- Patch-up: If the target is a Contraption, it heals d3 life.\n"
         "- Soup-up: Pick 1 of the target's ranged weapons to be souped-up until the end of the round. While a weapon is "
@@ -400,6 +411,11 @@ def build(md_path):
     ONE_CUT_EN = (
         "While this fighter has made a Charge Move in the same activation, its melee attack rolls score a critical hit "
         "on a natural roll of a 5 or 6."
+    )
+
+    UNCANNY_EN = (
+        "Ignore the Rend value for attacks that target this fighter unless the weapon has the Blast or Flame weapon "
+        "trait."
     )
 
     FIGHTERS = [
@@ -412,10 +428,11 @@ def build(md_path):
          "This fighter can be equipped with wargear from the Practitioner List from the Verminkin Armoury.",
          "Scurry forth, and bear the Black Rot!"),
         ("nightfang-assassin", "Nightfang Assassin", "leader", ["leader", "verminkin", "assassin"], 140, None,
-         (6, 3, 4, 6, 4, 3, 6), ["main", "champion"], [], (60, "d6"), [], (1, 0, None),
+         (6, 3, 4, 6, 4, 3, 6), ["main", "assassin"], [], (60, "d6"), [], (1, 0, None),
          [("skilled-killer", "Skilled Killer", "Tueur accompli", "When this fighter is recruited, pick 1 skill for them."),
-          ("one-cut-one-kill", "One-cut, One-kill", "Un coup, un mort", ONE_CUT_EN)],
-         "This fighter can be equipped with wargear from the Main List and Champion List from the Verminkin Armoury.",
+          ("one-cut-one-kill", "One-cut, One-kill", "Un coup, un mort", ONE_CUT_EN),
+          ("uncanny-dodge", "Uncanny Dodge", "Esquive surnaturelle", UNCANNY_EN)],
+         "This fighter can be equipped with wargear from the Main List and Assassin List from the Verminkin Armoury.",
          "Splatter the cobbles with their blood!"),
         ("ironfang-warlord", "Ironfang Warlord", "leader", ["leader", "verminkin"], 135, None,
          (6, 3, 4, 6, 4, 3, 6), ["main", "champion"], [], (60, "d6"), [], (2, 0, None),
@@ -423,7 +440,7 @@ def build(md_path):
            "When this fighter is recruited, pick 2 skills for them.")],
          "This fighter can be equipped with wargear from the Main List and Champion List from the Verminkin Armoury.",
          "Bring me the head of a Guilder, or I'll take yours!"),
-        ("sparkseer", "Sparkseer", "leader", ["leader", "verminkin"], 130, None,
+        ("sparkseer", "Sparkseer", "leader", ["leader", "verminkin"], 125, None,
          (6, 4, 4, 6, 4, 3, 5), ["main", "champion", "sparkseer"], [], (60, "d6"), [], (1, 0, None),
          [("tinkerers-know-how", "Tinkerer's Know-how", "Savoir-faire de bricoleur",
            "When this fighter is recruited, pick 1 skill for them."),
@@ -452,12 +469,13 @@ def build(md_path):
            "When this fighter is recruited, pick 1 skill for them.")],
          "This fighter can be equipped with wargear from the Main List and Champion List from the Verminkin Armoury.",
          "Let not a manling live!"),
-        ("assassins-apprentice", "Assassin's Apprentice", "champion", ["champion", "verminkin", "assassin"], 90, None,
-         (6, 4, 4, 6, 4, 3, 5), ["main", "champion"], [], (40, "d6"), [], (0, 0, None),
-         [("one-cut-one-kill", "One-cut, One-kill", "Un coup, un mort", ONE_CUT_EN)],
-         "This fighter can be equipped with wargear from the Main List and Champion List from the Verminkin Armoury.",
+        ("assassins-apprentice", "Assassin's Apprentice", "champion", ["champion", "verminkin", "assassin"], 95, None,
+         (6, 3, 4, 6, 4, 3, 5), ["main", "assassin"], [], (40, "d6"), [], (0, 0, None),
+         [("one-cut-one-kill", "One-cut, One-kill", "Un coup, un mort", ONE_CUT_EN),
+          ("uncanny-dodge", "Uncanny Dodge", "Esquive surnaturelle", UNCANNY_EN)],
+         "This fighter can be equipped with wargear from the Main List and Assassin List from the Verminkin Armoury.",
          "You won't see me coming, Guilder..."),
-        ("sparkseers-apprentice", "Sparkseer's Apprentice", "champion", ["champion", "verminkin"], 85, 2,
+        ("sparkseers-apprentice", "Sparkseer's Apprentice", "champion", ["champion", "verminkin"], 80, 2,
          (6, 4, 4, 6, 4, 3, 4), ["main", "champion", "sparkseer"], [], (40, "d6"), [], (0, 0, None),
          [("mad-engineering", "Mad Engineering", "Ingénierie folle", ENGINEER_EN)],
          "This fighter can be equipped with wargear from the Main List, Champion List and Sparkseer List from the "
@@ -545,7 +563,7 @@ def build(md_path):
              "Attack! Attack! [Bonus Action]: Until the end of the round, add 1 to attack rolls for melee attacks made by "
              "friendly fighters, while they are within 9\" of this fighter."),
             ("too-cunning-to-die", "Too Cunning to Die", "Trop rusé pour mourir",
-             "Each time you roll on the Injury table for this fighter, you can roll twice and pick either result."),
+             "Each time you make an injury roll for this fighter, roll twice and pick either result."),
             ("master-of-dark-science", "Master of Dark Science", "Maître de la sombre science",
              "Add 3\" to the Range value of ranged weapons friendly fighters are equipped with while they are within 6\" "
              "of this fighter. In addition, you can re-roll misfire rolls made for friendly fighters while they are "
@@ -558,7 +576,7 @@ def build(md_path):
         ],
         "tunnel-runners": [
             ("impetuous", "Impetuous", "Impétueux",
-             "The first time this fighter makes a Move in battle, it can move an additional d6\"."),
+             "You can re-roll charge rolls made for this fighter."),
             ("wall-scrambler", "Wall Scrambler", "Grimpeur de murs",
              "This fighter can climb high terrain in the same manner as ladders. In addition, it can jump as far as its "
              "maximum move distance."),

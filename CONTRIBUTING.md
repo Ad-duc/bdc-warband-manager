@@ -47,10 +47,10 @@ npx playwright install --with-deps chromium firefox   # once, for the e2e tests
 The data lives in `src/data/*.json`; its format is described in
 `src/data/README.md`.
 
-| File                                                                | How it is maintained                                |
-| ------------------------------------------------------------------- | --------------------------------------------------- |
-| `common.json`, `guild-mercenaries.json`                             | By hand                                             |
-| `verminkin.json`, `death-covens.json`, `the-blighted-cloister.json` | Built by `scripts/generators/` from the translation |
+| File                                                                                     | How it is maintained                                |
+| ---------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| `common.json`, `guild-mercenaries.json`                                                  | By hand                                             |
+| `verminkin.json`, `death-covens.json`, `the-blighted-cloister.json`, `nachtwraiths.json` | Built by `scripts/generators/` from the translation |
 
 To change a generated faction, change its generator (or the translation), never
 the JSON directly, then:

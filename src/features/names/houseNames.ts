@@ -278,6 +278,36 @@ export const WARBAND_NAME_TABLES: Readonly<Record<string, WarbandNameTable>> = {
       "de la Charité Purulente",
     ],
   },
+  nachtwraiths: {
+    heads: [
+      "La Procession",
+      "Le Cortège",
+      "Les Ombres",
+      "Les Âmes",
+      "Le Choeur",
+      "Les Suaires",
+      "La Veillée",
+      "Les Lamentations",
+      "Les Égarés",
+      "La Cohorte",
+      "Les Lanternes",
+      "Le Glas",
+    ],
+    complements: [
+      "de la Lune pâle",
+      "du Hameau massacré",
+      "des Fosses communes",
+      "de la Geôle",
+      "du Dernier Souffle",
+      "des Cierges noirs",
+      "de la Tour d'améthyste",
+      "du Canal mort",
+      "des Sans-Sépulture",
+      "de la Minuit",
+      "du Voile déchiré",
+      "des Regrets",
+    ],
+  },
 };
 
 function pickOne(list: readonly string[], random: RandomSource): string {

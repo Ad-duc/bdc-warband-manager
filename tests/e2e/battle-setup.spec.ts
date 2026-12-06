@@ -105,7 +105,7 @@ test("run a group campaign", async ({ page }) => {
     .getByLabel("Bande de la campagne")
     .selectOption({ label: "Les Rats" });
   await expect(page.getByTestId("underdog")).toHaveText("Outsider : Les Rats");
-  await page.getByRole("button", { name: "Lancer 1D6 sur la table des scénarios" }).click();
+  await page.getByRole("button", { name: "Lancer 2D6 sur la table des scénarios" }).click();
   await page.getByRole("radio", { name: "Les Rats" }).check();
   await page.getByRole("button", { name: "Enregistrer la bataille" }).click();
 
