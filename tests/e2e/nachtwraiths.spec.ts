@@ -37,10 +37,12 @@ test("start an Amethyst Scholars warband", async ({ page }) => {
   ).toContainText("30 pa");
 });
 
-test("the rules reader has the Nachtwraiths chapter and the v1.20 journal", async ({ page }) => {
+test("the rules reader has the Nachtwraiths chapter and the v1.20 and v1.21 journals", async ({ page }) => {
   await page.goto("./#/rules/nachtwraiths");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Spectres de la Nuit");
   await expect(page.getByRole("heading", { name: /Hameau massacré/ })).toBeVisible();
   await page.goto("./#/rules/journal-1-20");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("v1.11 > v1.20");
+  await page.goto("./#/rules/journal-1-21");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("v1.20 > v1.21");
 });

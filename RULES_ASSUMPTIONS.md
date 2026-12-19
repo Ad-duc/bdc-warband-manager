@@ -494,7 +494,10 @@ and charge moves and has no line for the consolidation move or the
 Outnumbered rule. Kept as printed in the translation. Same in v1.20
 (p. 196), which only follows the reinforcements table and adds Sweep.
 
-### A61 - Keywords of the Executioner and the Wraith Champion (open)
+### A61 - Keywords of the Executioner and the Wraith Champion (settled)
+
+Settled by v1.21 (p. 156 and 159): both scrolls now print "Wraith, Undead,
+Fly"; the data follows them and the reading below no longer applies.
 
 p. 155 and 158 (v1.20): the Executioner is printed "Leader, Mercenary, Human,
 Witch Hunter" and the Wraith Champion "Champion, Mercenary, Human", with no
@@ -507,20 +510,28 @@ affected by the Cursed Candelabra and the Twilight Lantern as Humans. The
 other reading (Leader or Champion, Wraith, Undead, Fly) is one line in
 `scripts/generators/nachtwraiths.py`.
 
-### A62 - Cost of the Banshee Witch (open)
+### A62 - Cost of the Banshee Witch (settled)
+
+Settled by v1.21 (p. 148 and 158): 135 silver in the fighters list and on
+the scroll; the data follows them and the reading below no longer applies.
 
 p. 147 and 157 (v1.20): 145 silver in the fighters list, 135 silver on her
 scroll. Read as 145, the cost of the fighters list, which is the one the data
 checker compares the data with. The translation keeps both values.
 
-### A63 - The Shade of the Old Village Hall (open)
+### A63 - The Shade of the Old Village Hall (settled)
+
+Settled by v1.21 (p. 146): Place of Gathering recruits a Grave Wretch.
 
 p. 145 (v1.20): Place of Gathering lets the warband "recruit a Shade", a
 profile that is in neither the fighters list nor the scrolls (a Grave Wretch,
 or a profile yet to come). The rule text is kept as printed and no profile is
 added.
 
-### A64 - List prices of the Spectral Armoury (open)
+### A64 - List prices of the Spectral Armoury (settled)
+
+Settled by v1.21 (p. 149): the Wretch List prints the Flail at 14 silver and
+the Cursed Candelabra at 15, as the other lists do.
 
 p. 148 (v1.20): the Cursed Candelabra costs 15 silver in the Champion List
 and on its description, 25 in the Wretch List; the Flail costs 14 in the
@@ -528,7 +539,11 @@ Wraith List and in the weapon table, 18 in the Wretch List. Read as printed:
 each list keeps its price (`armouryLists`), as the format allows; the checker
 reports both as warnings.
 
-### A65 - Halberd and Ensorcelled Scythe of the Nachtwraiths (open)
+### A65 - Halberd and Ensorcelled Scythe of the Nachtwraiths (settled)
+
+Settled by v1.21 (p. 149 and 155): the Halberd is in the Wraith List at 34
+silver and the Reaper skill only names the Scythe. The Reaper bonus is still
+not computed.
 
 p. 149 and 154 (v1.20): the Halberd is in the Spectral Armoury weapon table
 but in no armoury list, so no profile can buy it; the Reaper skill names an
@@ -551,6 +566,10 @@ while the score starts at 0. p. 54: First to Arrive lets the underdog deploy
 within 12" "instead of 6"", while the scenario already deploys within 12".
 Both kept as printed in the translation; the battle assistant shows the text
 and computes nothing from it.
+
+v1.21 (p. 55) replaces First to Arrive (the underdog adds 1 to run rolls in
+the first round): that half is settled. Pails of Water (p. 53 in v1.21) is
+unchanged and stays open.
 
 ## Data decisions
 
@@ -723,3 +742,31 @@ held the v1.10 pages, now follow v1.20 too (chapter 4 and the Guild
 Mercenaries 6 pages later than in v1.10, the Death Covens 8); the message
 for experience given to a fighter that earns none points to the Skeleton
 Warrior scroll (p. 118), where Hollow Existence is printed.
+
+### D15 - Move to playtest v1.21 (data)
+
+Decision 2026-12-19: the app follows v1.21, a corrective release published
+five days after v1.20. Changes carried into the data: `sourceVersion`; the
+page numbers, every printed page being 1 more than in v1.20 because the
+cover is now numbered (printed page = PDF page; the generators add 9 to the
+v1.10 pages they hold, 11 for The Blighted Cloister, 1 to the v1.20 pages of
+the Nachtwraiths), except the weapon traits, which move from p. 29-30 to
+p. 28-29, before the Ranged Attack and Hide actions.
+
+Nachtwraiths: Executioner and Wraith Champion with the keywords Wraith,
+Undead, Fly (A61); Banshee keyword on the Banshee Matriarch and the Banshee
+Witch; Banshee Witch at 135 silver with a Blade value of 4+ (A62); Halberd
+in the Wraith List (A65); new armoury list `wraith-ranged` (Wraith Ranged
+Weapon List) holding the Cursed Crossbow, open to the Wraith only, so the
+Wraith Lord, the Executioner and the Wraith Champion can no longer buy it: a
+saved warband that gave them one is reported by `wargear.notAllowed`, no
+migration removes it; Wretch List prices (A64); Place of Gathering and House
+of Mercy texts (A63).
+
+Rules with no data or code, carried in the translation only: the casting
+roll now includes the Willpower value of the caster (same total as before),
+the twists of scenario III score victory marks, First to Arrive of scenario
+IX adds 1 to run rolls (A67).
+
+The roster page of the diagnostics catalogue (`blackRot.full`, "Feuille de
+bande"), which still held a v1.03 page, now points to p. 198.

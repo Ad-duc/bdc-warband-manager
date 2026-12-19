@@ -90,7 +90,7 @@ def render(changes, old_name, new_name):
     lines = [
         f"# Rules diff {old_name} > {new_name}",
         "",
-        "Produced by scripts/watch/diff_versions.py. Pages are PDF pages (printed page = PDF page - 1).",
+        "Produced by scripts/watch/diff_versions.py. Pages are PDF pages (printed page = PDF page since v1.21, PDF page - 1 before).",
         "",
         f"- changed: {counts['changed']}",
         f"- added: {counts['added']}",

@@ -189,7 +189,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 |---|---|
 | Rat géant (*Giant Rat*) | 20 pa |
 
-## Armurerie des Vermineux (*Vermin Armoury*)
+## Armurerie des Vermineux (*Verminkin Armoury*)
 
 ### Liste principale (*Main List*)
 
@@ -367,7 +367,7 @@ Pendant la campagne, les bandes (*warband*) de Vermineux (*Verminkin*) peuvent a
 | Grimoire | 15 pa |
 | Cloche ensorcelée (*Ensorcelled Bell*) | 10 pa |
 
-## Armurerie des Vermineux - Armes de corps à corps (*Vermin Armoury - Melee Weapons*)
+## Armurerie des Vermineux - Armes de corps à corps (*Verminkin Armoury - Melee Weapons*)
 
 | Nom | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes | Pièces d'argent |
 |---|---|---|---|---|---|---|
@@ -409,7 +409,7 @@ Voir les règles complètes aux pages xx-xx.
 | Encombrant (*Unwieldy*) | -1 aux jets d'attaque |
 | Contournement (*Wrap*) | Ne peut ni parer ni être parée |
 
-## Armurerie des Vermineux - Armes à distance (*Vermin Armoury - Ranged Weapons*)
+## Armurerie des Vermineux - Armes à distance (*Verminkin Armoury - Ranged Weapons*)
 
 | Nom | Portée | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes | Pièces d'argent |
 |---|---|---|---|---|---|---|---|
@@ -1143,3 +1143,5 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 89 et 90 (v1.20) : la VO sépare "Vermin Armoury - Armour" et "Vermin Armoury - Items" et ajoute la Cuirasse ; la VF garde une seule section. Le Blindage lourd écrit "Armour (5+)" et les autres armures "Armour value".
 - p. 93 et 94 (v1.20) : Trop rusé pour mourir : "make an injury roll... roll twice" (le jet double n'est plus facultatif). Impétueux est remplacé : relance des jets de charge.
 - p. 95 et 98 (v1.20) : l'Assassin Croc-de-Nuit et l'Apprenti assassin utilisent la Liste des Assassins et gagnent Esquive surnaturelle (*Uncanny Dodge*) ; l'Apprenti passe à Lame 3+. Ingénierie : portée de 3" (ex 1").
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20.
+- p. 87 à 90 (v1.21) : les titres écrivent désormais "Verminkin Armoury" partout ("Vermin Armoury" jusqu'en v1.20) : même VF, terme original des titres mis à jour.

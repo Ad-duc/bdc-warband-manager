@@ -125,8 +125,8 @@ and "CONTRÔLE AVANT ENVOI"). In short:
 Remarque`, sorted by category then English term) with the remark
   "Ajout v<version>". A validated term is never changed without a question in
   the pull request.
-- Page numbers quoted in the translation are those printed in the VO (PDF page
-  minus 1).
+- Page numbers quoted in the translation are those printed in the VO (the PDF
+  page since v1.21, which numbers the cover; PDF page minus 1 up to v1.20).
 
 Then write the changelog of the version, modelled on
 `sources/fr/11_journal-modifications-1.03.md`:

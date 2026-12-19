@@ -11,7 +11,7 @@
 Les changements notables du projet sont listés ici. Le format suit
 [Keep a Changelog 1.1.0](https://keepachangelog.com/fr/1.1.0/) et le projet
 applique le [versionnage sémantique](https://semver.org/lang/fr/spec/v2.0.0.html).
-La version des règles du jeu est indiquée à part (version de test 1.20).
+La version des règles du jeu est indiquée à part (version de test 1.21).
 
 ## [Non publié]
 
@@ -20,6 +20,7 @@ La version des règles du jeu est indiquée à part (version de test 1.20).
 - Nouvelle faction : les Spectres de la Nuit (Nachtwraiths), avec leurs 4 origines et repaires, 12 combattants, l'Armurerie spectrale, deux domaines de magie et deux tables de compétences (version de test 1.20). Le livre ne leur donne pas de table de noms : le bouton de nom au hasard des combattants est masqué pour cette faction.
 - Scénarios : nouveaux scénarios VIII, Brûlez la sorcière, et IX, Rumeurs de reliques (version de test 1.20).
 - Liseuse des règles : nouveaux chapitres "Spectres de la Nuit" et "Modifications de la v1.20".
+- Liseuse des règles : nouveau chapitre "Modifications de la v1.21".
 - Scénarios : nouveau scénario VII, Les Salles en ruine, avec ses trois rebondissements et leurs tables de fouille (version de test 1.11).
 - Liseuse des règles : nouveau chapitre "Modifications de la v1.11", qui liste ce que change la version de test 1.11.
 - Mercenaires de la Guilde : les noms au hasard utilisent désormais les trois tables du livre, prénoms masculins, prénoms féminins et noms de famille (un prénom suivi d'un nom de famille).
@@ -37,6 +38,10 @@ La version des règles du jeu est indiquée à part (version de test 1.20).
 - Le Cloître gangrené : les Cornes de bélier deviennent une arme utilisée après une charge, Sang noir et Réceptacle de la Pourriture noire réécrits, Icône du Cloître 15, Fronde 12, Hache lourde 42.
 - Un Homme de main peut prendre un objet de la Liste des Champions quand une liste de son propre parchemin le contient aussi, sans avertissement.
 - Les numéros de page affichés dans l'application suivent le livre de la v1.20.
+- Passage à la version de test 1.21 de Black Death City, une version corrective : traduction française, glossaire (1 nouveau terme) et données mis à jour. Le détail est dans la liseuse, sous "Modifications de la v1.21".
+- Spectres de la Nuit (v1.21) : le Bourreau et le Champion spectre sont des Spectres et peuvent choisir les compétences de la faction ; la Matriarche banshee et la Sorcière banshee ont le mot-clé Banshee ; la Sorcière banshee coûte 135 pa avec une Lame de 4+ ; la Hallebarde entre dans la Liste des Spectres ; l'Arbalète maudite passe dans une nouvelle Liste des armes à distance des Spectres, réservée au Spectre ; Fléau à 14 pa et Candélabre maudit à 15 pa dans la Liste des Misérables ; Lieu de rassemblement recrute un Misérable des tombes.
+- Scénario IX (v1.21) : Premiers arrivés ajoute désormais 1 aux jets de course de l'outsider au premier round. Scénario III : ses rebondissements donnent des marques de victoire.
+- Les numéros de page affichés dans l'application suivent le livre de la v1.21, qui numérote chaque page 1 plus loin que la v1.20.
 
 ### Corrigé
 

@@ -321,7 +321,7 @@ Les jets d'attaque (*attack roll*) qui donnent un 6 naturel (*natural*) sont ré
 
 #### Infériorité numérique (*Outnumbered*)
 
-Lors des jets d'attaque (*attack roll*), si l'un des combattants (*fighter*) est engagé au corps à corps (*engaged in melee*) avec plus de combattants ennemis (*enemy fighter*) que l'autre, il est **en infériorité numérique** (*outnumbered*). Comptez de combien le nombre de combattants ennemis (*enemy fighter*) avec lesquels il est engagé au corps à corps (*engaged in melee*) dépasse celui de son adversaire : c'est le nombre dont il est en infériorité numérique (*outnumbered*). Tant qu'un combattant (*fighter*) est en infériorité numérique (*outnumbered*), son adversaire peut relancer (*re-roll*) un nombre de jets d'attaque (*attack roll*) égal au nombre dont l'autre combattant (*fighter*) est en infériorité numérique (*outnumbered*).
+Lors des jets d'attaque (*attack roll*), si l'un des combattants (*fighter*) est engagé au corps à corps (*engaged in melee*) avec plus de combattants ennemis (*enemy fighter*) que l'autre, il est **en infériorité numérique** (*outnumbered*). Comptez de combien le nombre de combattants ennemis (*enemy fighter*) avec lesquels il est engagé au corps à corps (*engaged in melee*) dépasse celui de son adversaire : c'est le nombre dont il est en infériorité numérique (*outnumbered*). Tant qu'un combattant (*fighter*) est en infériorité numérique (*outnumbered*), son adversaire peut relancer (*re-roll*) un nombre de jets d'attaque (*attack roll*) égal au nombre dont l'autre combattant (*fighter*) est en infériorité numérique (*outnumbered*) (voir le schéma ci-dessous).
 
 [Schéma : le combattant (*fighter*) A fait face au combattant (*fighter*) B. Deux autres combattants (*fighter*), C et D, sont au contact de A, l'un au-dessus et l'autre en dessous.]
 
@@ -750,9 +750,11 @@ Quand un combattant (*fighter*) puise du pouvoir (*draw power*), placez un pion 
 
 ### Lancer un sort (*Cast a Spell*)
 
-Quand un combattant (*fighter*) tente de lancer un sort (*cast a spell*), le joueur qui contrôle le combattant (*commanding player*) choisit un sort (*spell*) qu'il a **préparé** et effectue un **jet de lancement** (*casting roll*). Ce combattant (*fighter*) est appelé le **lanceur** (*caster*).
+Quand un combattant (*fighter*) tente de lancer un sort (*cast a spell*), il est appelé le **lanceur** (*caster*). Le joueur qui contrôle le combattant (*commanding player*) choisit un sort (*spell*) que le lanceur (*caster*) a **préparé** et effectue un **jet de lancement** (*casting roll*).
 
-Chaque sort (*spell*) a une **valeur de Lancement** (*Casting value*) (par exemple 6+). Pour effectuer un jet de lancement (*casting roll*), lancez un dé. Si le combattant (*fighter*) qui lance le sort (*spell*) a puisé du pouvoir (*draw power*), lancez 2 dés à la place.
+Pour effectuer un jet de lancement (*casting roll*), lancez un dé et ajoutez la valeur de Volonté (*Willpower*) du lanceur (*caster*) au résultat. Si le lanceur (*caster*) a puisé du pouvoir (*draw power*), lancez 2D6 à la place et ajoutez la valeur de Volonté (*Willpower*) du lanceur (*caster*) au résultat.
+
+**Jet de lancement (*casting roll*) = 1D6 + valeur de Volonté (*Willpower*) du lanceur (*caster*).** Si le lanceur (*caster*) a puisé du pouvoir (*draw power*), lancez 2D6 à la place.
 
 ### Fiascos (*Miscasts*)
 
@@ -773,7 +775,7 @@ Si le sort (*spell*) tourne au fiasco (*miscast*), effectuez un **jet de fiasco*
 
 ### Lancement réussi (*Successfully Cast*)
 
-Si le sort (*spell*) ne tourne pas au fiasco (*miscast*), ajoutez la valeur de Volonté (*Willpower*) du lanceur (*caster*) au résultat de tous les dés lancés. Si le total est inférieur à la valeur de Lancement (*Casting value*), le sort (*spell*) est **raté** et l'action prend fin. Si le total est égal ou supérieur à la valeur de Lancement (*Casting value*), le sort (*spell*) est **lancé** et son effet est résolu.
+Chaque sort (*spell*) a une **valeur de Lancement** (*Casting value*) (par exemple 6+). Si le jet de lancement (*casting roll*) est inférieur à la valeur de Lancement (*Casting value*), le sort (*spell*) est **raté** et l'action prend fin. Si le jet de lancement (*casting roll*) est égal ou supérieur à la valeur de Lancement (*Casting value*), le sort (*spell*) est **lancé** et son effet est résolu.
 
 ### Lancement critique (*Critical Cast*)
 
@@ -938,3 +940,7 @@ Points relevés page par page :
 - p. 29 (v1.11) : Arcanique : "score critical hits on a natural roll of 5 or 6" devient "of a natural 5 or 6 are successful and score a critical hit" : le 5 est désormais explicitement réussi, quelle que soit la valeur de Lame ou d'Arc.
 - p. 29 (v1.20) : Garde : la règle est réécrite ("1 miss from this weapon can be used to parry a hit, (but not a critical hit)") : un échec ne peut plus parer une touche critique. "is used to in a melee attack" (mot en trop). Les tables de l'incident de tir et de la Contre-charge sont déplacées sur la page, sans changement de texte.
 - p. 30 (v1.20) : nouveau trait Fauchage (*Sweep*), placé avant À deux mains comme dans la VO. La VO coupe la règle en deux phrases ("...with this weapon. The commanding player...") : rendu par une seule phrase. L'ordre des autres traits de la page change, sans changement de texte.
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20.
+- p. 24 et 25 (v1.21) : les étapes 3 à 5 de l'action d'Attaque au corps à corps changent de colonne et de page, sans changement de texte. Infériorité numérique : "(see diagram opposite)" ajouté, rendu par "voir le schéma ci-dessous", le schéma suivant la règle en VF. La règle de Perforation (*Rend*) passe sous le jet d'armure, sans changement de texte.
+- p. 28 à 31 (v1.21) : les traits d'armes (p. 28 et 29) passent avant l'action d'Attaque à distance (p. 30) et l'action Se cacher (p. 31), qui échangent aussi leur place ; l'ordre de la VF n'est pas modifié. Garde : "used to in a melee attack" devient "used in a melee attack" (coquille corrigée).
+- p. 34 (v1.21) : action Arcanique réécrite. La valeur de Volonté fait désormais partie du jet de lancement ("roll a dice and add the caster's Willpower value"), au lieu d'être ajoutée aux dés d'un sort qui n'a pas tourné au fiasco ; un encadré résume le jet ; la valeur de Lancement est présentée sous Lancement réussi, qui compare le "casting roll" et non plus "the total". "roll 2D6 instead" est écrit "2D6". Le fiasco reste déterminé par les dés (1 naturel ou double).

@@ -1003,3 +1003,4 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 134 (v1.20) : Sang noir reçoit l'ancien effet du Réceptacle de la Pourriture noire (empoisonnement à 6" quand le combattant est mis hors de combat). Le Réceptacle de la Pourriture noire est remplacé : immunité à la mort par la Pourriture noire, maximum de 3 niveaux et relances de jets d'attaque.
 - p. 137 et 139 (v1.20) : Cornes de bélier devient une arme de profil complet (1 attaque, Arme naturelle) utilisée en plus des autres armes après une charge, au lieu de 2 touches automatiques. Sur le parchemin du Chaman, Magie Sabot-Noir est désormais imprimée en premier.
 - p. 140 (v1.20) : Force démoniaque cite désormais la "Great Demonic Rot Blade" (point signalé en v1.10 corrigé).
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20. Aucun changement de texte dans ce lot.

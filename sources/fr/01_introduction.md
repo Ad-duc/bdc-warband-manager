@@ -180,3 +180,4 @@ Les numéros de page sont ceux imprimés dans la VO v1.11 (la couverture n'est p
 - p. 2 (v1.20) : la feuille de rappel s'appelle désormais "Reminder Sheet" partout (ex "Quick Reference Sheet") : même VF, "aide de jeu".
 - p. 4 (v1.20) : la page des blasons, intitulée "Factions of the City", passe avant le matériel et compte un cinquième blason, celui des Spectres de la Nuit (*Nachtwraiths*), dont le nom est imprimé deux fois. L'ordre de la VF n'est pas modifié.
 - p. 5 (v1.20) : les grands combattants "should be mounted" (ex "might be mounted") sur un socle de 40mm à 60mm : "devraient". Les dimensions s'écrivent "25-30mm", "25-40mm", "40-60mm" et les titres de la liste se terminent par un point : sans effet en VF.
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20. Aucun changement de texte dans ce lot.

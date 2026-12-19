@@ -546,7 +546,7 @@
   },
   "reminder": {
     "title": "Reminder sheet (French)",
-    "intro": "The official reminder sheet translated into French: set-up, round sequence, weapon traits, actions, dice tables. Page numbers refer to the playtest v1.20 rules. The print button lays it out on one A4 sheet.",
+    "intro": "The official reminder sheet translated into French: set-up, round sequence, weapon traits, actions, dice tables. Page numbers refer to the playtest v1.21 rules. The print button lays it out on one A4 sheet.",
     "print": "Print the A4 sheet"
   },
   "compendium": {
@@ -617,7 +617,7 @@
   },
   "reader": {
     "title": "French rules",
-    "notice": "Unofficial French translation of the playtest v1.20 rules. The text below is in French.",
+    "notice": "Unofficial French translation of the playtest v1.21 rules. The text below is in French.",
     "chapter": "Chapter",
     "chapters": "Chapters",
     "contents": "Contents",
@@ -648,7 +648,7 @@
       "loading": "Preparing the chapters...",
       "coverTitle": "Black Death City",
       "coverLabel": "Title page",
-      "coverRules": "Playtest rules v1.20",
+      "coverRules": "Playtest rules v1.21",
       "coverAuthor": "By Sam Pearson",
       "coverSource": "Printed from BDC Warband Manager, an unofficial fan tool: https://ad-duc.github.io/bdc-warband-manager/"
     },

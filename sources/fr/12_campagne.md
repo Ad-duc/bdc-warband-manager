@@ -1701,3 +1701,4 @@ Pages imprimées de la VO v1.10 (page du PDF moins 1).
 - p. 174 (v1.20) : la rubrique "Thralls & Beasts" devient "Beasts" : seuls les combattants Bêtes sont privés d'expérience par cette rubrique. Les Asservis des Cabales de la Mort et le Misérable des tombes le sont désormais par leur règle spéciale Existence creuse (*Hollow Existence*).
 - p. 182 (v1.20) : le Tonique de soin passe en tête de page, sans changement de texte. La VO écrit désormais les multiplications avec le signe de la multiplication ("1D6x5" devient "1D6×5") : la VF garde "1D6x5".
 - p. 194 (v1.20) : Lame légendaire : Exorcisme, Fléau des démons et Tueuse de sorciers ne valent que pour les attaques "made with this weapon" ; la table des propriétés est remise en page.
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20. Aucun changement de texte dans ce lot.

@@ -2,7 +2,7 @@
 File:     scripts/generators/blighted_cloister.py
 Role:     Builds The Blighted Cloister faction data from
           09_the-blighted-cloister.md (French texts extracted and cleaned) and
-          the English playtest v1.20 texts typed below (typos fixed, see
+          the English playtest v1.21 texts typed below (typos fixed, see
           RULES_ASSUMPTIONS.md D03).
 Author:   Adrien Duclaud
 Created:  2026-10-12
@@ -29,8 +29,9 @@ FILE = "09_the-blighted-cloister.md"
 
 def build(md_path):
     """Returns the faction data built from the translation file."""
-    # Since v1.20 the faction starts 10 pages later than in v1.10 (6 pages later than in v1.11).
-    src = Source(md_path, FILE, shift=10)
+    # Since v1.20 the faction starts 10 pages later than in v1.10 (6 pages later than in v1.11);
+    # since v1.21 every printed page is 1 more (numbered cover).
+    src = Source(md_path, FILE, shift=11)
     md = src.md
 
     # ----------------------------------------------------------------------------
