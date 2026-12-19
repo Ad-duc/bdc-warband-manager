@@ -48,10 +48,11 @@ describe("dice", () => {
 
   it("D66 and random names", () => {
     expect(rollD66(sequence(0.4, 0.7))).toBe("35");
-    expect(randomName(guild().nameTable.entries, sequence(0.4, 0.7))).toBe("Hieronymus");
+    const names = guild().nameTable?.entries ?? {};
+    expect(randomName(names, sequence(0.4, 0.7))).toBe("Hieronymus");
     expect(randomName({}, sequence(0))).toBe("");
     expect(rollD66()).toMatch(/^[1-6][1-6]$/);
-    expect(typeof randomName(guild().nameTable.entries)).toBe("string");
+    expect(typeof randomName(names)).toBe("string");
   });
 });
 

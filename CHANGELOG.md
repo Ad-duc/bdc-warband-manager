@@ -11,12 +11,16 @@
 All notable changes to this project are listed here. The format follows
 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project
 uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). The game rules
-version is given separately (playtest v1.11).
+version is given separately (playtest v1.21).
 
 ## [Unreleased]
 
 ### Added
 
+- New faction: the Nachtwraiths ("Spectres de la Nuit"), with their 4 origins and strongholds, 12 fighters, Spectral Armoury, two spell lores and two skill tables (playtest v1.20). The book gives them no name table, so the random fighter name button is hidden for this faction.
+- Scenarios: new scenarios VIII, Burn the Witch, and IX, Rumours of Relics (playtest v1.20).
+- Rules reader: new "Spectres de la Nuit" and "Modifications de la v1.20" chapters.
+- Rules reader: new "Modifications de la v1.21" chapter.
 - Scenarios: new scenario VII, Ruined Halls, with its three twists and their search tables (playtest v1.11).
 - Rules reader: new "Modifications de la v1.11" chapter listing what playtest v1.11 changes.
 - Guild Mercenaries: random names now use the three tables of the book, male names, female names and surnames (a first name followed by a surname).
@@ -26,7 +30,22 @@ version is given separately (playtest v1.11).
 - Move to the Black Death City playtest v1.11: French translation, glossary (31 new terms) and data updated. Main rule changes: run and charge rolls, consolidation move after a charge that cannot reach an enemy, Outnumbered rule in melee, victory marks in every scenario.
 - Scenarios: The Find is now scenario V and Street of Death scenario VI; a 6 on the scenario table asks for a second dice (1-3 Street of Death, 4-6 Ruined Halls), which the battle assistant rolls by itself. All scenarios follow the v1.11 objectives, rounds and twists.
 - Guild Mercenaries: the Bomb-bolt can also be bought from the Witch Hunters List. The Blighted Cloister: Demonic Familiar at 30 silver everywhere.
-- Page numbers shown in the app follow the v1.11 book.
+- Move to the Black Death City playtest v1.20: French translation, glossary (169 new terms) and data updated. Main rule changes: new Sweep weapon trait, Guard no longer parries a critical hit, a delayed reinforcement arrives automatically on the next round, stronghold upgrades that give a free fighter or item now fill a tally, Thralls no longer barred from treasure.
+- Scenarios: the scenario table is rolled with 2D6, which the battle assistant does by itself; The Find is fought around a ruined holding and two twists are renamed.
+- Guild Mercenaries: Guild Banner in the Main List at 15 silver, Heavy Axe 42, Flamethrower 70, new Silver Bullets for the Witch Hunters, Rallying Cry and Fight Till the End rewritten, Healing Essence critical cast on 9+.
+- Verminkin: new Assassin List and Uncanny Dodge for the assassins, Ensorcelled Throwing Stars, Cuirass, Scrap-heap Armourer instead of the Smuggler's Den, Run the Roofs rewritten, several costs changed (Sparkseer 125, Assassin's Apprentice 95, Sparkseer's Apprentice 80, Poison Blade 25, Flame-Canister 40, Clan Banner 15).
+- Death Covens: Manservant 0-1 with Master's Bidding, Hollow Existence for the Thralls, Skeleton Guards from the Ossuary, Mesmeric Gaze and Death March rewritten, Ancient Banner at 15 silver, also for the Skeleton Warriors.
+- The Blighted Cloister: Ram Horns become a weapon used after a charge, Black Blood and Vessel of Black Rot rewritten, Cloister Icon 15, Sling 12, Heavy Axe 42.
+- A Henchman can take an item of the Champion List when a list of his own scroll also holds it, without a warning.
+- Page numbers shown in the app follow the v1.20 book.
+- Move to the Black Death City playtest v1.21, a corrective release: French translation, glossary (1 new term) and data updated. The reader has the detail under "Modifications de la v1.21".
+- Nachtwraiths (v1.21): the Executioner and the Wraith Champion are Wraiths and can pick the faction skills; the Banshee Matriarch and the Banshee Witch have the Banshee keyword; the Banshee Witch costs 135 silver with a Blade value of 4+; the Halberd joins the Wraith List; the Cursed Crossbow moves to a new Wraith Ranged Weapon List that only the Wraith can use; Flail 14 silver and Cursed Candelabra 15 silver in the Wretch List; Place of Gathering recruits a Grave Wretch.
+- Scenario IX (v1.21): First to Arrive now adds 1 to the run rolls of the underdog in the first round. Scenario III: its twists score victory marks.
+- Page numbers shown in the app follow the v1.21 book, which numbers every page 1 later than v1.20.
+
+### Fixed
+
+- Group campaigns: a battle of scenario VII or later could not be saved from the battle assistant; any scenario of the book is now accepted.
 
 ## [1.4.0] - 2026-11-11
 

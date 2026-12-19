@@ -20,11 +20,11 @@ test("long faction descriptions can be expanded", async ({ page }) => {
   await page.getByRole("button", { name: "Nouvelle bande" }).click();
 
   const radios = page.getByRole("radio");
-  await expect(radios).toHaveCount(4);
+  await expect(radios).toHaveCount(5);
   // One faction per row: every radio sits in its own vertical slot.
   const tops = await radios.evaluateAll((els) => els.map((e) => e.getBoundingClientRect().top));
   expect([...tops].sort((a, b) => a - b)).toEqual(tops);
-  expect(new Set(tops).size).toBe(4);
+  expect(new Set(tops).size).toBe(5);
 
   const description = page.locator("#faction-death-covens-description");
   const toggle = page.locator(`button[aria-controls="faction-death-covens-description"]`);
@@ -46,7 +46,7 @@ test("closed faction cards share one height, radio centred on the shield", async
   await page.getByRole("button", { name: "Nouvelle bande" }).click();
 
   const cards = page.locator("fieldset .grid > div");
-  await expect(cards).toHaveCount(4);
+  await expect(cards).toHaveCount(5);
   const heights = (): Promise<number[]> =>
     cards.evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().height)));
   expect(new Set(await heights()).size).toBe(1);

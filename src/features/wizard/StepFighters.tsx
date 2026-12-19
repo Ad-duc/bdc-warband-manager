@@ -54,6 +54,7 @@ export function StepFighters({ warband, index, update }: StepProps) {
   const f = useFormatter();
   const [filter, setFilter] = useState<Category | "all">("all");
   const active = warband.fighters.filter((x) => x.status === "active");
+  const nameTable = index.faction.nameTable;
   const composition = index.common.recruitment.composition;
   const origin = index.faction.origins.find((o) => o.id === warband.originId);
 
@@ -146,9 +147,11 @@ export function StepFighters({ warband, index, update }: StepProps) {
             <p>{t("wizard.fighters.none")}</p>
           ) : (
             <>
-              <p className="mb-2 text-sm">
-                {t(femaleNameNoteKey(index.faction.id, index.faction.femaleNameTable !== null))}
-              </p>
+              {index.faction.nameTable !== null && (
+                <p className="mb-2 text-sm">
+                  {t(femaleNameNoteKey(index.faction.id, index.faction.femaleNameTable !== null))}
+                </p>
+              )}
               <ul className="space-y-3">
                 {active.map((fighter) => {
                   const profile = index.fighters.get(fighter.profileId);
@@ -161,19 +164,23 @@ export function StepFighters({ warband, index, update }: StepProps) {
                       onChange={(patch) => {
                         replace(fighter.instanceId, patch);
                       }}
-                      onRandomName={(gender) => {
-                        replace(fighter.instanceId, {
-                          customName: randomFighterName(
-                            index.faction.id,
-                            {
-                              male: index.faction.nameTable.entries,
-                              female: index.faction.femaleNameTable?.entries ?? null,
-                              surnames: index.faction.surnameTable?.entries ?? null,
-                            },
-                            gender,
-                          ),
-                        });
-                      }}
+                      onRandomName={
+                        nameTable === null
+                          ? null
+                          : (gender) => {
+                              replace(fighter.instanceId, {
+                                customName: randomFighterName(
+                                  index.faction.id,
+                                  {
+                                    male: nameTable.entries,
+                                    female: index.faction.femaleNameTable?.entries ?? null,
+                                    surnames: index.faction.surnameTable?.entries ?? null,
+                                  },
+                                  gender,
+                                ),
+                              });
+                            }
+                      }
                       onRandomEpithet={
                         index.faction.epithetTable === null
                           ? null
@@ -383,7 +390,8 @@ function RecruitedFighter({
   fighter: WarbandFighter;
   profile: FighterProfile;
   onChange: (patch: Partial<WarbandFighter>) => void;
-  onRandomName: (gender: NameGender) => void;
+  /** null when the faction has no name table (Nachtwraiths). */
+  onRandomName: ((gender: NameGender) => void) | null;
   /** null when the faction has no epithet table. */
   onRandomEpithet: (() => void) | null;
   onRemove: () => void;
@@ -432,17 +440,21 @@ function RecruitedFighter({
                 onChange({ customName: e.target.value });
               }}
             />
-            <GenderToggle value={gender} onChange={setGender} fighterLabel={label} />
-            <button
-              type="button"
-              className="btn btn-sm shrink-0"
-              onClick={() => {
-                onRandomName(gender);
-              }}
-              aria-label={t("wizard.fighters.randomNameFor", { name: label })}
-            >
-              {t("wizard.fighters.randomName")}
-            </button>
+            {onRandomName !== null && (
+              <>
+                <GenderToggle value={gender} onChange={setGender} fighterLabel={label} />
+                <button
+                  type="button"
+                  className="btn btn-sm shrink-0"
+                  onClick={() => {
+                    onRandomName(gender);
+                  }}
+                  aria-label={t("wizard.fighters.randomNameFor", { name: label })}
+                >
+                  {t("wizard.fighters.randomName")}
+                </button>
+              </>
+            )}
             {onRandomEpithet !== null && (
               <button
                 type="button"

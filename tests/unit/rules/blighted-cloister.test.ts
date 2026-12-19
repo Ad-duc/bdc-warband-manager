@@ -45,7 +45,7 @@ const codes = (w: Warband, mode: ValidationMode = "recruitment"): string[] => ru
 const knight = (i: number): WarbandFighter =>
   fighter("cloister-knight", { instanceId: `k${i}`, wargearIds: ["full-plate", "sword"], experience: 33 });
 
-/** Knights-Militant reference warband: 907 silver spent, 4 Cloister Knights. */
+/** Knights-Militant reference warband: 905 silver spent (v1.20), 4 Cloister Knights. */
 function knightsMilitant(): Warband {
   return warband(
     [
@@ -95,8 +95,8 @@ describe("Blighted Cloister reference warband", () => {
     expect(run(knightsMilitant())).toEqual([]);
   });
 
-  it("costs 907 silver: the Full-Plate of the knights is included in their cost", () => {
-    expect(warbandRating(index, knightsMilitant()).cost).toBe(907);
+  it("costs 905 silver: the Full-Plate of the knights is included in their cost (v1.20: Sling 12)", () => {
+    expect(warbandRating(index, knightsMilitant()).cost).toBe(905);
     expect(fighterValue(index, knight(9))).toBe(95 + 18);
   });
 });

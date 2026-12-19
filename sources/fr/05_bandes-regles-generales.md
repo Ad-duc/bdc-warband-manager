@@ -21,12 +21,13 @@ Au début de la campagne, vous disposez de 1000 pièces d'argent (*silver*) pour
 
 ### Étape 1 - Choisir une faction (*Step 1 - Pick a Faction*)
 
-La version de test de Black Death City propose actuellement 4 factions parmi lesquelles choisir :
+La version de test de Black Death City propose actuellement 5 factions parmi lesquelles choisir :
 
 - **Mercenaires de la Guilde (*Guild Mercenaries*)** - page xx
 - **Vermineux (*Verminkin*)** - page xx
 - **Cabales de la Mort (*Death Covens*)** - page xx
 - **Le Cloître gangrené (*The Blighted Cloister*)** - page xx
+- **Spectres de la Nuit (*Nachtwraiths*)** - page xx
 
 ### Étape 2 - Choisir une origine (*Step 2 - Pick an Origin*)
 
@@ -158,3 +159,5 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 51 : dans "until they are removed from your warband", "they" est compris comme le premier combattant, celui qui possède déjà la compétence.
 - p. 50 (v1.10) : Limite de 15 combattants : "You cannot recruit more than 15 fighters in total".
 - p. 51 à 52 (v1.11) : le chapitre est décalé de 2 pages par l'ajout du scénario VII. L'étape "Calculate your Warband Rating" porte enfin le numéro 6 dans son titre ("Step 5" jusqu'en v1.10, en double avec "Pick Skills").
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20.
+- p. 56 (v1.21) : l'étape 1 annonce 5 factions et cite les Spectres de la Nuit (*Nachtwraiths*), oubliés en v1.20.

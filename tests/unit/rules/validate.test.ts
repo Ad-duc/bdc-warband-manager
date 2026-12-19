@@ -19,6 +19,7 @@ import {
   cloneData,
   data,
   fighter,
+  guild,
   mercenary,
   swordsForHire,
   warband,
@@ -388,5 +389,21 @@ describe("hasErrors", () => {
     const w = withFighter(swordsForHire(), "captain", { skillIds: ["crackshot"] });
     expect(hasErrors(run(w))).toBe(true);
     expect(hasErrors(run(withFighter(swordsForHire(), "m1", { blackRot: 3 })))).toBe(false);
+  });
+});
+
+describe("Guild Mercenaries, playtest v1.20", () => {
+  it("a Mercenary can carry the Guild Banner, now in the Main List at 15 silver (p. 64)", () => {
+    const w = withFighter(swordsForHire(), "m1", { wargearIds: ["spear", "guild-banner"] });
+    expect(codes(w, "campaign")).not.toContain("henchman.championItem");
+    expect(codes(w, "campaign")).not.toContain("wargear.notAllowed");
+    expect(guild().wargear.find((x) => x.id === "guild-banner")?.cost).toBe(15);
+  });
+
+  it("the Silver Bullets are in the Witch Hunters List only (p. 64, 68)", () => {
+    const lists = guild().armouryLists.filter((l) => l.entries.some((e) => e.wargearId === "silver-bullets"));
+    expect(lists.map((l) => l.id)).toEqual(["witch-hunter"]);
+    const w = withFighter(swordsForHire(), "m1", { wargearIds: ["spear", "silver-bullets"] });
+    expect(codes(w, "campaign")).toContain("wargear.notAllowed");
   });
 });

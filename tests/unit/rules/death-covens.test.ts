@@ -241,3 +241,31 @@ describe("skills and experience", () => {
     expect(codes(w, "campaign")).toContain("experience.notGained");
   });
 });
+
+describe("playtest v1.20", () => {
+  it("the Manservant is 0-1 and follows his Master's Bidding (p. 118)", () => {
+    expect(profile("manservant").limit).toBe(1);
+    expect(profile("manservant").specialRules.map((r) => r.id)).toEqual(["masters-bidding"]);
+  });
+
+  it("the four Thralls have Hollow Existence: no experience (D14)", () => {
+    for (const id of ["skeleton-warrior", "zombie", "zombie-ogre", "gargoyle"]) {
+      expect(profile(id).specialRules.map((r) => r.id)).toContain("hollow-existence");
+      expect(gainsNoExperience(index, profile(id))).toBe(true);
+    }
+    expect(data.common.keywords.find((k) => k.key === "thrall")?.gainsNoExperience).toBe(false);
+  });
+
+  it("a Skeleton Warrior can carry the Ancient Banner of his own list (A66)", () => {
+    const w = withFighter(awakenedLord(), "s1", { wargearIds: ["spear", "ancient-banner"] });
+    expect(codes(w)).not.toContain("henchman.championItem");
+    expect(codes(w)).not.toContain("wargear.notAllowed");
+    expect(index.wargear.get("ancient-banner")?.cost).toBe(15);
+  });
+
+  it("the Ossuary turns Skeleton Warriors into Skeleton Guards (p. 104)", () => {
+    const ossuary = faction.strongholdUpgrades.find((u) => u.id === "ossuary");
+    expect(ossuary?.rules.map((r) => r.id)).toEqual(["skeleton-guard"]);
+    expect(ossuary?.rules[0]?.text.fr).toContain('Mouvement 4", Lame 3+, Arc 4+, Armure 6+');
+  });
+});

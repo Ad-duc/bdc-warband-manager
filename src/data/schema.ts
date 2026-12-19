@@ -555,7 +555,8 @@ export const FactionDataSchema = z
     origins: z.array(OriginSchema).min(1),
     strongholds: z.array(StrongholdSchema),
     strongholdUpgrades: z.array(StrongholdUpgradeSchema),
-    nameTable: NameTableSchema,
+    /** Book D66 name table, null when the faction has none (Nachtwraiths, v1.20). */
+    nameTable: NameTableSchema.nullable(),
     /** Book D66 table of female names, when the faction has one (Guild Mercenaries since v1.11). */
     femaleNameTable: NameTableSchema.nullable().default(null),
     /** Book D66 table of surnames, when the faction has one (Guild Mercenaries since v1.11). */
@@ -751,8 +752,11 @@ export const CampaignBattleSchema = z
   .object({
     id: z.string().min(1),
     date: z.iso.datetime(),
-    /** Scenario number (1 to 6) and twist roll, null when not recorded. */
-    scenario: z.number().int().min(1).max(6).nullable(),
+    /**
+     * Scenario number of the book and twist roll, null when not recorded. The
+     * number has no upper bound: the playtest adds scenarios (9 in v1.20).
+     */
+    scenario: z.number().int().min(1).nullable(),
     twist: z.number().int().min(1).max(6).nullable(),
     participantIds: z.tuple([z.string().min(1), z.string().min(1)]),
     underdogId: z.string().min(1).nullable(),
@@ -943,9 +947,8 @@ export function checkFactionIntegrity(faction: FactionData, common: CommonData):
     for (const s of lore.spells) checkTraits(`Spell ${s.id}`, s.attack?.traits);
   }
 
-  const d66 = Object.keys(faction.nameTable.entries);
-  if (d66.length !== 36) problems.push(`Name table: expected 36 entries, found ${d66.length}`);
   for (const [label, table] of [
+    ["Name table", faction.nameTable],
     ["Female name table", faction.femaleNameTable],
     ["Surname table", faction.surnameTable],
   ] as const) {

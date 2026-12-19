@@ -72,7 +72,7 @@ When asked to apply the accepted translation issues:
    translation: original terms in parentheses and italics, dice with their
    count (`npm run fix:dice`).
 4. A change in `07_verminkin.md`, `08_death-covens.md` or
-   `09_the-blighted-cloister.md` can change the generated faction data: run
+   `09_the-blighted-cloister.md` or `13_nachtwraiths.md` can change the generated faction data: run
    `npm run generate:data`, then `npm run check:generated`. A change in a
    text also copied into `guild-mercenaries.json` or `common.json` is applied
    there by hand.
