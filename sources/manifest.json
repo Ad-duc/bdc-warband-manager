@@ -9,17 +9,23 @@
   "site": "https://www.blackdeathcity.com/",
   "filesBase": "https://files.blackdeathcity.com/",
   "rules": {
-    "version": "1.20",
-    "file": "BlackDeathCity-Playtest-1.20.pdf",
-    "text": "sources/vo/BlackDeathCity-Playtest-1.20.txt",
-    "sha256": "0ddece646324301421cea73e3d153d59644ad6f8dc4501fe4d057f6377e8226c",
-    "size": 95191374,
-    "etag": "\"bd596c198e84720b2fef8dbb6ea4d668\"",
-    "lastModified": "Sun, 06 Dec 2026 13:17:52 GMT",
+    "version": "1.21",
+    "file": "BlackDeathCity-Playtest-1.21.pdf",
+    "text": "sources/vo/BlackDeathCity-Playtest-1.21.txt",
+    "sha256": "ff30fff8259e14637ca4fc0ee8d206a2834c7e488864b6d5ec59add6524a35b6",
+    "size": 95041574,
+    "etag": "\"ba9c4f6f3046fa0eb7ef690cfffb33a3\"",
+    "lastModified": "Fri, 11 Dec 2026 08:33:14 GMT",
     "translatedVersion": "1.20",
     "appDataVersion": "1.20"
   },
   "history": [
+    {
+      "version": "1.20",
+      "file": "BlackDeathCity-Playtest-1.20.pdf",
+      "text": "sources/vo/BlackDeathCity-Playtest-1.20.txt",
+      "sha256": "0ddece646324301421cea73e3d153d59644ad6f8dc4501fe4d057f6377e8226c"
+    },
     {
       "version": "1.11",
       "file": "BlackDeathCity-Playtest-1.11.pdf",
@@ -63,5 +69,5 @@
       "lastModified": "Sat, 03 Oct 2026 01:03:25 GMT"
     }
   },
-  "lastCheck": "2026-12-06"
+  "lastCheck": "2026-12-19"
 }
