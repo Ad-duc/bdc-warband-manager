@@ -208,6 +208,11 @@ this procedure when all of the following hold, and only then:
 
 - the branch is `rules/v<version>` or `rules-watch/<yyyy-mm-dd>`, the base is
   `main` and the pull request is not a draft;
+- the branch starts from `main` and holds only the commits of this run: it is
+  not stacked on another open pull request (an earlier rules version still
+  waiting for Adrien, for example), whose commits would be merged with it.
+  Check that `git log --format=%H origin/main..HEAD` lists nothing that is
+  also in the branch of another open pull request;
 - the "Questions" section is empty: no ambiguity, no gap, no contradiction
   was found, and no reading was added to `RULES_ASSUMPTIONS.md` apart from
   the `Dnn` entry "Move to playtest v<version> (data)";
