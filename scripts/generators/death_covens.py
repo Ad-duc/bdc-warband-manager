@@ -1,7 +1,7 @@
 """
 File:     scripts/generators/death_covens.py
 Role:     Builds the Death Covens faction data from 08_death-covens.md (French
-          texts extracted and cleaned) and the English playtest v1.11 texts
+          texts extracted and cleaned) and the English playtest v1.20 texts
           typed below (typos fixed, see RULES_ASSUMPTIONS.md D03).
 Author:   Adrien Duclaud
 Created:  2026-10-12
@@ -11,6 +11,7 @@ License:  MIT
 from common import (
     FULL_PLATE_EN,
     FULL_PLATE_RESTRICTION,
+    HOLLOW_EN,
     UNSHAKEABLE_EN,
     Source,
     T,
@@ -18,6 +19,7 @@ from common import (
     clean,
     gear,
     melee,
+    profile_sentence,
     rule,
     tr,
     upgrades,
@@ -164,10 +166,13 @@ def build(md_path):
         ("ossuary", "Ossuary", "Ossuaire",
          "The bones of generations past are gathered within this morbid chamber, stacked in great piles and arranged "
          "in alcoves along its walls. There is no shortage of remains from which to fashion new skeletal thralls.",
-         [("ossified-remains", "Ossified Remains", "Restes ossifiés",
-           "Reduce the cost of recruiting Skeleton fighters to your warband by 10 silver.")]),
+         # Replaces Ossified Remains since v1.20; the profile table is added after the upgrades are built.
+         [("skeleton-guard", "Skeleton Guard", "Garde squelette",
+           "In step 6 of the aftermath sequence, you can pick 1 friendly Skeleton Warrior to become a Skeleton Guard. "
+           "Your warband can have up to 3 Skeleton Guards at any time. Skeleton Guards have the following profile: "
+           "Move 4\", Blade 3+, Bow 4+, Armour 6+, Initiative 3, Willpower 3, Life 5.")]),
         ("exhumed-crypt", "Exhumed Crypt", "Crypte exhumée",
-         "Deep beneath your stronghold lie the remains of a ancient and powerful warrior. You exhume their crypt in "
+         "Deep beneath your stronghold lie the remains of an ancient and powerful warrior. You exhume their crypt in "
          "the hopes of finding a powerful relic within...",
          [("treasure-of-the-crypt", "Treasure of the Crypt", "Trésor de la crypte",
            "When this upgrade is picked, you can roll once on the Relics table (pg xx).")]),
@@ -175,13 +180,13 @@ def build(md_path):
          "This lofted tower is one no mortal would dare ascend, for its battlements are home to a gathering of "
          "gargoyles. From here, they take to the skies, circling high above the City before descending upon their prey.",
          [("circle-the-skies-above", "Circle the Skies Above", "Tournoyer dans les cieux",
-           "If a friendly Gargoyle starts the battle in reserve, instead of making a reinforcement roll for them, you "
-           "can say they are circling the skies above. If you do so, they arrive in the Start of Round step of the "
+           "If a friendly Gargoyle starts the battle in reserve, instead of making a reinforcement roll for them, they "
+           "can circle the skies above. If they do so, they arrive in the Start of Round step of the "
            "next round, before any reinforcement rolls are made. They can be set up anywhere on the battlefield more "
            "than 9\" away from all enemy fighters.")]),
         ("household-poisoner", "Household Poisoner", "Empoisonneur de la maisonnée",
          "You take a manservant with knowledge of various toxins under your employ. As each night draws to a close, "
-         "they prepare a freshly vial of poison.",
+         "they prepare a fresh vial of poison.",
          [("a-nights-work", "A Night's Work", "Le travail d'une nuit",
            "In step six of the aftermath sequence, you receive 1 Vial of Poison (pg xx).")]),
         ("necromancers-mausoleum", "Necromancer's Mausoleum", "Mausolée du nécromancien",
@@ -190,7 +195,11 @@ def build(md_path):
          [("nexus-of-dark-magic", "Nexus of Dark Magic", "Nexus de magie noire",
            "Each battle, you can ignore the first miscast by a friendly Wizard.")]),
     ], 96)
-    data["nameTable"] = {"die": "d66", "sourceRef": src.ref(104, "Noms des Cabales de la Mort"),
+    for upgrade in data["strongholdUpgrades"]:
+        if upgrade["id"] == "ossuary":
+            upgrade["rules"][0]["text"]["fr"] += " " + profile_sentence(src, "Ossuaire")
+    # Since v1.20 the name table is printed after the fighter scrolls (p. 122): 114 + 8.
+    data["nameTable"] = {"die": "d66", "sourceRef": src.ref(114, "Noms des Cabales de la Mort"),
                          "entries": src.names("Noms des Cabales de la Mort")}
 
     # ----------------------------------------------------------------------------
@@ -209,7 +218,7 @@ def build(md_path):
         m("arcane-staff", "Arcane Staff", "Bâton arcanique", 10, 2, 0, 1, "d3", ["arcane", "off-hand"]),
         m("axe", "Axe", "Hache", 16, 3, -1, 1, "d3", ["off-hand"]),
         m("biting-fangs", "Biting Fangs", "Crocs mordants", 0, 4, 0, 1, 1, ["natural-weapon"],
-          page=112, md_ref="Chauve-souris sinistre", purchasable=False),
+          page=113, md_ref="Chauve-souris sinistre", purchasable=False),
         m("club-mace-hammer", "Club/Mace/Hammer", "Gourdin/Masse/Marteau", 14, 3, 0, 1, "d3", ["bludgeon", "off-hand"]),
         m("cursed-blade", "Cursed Blade", "Lame maudite", 40, 3, -1, 1, "d3", ["arcane", "guard", "off-hand", "poison"]),
         m("dagger", "Dagger", "Dague", 10, 3, 0, 1, "d3", ["off-hand"]),
@@ -217,20 +226,20 @@ def build(md_path):
         m("flail", "Flail", "Fléau", 14, 3, 0, 1, "d3", ["off-hand", "wrap"]),
         m("great-mace", "Great Mace", "Grande masse", 38, 3, -1, 2, "d3+1", ["bludgeon", "two-handed", "unwieldy"]),
         m("halberd", "Halberd", "Hallebarde", 34, 3, -1, 1, "d3+1", ["brace", "polearm", "two-handed"]),
-        m("heavy-axe", "Heavy Axe", "Hache lourde", 40, 3, -2, 2, "d3+1", ["two-handed", "unwieldy"]),
+        m("heavy-axe", "Heavy Axe", "Hache lourde", 42, 3, -2, 2, "d3+1", ["two-handed", "unwieldy"]),
         m("necrotic-bite", "Necrotic Bite", "Morsure nécrotique", 0, 3, -1, 1, "d3", ["natural-weapon"],
-          page=112, md_ref="Loup sinistre", purchasable=False),
+          page=113, md_ref="Loup sinistre", purchasable=False),
         m("ogre-blade", "Ogre Blade", "Lame d'ogre", 36, 3, -1, 2, "d3+1", ["off-hand"]),
         m("ogre-great-weapon", "Ogre Great Weapon", "Grande arme d'ogre", 50, 3, -2, 3, "d3+2", ["two-handed"]),
         m("ogre-mace", "Ogre Mace", "Masse d'ogre", 38, 3, -1, 2, "d3+1", ["bludgeon", "off-hand"]),
         m("spear", "Spear", "Lance", 16, 3, 0, 1, "d3", ["brace", "polearm", "two-handed"]),
         m("stone-talons", "Stone Talons", "Serres de pierre", 0, 3, -1, 2, "d3+1", ["bludgeon", "natural-weapon"],
-          page=111, md_ref="Gargouille", purchasable=False),
+          page=112, md_ref="Gargouille", purchasable=False),
         m("sword", "Sword", "Épée", 18, 3, 0, 1, "d3", ["guard", "off-hand"]),
         m("wulfen-claws", "Wulfen Claws", "Griffes de loup", 0, 3, -1, 2, "d3+1", ["bludgeon", "natural-weapon"],
           page=106, md_ref="Bête lycanthrope", purchasable=False),
         m("zombie-bite", "Zombie Bite", "Morsure de zombie", 0, 3, 0, 1, "d3", ["natural-weapon", "poison"],
-          page=110, md_ref="Zombie", purchasable=False),
+          page=111, md_ref="Zombie", purchasable=False),
     ]
     RNG = "Armurerie de la Cabale - Armes à distance"
     for gid, en, fr, cost, rng, rend, dmg, traits in (
@@ -247,12 +256,12 @@ def build(md_path):
          "On a 4+, the spell has no effect on this fighter.", {}),
         ("full-plate", "Full-plate", "Armure de plates", "armour", 40, 4, None, False, FULL_PLATE_EN,
          {"restrictions": FULL_PLATE_RESTRICTION}),
-        ("ancient-banner", "Ancient Banner", "Bannière ancienne", "item", 25, None, 1, True,
+        ("ancient-banner", "Ancient Banner", "Bannière ancienne", "item", 15, None, 1, True,
          "While this fighter is on the battlefield, you can re-roll flee tests.\n"
          "You can re-roll Willpower tests made by friendly fighters while they are within 12\" of this fighter and this "
          "fighter is visible to them.", {}),
         ("bestial-companion", "Bestial Companion", "Compagnon bestial", "item", 30, None, 1, False,
-         "Each time this fighter makes a melee attack, they can make 1 additional attack with the following weapon:",
+         "Each time this fighter makes a melee attack, they can make 1 additional attack with the following melee weapon:",
          {"grants": {"rend": -1, "damage": 2, "critDamage": "d3+1", "traits": [{"key": "natural-weapon"}]},
           "note_en": "This item is designed for miniatures that feature other creatures such as dire wolves on the same "
                      "base. The Bestial Companion is not considered a separate fighter for any rules."}),
@@ -260,8 +269,8 @@ def build(md_path):
          "Once per battle, after this fighter has made casting roll, you can re-roll the casting roll.", {}),
         ("spirit-guardian", "Spirit Guardian", "Esprit gardien", "item", 45, None, 1, False,
          "Once per battle this fighter can use the following bonus action:\n"
-         "Invoke Ethereal Protection [Bonus Action]: Until the end of the round, this fighter ignores Rend for attacks "
-         "that target them. In addition, each time they make a successful armour roll against a melee attack, the "
+         "Invoke Ethereal Protection [Bonus Action]: Until the end of the round, ignore the Rend value for attacks "
+         "that target this fighter unless the weapon has the Arcane weapon trait. In addition, each time they make a successful armour roll against a melee attack, the "
          "attacking fighter suffers 1 damage.",
          {"note_en": "This item is designed for miniatures that feature other creatures such as spirits and ghosts on "
                      "the same base. The Spirit Guardian is not considered a separate fighter for any rules."}),
@@ -303,6 +312,7 @@ def build(md_path):
     # ----------------------------------------------------------------------------
     NOBLE_BLOOD = ("noble-blood", "Noble Blood", "Sang noble", "When this fighter is recruited, pick 1 skill for them.")
     UNSHAKEABLE = ("unshakeable", "Unshakeable", "Inébranlable", UNSHAKEABLE_EN)
+    HOLLOW = ("hollow-existence", "Hollow Existence", "Existence creuse", HOLLOW_EN)
 
 
     def spellcaster(rid, en, fr, lore_en, n):
@@ -386,41 +396,44 @@ def build(md_path):
          [("veteran-in-life", "Veteran in Life", "Vétéran de son vivant",
            "When this fighter is recruited, pick 1 skill for them."), UNSHAKEABLE],
          MAIN_CHAMP, "Death does not relinquish duty.", 109),
-        ("manservant", "Manservant", "henchman", ["henchman", "demi-human"], 45, 3, (5, 4, 6, 6, 3, 3, 4), ["main"],
-         [], (20, "d6"), [], (0, 0, None), [],
+        ("manservant", "Manservant", "henchman", ["henchman", "demi-human"], 45, 1, (5, 4, 6, 6, 3, 3, 4), ["main"],
+         [], (20, "d6"), [], (0, 0, None),
+         [("masters-bidding", "Master's Bidding", "Aux ordres du maître",
+           "While this fighter is within 12\" of their leader, you can re-roll 1 attack roll each time they make a "
+           "melee attack.")],
          "This fighter can be equipped with wargear from the Main List from the Coven Armoury.", "Yes, m'lord?", 110),
         # Since v1.11 the scroll names the Skeleton Warrior List too (RULES_ASSUMPTIONS.md, A52).
         ("skeleton-warrior", "Skeleton Warrior", "henchman", ["henchman", "undead", "skeleton", "thrall"], 40, None,
-         (4, 4, 4, 6, 3, 2, 4), ["main", "skeleton-warrior"], [], (0, None), [], (0, 0, None), [UNSHAKEABLE],
+         (4, 4, 4, 6, 3, 2, 4), ["main", "skeleton-warrior"], [], (0, None), [], (0, 0, None), [UNSHAKEABLE, HOLLOW],
          "This fighter can be equipped with wargear from the Main List and the Skeleton Warrior List from the Coven "
          "Armoury.", None, 110),
         ("zombie", "Zombie", "henchman", ["henchman", "undead", "zombie", "thrall"], 35, None, (4, 5, 6, 6, 1, 2, 4), [],
-         ["zombie-bite"], (0, None), [], (0, 0, None), [UNSHAKEABLE],
-         "This fighter is equipped with a zombie bite (see below), they cannot be equipped with any other wargear.",
-         None, 110),
+         ["zombie-bite"], (0, None), [], (0, 0, None), [UNSHAKEABLE, HOLLOW],
+         "This fighter is equipped with a zombie bite (see below). They cannot be equipped with any other wargear.",
+         None, 111),
         ("zombie-ogre", "Zombie Ogre", "brute", ["brute", "undead", "zombie", "thrall"], 95, None, (4, 4, 6, 6, 1, 2, 8),
-         ["zombie-ogre"], [], (0, None), [], (0, 0, None), [UNSHAKEABLE],
+         ["zombie-ogre"], [], (0, None), [], (0, 0, None), [UNSHAKEABLE, HOLLOW],
          "This fighter can be equipped with wargear from the Zombie Ogre List from the Coven Armoury.", None, 111),
         ("gargoyle", "Gargoyle", "brute", ["brute", "undead", "gargoyle", "thrall", "fly"], 150, None,
-         (6, 3, 6, 6, 3, 3, 8), [], ["stone-talons"], (0, None), [], (0, 0, None), [UNSHAKEABLE],
-         "This fighter is equipped with stone talons (see below), they cannot be equipped with any other wargear.",
-         None, 111),
+         (6, 3, 6, 6, 3, 3, 8), [], ["stone-talons"], (0, None), [], (0, 0, None), [UNSHAKEABLE, HOLLOW],
+         "This fighter is equipped with stone talons (see below). They cannot be equipped with any other wargear.",
+         None, 112),
         ("dire-bat", "Dire Bat", "beast", ["beast", "undead", "bat", "fly"], 60, None, (10, 5, None, 6, 3, 1, 3), [],
          ["biting-fangs"], (0, None), [], (0, 0, None),
          [("vampyric-bite", "Vampyric Bite", "Morsure vampirique",
            "Each time an enemy suffers 1 or more damage from a melee attack made by this fighter, heal this fighter 1 "
            "life point.")],
-         "This fighter is equipped with biting fangs (see below), they cannot be equipped with any other wargear.",
-         None, 112),
+         "This fighter is equipped with biting fangs (see below). They cannot be equipped with any other wargear.",
+         None, 113),
         ("dire-wolf", "Dire Wolf", "beast", ["beast", "undead", "dog"], 50, None, (7, 3, None, 6, 4, 1, 5), [],
          ["necrotic-bite"], (0, None), [], (0, 0, None),
          [("sniff-em-out", "Sniff 'em Out", "Débusquez-les !",
            "Enemy fighters that are hidden are not hidden while they are within 9\" of this fighter."),
           ("trackers", "Trackers", "Pisteurs",
-           "When exploring the city (pg xx). If your scouting party includes a Hunting Dog, you gain 1 exploration "
+           "When exploring the city (pg xx). If your scouting party includes a Dire Wolf, you gain 1 exploration "
            "re-roll (units dice only).")],
-         "This fighter is equipped with a necrotic bite (see below), they cannot be equipped with any other wargear.",
-         None, 112),
+         "This fighter is equipped with a necrotic bite (see below). They cannot be equipped with any other wargear.",
+         None, 113),
     ]
 
     MUTATIONS = [
@@ -482,11 +495,9 @@ def build(md_path):
              "battlefield, wholly within 9\" horizontally of their previous location. They cannot be set up engaged in "
              "melee."),
             ("mesmeric-gaze", "Mesmeric Gaze", "Regard hypnotique",
-             "Once per battle, when this fighter makes a Melee Attack action, it can attempt to mesmerise the defending "
-             "fighter. If they do so, the commanding players each roll a dice and add their fighter's Willpower value to "
-             "the score. If this fighter's total exceeds the defending fighter's total, they are mesmerised for that "
-             "action. While they are mesmerised, subtract 1 from the Attacks value of their melee weapons (off-hand "
-             "attacks are not affected)."),
+             "While this fighter is the defending fighter and the attacking fighter has not charged in the same "
+             "activation, subtract 1 from the Attacks value of the attacking fighter's melee weapons (off-hand attacks "
+             "are not affected)."),
             ("unholy-strength", "Unholy Strength", "Force impie",
              "This fighter's melee weapons gain the Bludgeon weapon trait."),
             ("supernatural-healing", "Supernatural Healing", "Guérison surnaturelle",
@@ -503,9 +514,7 @@ def build(md_path):
         ],
         "undying-lords": [
             ("death-march", "Death March", "Marche de la mort",
-             "Once per battle, this fighter can use the following bonus action:\n"
-             "Death March [Bonus Action]: Until the end of the round, add 2 to the Move value of friendly Thralls who "
-             "begin a move while they are within 9\" of this fighter."),
+             "You can re-roll run rolls made for friendly Skeletons while they are within 12\" of this fighter."),
             ("rise-again", "Rise Again", "Se relever",
              "When this fighter is taken down for the first time in battle, mark its location with a token. At the start "
              "of each subsequent round you can roll a dice, on a 6 the fighter returns.\n"
@@ -565,7 +574,8 @@ def build(md_path):
              "until the end of the round. While a fighter is ethereal, improve its Armour value by 1 (to a maximum of 2+).",
              "Increase the range of the spell from 6\" to 12\".", None),
             (3, "raise-zombie", "Raise Zombie", "Relever un Zombie", "summon", 9, 12,
-             "A summoned Zombie fighter (pg xx) is added to the caster's warband until it is taken down. Set up the "
+             "A summoned Zombie fighter (pg xx) is added to the caster's warband until it is taken down, or until the "
+             "end of the battle. Set up the "
              "fighter within 3\" of the caster and not engaged in melee.\n"
              "A warband cannot have more than 3 summoned fighters at any time. If the caster's warband already has 3 "
              "summoned fighters, they cannot cast this spell.",
@@ -592,9 +602,10 @@ def build(md_path):
              "weapons to be cursed until the end of the round. While a weapon is cursed it gains the Arcane and Poison "
              "weapon traits.", "Increase the range of the spell from 6\" to 12\".", None),
             (3, "raise-skeleton", "Raise Skeleton", "Relever un Squelette", "summon", 10, 14,
-             "A summoned Skeleton fighter (pg xx) is added to the caster's warband until it is taken down. Set up the "
+             "A summoned Skeleton Warrior fighter (pg xx) is added to the caster's warband until it is taken down, or "
+             "until the end of the battle. Set up the "
              "fighter within 3\" of the caster and not engaged in melee.\n"
-             "The Skeleton is equipped with a Cuirass and a Shield as well as 1 of the following melee weapons: Club, "
+             "The Skeleton Warrior is equipped with a Cuirass and a Shield as well as 1 of the following melee weapons: Club, "
              "Spear or Sword.\n"
              "A warband cannot have more than 3 summoned fighters at any time. If the caster's warband already has 3 "
              "summoned fighters, they cannot cast this spell.",

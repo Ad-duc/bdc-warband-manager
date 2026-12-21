@@ -94,9 +94,18 @@ export function profileLimit(profile: FighterProfile, origin: Origin | undefined
   return override === undefined ? profile.limit : override.limit;
 }
 
-/** True when fighters of this profile never gain experience (Thrall keyword, p. 96). */
+/** Special rule of the fighters that never earn experience since v1.20 (RULES_ASSUMPTIONS.md, D14). */
+export const HOLLOW_EXISTENCE = "hollow-existence";
+
+/**
+ * True when fighters of this profile never gain experience: Hollow Existence
+ * special rule (v1.20, eg. p. 118), or a keyword flagged in the common data.
+ */
 export function gainsNoExperience(index: FactionIndex, profile: FighterProfile): boolean {
-  return index.common.keywords.some((k) => k.gainsNoExperience && profile.keywords.includes(k.key));
+  return (
+    profile.specialRules.some((r) => r.id === HOLLOW_EXISTENCE) ||
+    index.common.keywords.some((k) => k.gainsNoExperience && profile.keywords.includes(k.key))
+  );
 }
 
 /** True when the origin takes this profile out of its category limit (Dire Wolves). */

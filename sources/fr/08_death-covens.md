@@ -21,7 +21,7 @@ Cette section contient toutes les règles pour recruter une bande (*warband*) de
 
 ## Origines (*Origins*)
 
-Avant d'engager le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) s'accompagne de règles spéciales (*special rule*) et de restrictions différentes. Vous trouverez les repaires (*stronghold*) à la page suivante.
+Avant de recruter le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) s'accompagne de règles spéciales (*special rule*) et de restrictions différentes. Vous trouverez les repaires (*stronghold*) à la page suivante.
 
 ### Aristocrates du sang (*Aristocrats of Blood*)
 
@@ -120,7 +120,11 @@ Pendant la campagne, les bandes (*warband*) des Cabales de la Mort (*Death Coven
 
 > Les ossements des générations passées sont rassemblés dans cette chambre morbide, empilés en grands tas et rangés dans des alcôves le long de ses murs. Les restes ne manquent pas pour façonner de nouveaux asservis squelettiques.
 
-**Restes ossifiés (*Ossified Remains*) :** réduisez de 10 pièces d'argent (*silver*) le coût de recrutement des combattants (*fighter*) Squelettes (*Skeleton*) dans votre bande (*warband*).
+**Garde squelette (*Skeleton Guard*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), vous pouvez choisir 1 Guerrier squelette (*Skeleton Warrior*) allié (*friendly*), qui devient un Garde squelette (*Skeleton Guard*). Votre bande (*warband*) peut compter jusqu'à 3 Gardes squelettes (*Skeleton Guard*) à la fois. Les Gardes squelettes (*Skeleton Guard*) ont le profil suivant :
+
+| Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
+|---|---|---|---|---|---|---|
+| 4" | 3+ | 4+ | 6+ | 3 | 3 | 5 |
 
 ### Crypte exhumée (*Exhumed Crypt*)
 
@@ -171,7 +175,7 @@ Pendant la campagne, les bandes (*warband*) des Cabales de la Mort (*Death Coven
 
 | Combattant | Coût |
 |---|---|
-| 0-3 Serviteur (*Manservant*) | 45 pa |
+| 0-1 Serviteur (*Manservant*) | 45 pa |
 | Guerrier squelette (*Skeleton Warrior*) | 40 pa |
 | Zombie | 35 pa |
 
@@ -225,7 +229,7 @@ Pendant la campagne, les bandes (*warband*) des Cabales de la Mort (*Death Coven
 |---|---|
 | Lame maudite (*Cursed Blade*) | 40 pa |
 | Grande masse (*Great Mace*) | 38 pa |
-| Hache lourde (*Heavy Axe*) | 40 pa |
+| Hache lourde (*Heavy Axe*) | 42 pa |
 
 **Armures (*Armour*)**
 
@@ -237,7 +241,7 @@ Pendant la campagne, les bandes (*warband*) des Cabales de la Mort (*Death Coven
 
 | Nom | Pièces d'argent |
 |---|---|
-| Bannière ancienne (*Ancient Banner*) | 25 pa |
+| Bannière ancienne (*Ancient Banner*) | 15 pa |
 | Compagnon bestial (*Bestial Companion*) | 30 pa |
 | Esprit gardien (*Spirit Guardian*) | 45 pa |
 | Familier ailé (*Winged Familiar*) | 12 pa |
@@ -250,6 +254,12 @@ Pendant la campagne, les bandes (*warband*) des Cabales de la Mort (*Death Coven
 |---|---|
 | Arc long (*Longbow*) | 26 pa |
 | Arc court (*Shortbow*) | 16 pa |
+
+**Objets (*Items*)**
+
+| Nom | Pièces d'argent |
+|---|---|
+| Bannière ancienne (*Ancient Banner*) | 15 pa |
 
 ### Liste des Ogres zombies (*Zombie Ogre List*)
 
@@ -308,7 +318,7 @@ Pendant la campagne, les bandes (*warband*) des Cabales de la Mort (*Death Coven
 | Fléau (*Flail*) | 3 | - | 1 | 1D3 | Main secondaire (*Off-hand*), Contournement (*Wrap*) | 14 pa |
 | Grande masse (*Great Mace*) | 3 | -1 | 2 | 1D3+1 | Contondant (*Bludgeon*), À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 38 pa |
 | Hallebarde (*Halberd*) | 3 | -1 | 1 | 1D3+1 | Contre-charge (*Brace*), Arme d'hast (*Polearm*), À deux mains (*Two-handed*) | 34 pa |
-| Hache lourde (*Heavy Axe*) | 3 | -2 | 2 | 1D3+1 | À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 40 pa |
+| Hache lourde (*Heavy Axe*) | 3 | -2 | 2 | 1D3+1 | À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 42 pa |
 | Lame d'ogre (*Ogre Blade*) | 3 | -1 | 2 | 1D3+1 | Main secondaire (*Off-hand*) | 36 pa |
 | Grande arme d'ogre (*Ogre Great Weapon*) | 3 | -2 | 3 | 1D3+2 | À deux mains (*Two-handed*) | 50 pa |
 | Masse d'ogre (*Ogre Mace*) | 3 | -1 | 2 | 1D3+1 | Contondant (*Bludgeon*), Main secondaire (*Off-hand*) | 38 pa |
@@ -367,7 +377,7 @@ Valeur d'Armure (*Armour*) 4+
 
 Les combattants (*fighter*) équipés de cette armure (*armour*) ne peuvent pas être équipés d'armes à distance (*ranged weapon*) à deux mains (*Two-handed*), à l'exception d'une Paire de pistolets (*Brace of Pistols*).
 
-### Bannière ancienne (*Ancient Banner*) - 25 pa
+### Bannière ancienne (*Ancient Banner*) - 15 pa
 
 Objet tenu (*Held Item*), Rare : 0-1
 
@@ -379,7 +389,7 @@ Vous pouvez relancer (*re-roll*) les tests de Volonté (*Willpower*) effectués 
 
 Objet (*Item*), Rare : 0-1
 
-Chaque fois que ce combattant (*fighter*) effectue une attaque au corps à corps (*melee attack*), il peut effectuer 1 attaque (*attack*) supplémentaire avec l'arme suivante :
+Chaque fois que ce combattant (*fighter*) effectue une attaque au corps à corps (*melee attack*), il peut effectuer 1 attaque (*attack*) supplémentaire avec l'arme de corps à corps (*melee weapon*) suivante :
 
 | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
 |---|---|---|---|
@@ -399,7 +409,7 @@ Objet (*Item*), Rare : 0-1
 
 Une fois par bataille, ce combattant (*fighter*) peut utiliser l'action bonus (*bonus action*) suivante :
 
-**Appeler la protection éthérée (*Invoke Ethereal Protection*) [Action bonus (*Bonus Action*)] :** jusqu'à la fin du round, ce combattant (*fighter*) ignore la Perforation (*Rend*) des attaques (*attack*) qui le ciblent (*target*). De plus, chaque fois qu'il réussit un jet d'armure (*armour roll*) contre une attaque au corps à corps (*melee attack*), l'attaquant (*attacking fighter*) subit 1 dégât (*damage*).
+**Appeler la protection éthérée (*Invoke Ethereal Protection*) [Action bonus (*Bonus Action*)] :** jusqu'à la fin du round, ignorez la valeur de Perforation (*Rend*) des attaques (*attack*) qui ciblent (*target*) ce combattant (*fighter*), sauf si l'arme a le trait d'arme (*weapon trait*) Arcanique (*Arcane*). De plus, chaque fois qu'il réussit un jet d'armure (*armour roll*) contre une attaque au corps à corps (*melee attack*), l'attaquant (*attacking fighter*) subit 1 dégât (*damage*).
 
 **Note du concepteur (*Designer's Note*) :** cet objet (*item*) est conçu pour les figurines qui comportent d'autres créatures sur le même socle, comme des esprits et des fantômes. L'Esprit gardien (*Spirit Guardian*) n'est considéré comme un combattant (*fighter*) distinct pour aucune règle.
 
@@ -453,7 +463,7 @@ Sort d'Invocation (*Summon Spell*)
 
 **Valeur de Lancement (*Casting Value*) [9+]**
 
-Un combattant (*fighter*) **Zombie** invoqué (*summoned*) (p. xx) est ajouté à la bande (*warband*) du lanceur (*caster*) jusqu'à ce qu'il soit mis hors de combat (*taken down*). Placez le combattant (*fighter*) à 3" ou moins du lanceur (*caster*) et non engagé au corps à corps (*engaged in melee*).
+Un combattant (*fighter*) **Zombie** invoqué (*summoned*) (p. xx) est ajouté à la bande (*warband*) du lanceur (*caster*) jusqu'à ce qu'il soit mis hors de combat (*taken down*) ou jusqu'à la fin de la bataille. Placez le combattant (*fighter*) à 3" ou moins du lanceur (*caster*) et non engagé au corps à corps (*engaged in melee*).
 
 Une bande (*warband*) ne peut jamais avoir plus de 3 combattants (*fighter*) invoqués (*summoned*) à la fois. Si la bande (*warband*) du lanceur (*caster*) a déjà 3 combattants (*fighter*) invoqués (*summoned*), il ne peut pas lancer ce sort (*spell*).
 
@@ -527,9 +537,9 @@ Sort d'Invocation (*Summon Spell*)
 
 **Valeur de Lancement (*Casting Value*) [10+]**
 
-Un combattant (*fighter*) **Squelette** (*Skeleton*) invoqué (*summoned*) (p. xx) est ajouté à la bande (*warband*) du lanceur (*caster*) jusqu'à ce qu'il soit mis hors de combat (*taken down*). Placez le combattant (*fighter*) à 3" ou moins du lanceur (*caster*) et non engagé au corps à corps (*engaged in melee*).
+Un combattant (*fighter*) **Guerrier squelette** (*Skeleton Warrior*) invoqué (*summoned*) (p. xx) est ajouté à la bande (*warband*) du lanceur (*caster*) jusqu'à ce qu'il soit mis hors de combat (*taken down*) ou jusqu'à la fin de la bataille. Placez le combattant (*fighter*) à 3" ou moins du lanceur (*caster*) et non engagé au corps à corps (*engaged in melee*).
 
-Le Squelette (*Skeleton*) est équipé d'une Cuirasse (*Cuirass*) et d'un Bouclier (*Shield*), ainsi que de 1 des armes de corps à corps (*melee weapon*) suivantes : Gourdin (*Club*), Lance (*Spear*) ou Épée (*Sword*).
+Le Guerrier squelette (*Skeleton Warrior*) est équipé d'une Cuirasse (*Cuirass*) et d'un Bouclier (*Shield*), ainsi que de 1 des armes de corps à corps (*melee weapon*) suivantes : Gourdin (*Club*), Lance (*Spear*) ou Épée (*Sword*).
 
 Une bande (*warband*) ne peut jamais avoir plus de 3 combattants (*fighter*) invoqués (*summoned*) à la fois. Si la bande (*warband*) du lanceur (*caster*) a déjà 3 combattants (*fighter*) invoqués (*summoned*), il ne peut pas lancer ce sort (*spell*).
 
@@ -594,7 +604,7 @@ Une fois par bataille, ce combattant (*fighter*) peut utiliser l'action bonus (*
 
 ### Regard hypnotique (*Mesmeric Gaze*)
 
-Une fois par bataille, quand ce combattant (*fighter*) effectue une action d'Attaque au corps à corps (*Melee Attack Action*), il peut tenter d'hypnotiser (*mesmerise*) le défenseur (*defending fighter*). Dans ce cas, le joueur qui contrôle le combattant (*controlling player*), de chaque côté, lance un dé et ajoute la valeur de Volonté (*Willpower*) de son combattant (*fighter*) au résultat. Si le total de ce combattant (*fighter*) dépasse le total du défenseur (*defending fighter*), ce dernier est hypnotisé (*mesmerised*) pour cette action. Tant qu'il est hypnotisé (*mesmerised*), soustrayez 1 à la valeur d'Attaques (*Attacks*) de ses armes de corps à corps (*melee weapon*) ; les attaques de main secondaire (*off-hand attack*) ne sont pas affectées.
+Tant que ce combattant (*fighter*) est le défenseur (*defending fighter*) et que l'attaquant (*attacking fighter*) n'a pas chargé pendant la même activation, soustrayez 1 à la valeur d'Attaques (*Attacks*) des armes de corps à corps (*melee weapon*) de l'attaquant (*attacking fighter*) ; les attaques de main secondaire (*off-hand attack*) ne sont pas affectées.
 
 ### Force impie (*Unholy Strength*)
 
@@ -622,9 +632,7 @@ Chefs (*Leader*) et Champions Morts-vivants (*Undead*) Squelettes (*Skeleton*) u
 
 ### Marche de la mort (*Death March*)
 
-Une fois par bataille, ce combattant (*fighter*) peut utiliser l'action bonus (*bonus action*) suivante :
-
-**Marche de la mort (*Death March*) [Action bonus (*Bonus Action*)] :** jusqu'à la fin du round, ajoutez 2 à la valeur de Mouvement (*Move*) des Asservis (*Thrall*) alliés (*friendly*) qui commencent un Mouvement (*Move*) alors qu'ils sont à 9" ou moins de ce combattant (*fighter*).
+Vous pouvez relancer (*re-roll*) les jets de course (*run roll*) effectués pour les Squelettes (*Skeleton*) alliés (*friendly*) tant qu'ils sont à 12" ou moins de ce combattant (*fighter*).
 
 ### Se relever (*Rise Again*)
 
@@ -871,7 +879,7 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 
 ## Hommes de main (*Henchmen*)
 
-### 0-3 Serviteur (*Manservant*)
+### 0-1 Serviteur (*Manservant*)
 
 *Homme de main, Demi-humain* (*Henchman, Demi-human*) - 45 pa
 
@@ -882,6 +890,10 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 **Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste principale (*Main List*) de l'Armurerie de la Cabale (*Coven Armoury*).
 
 **Expérience de départ :** 20+1D6.
+
+**Règles spéciales :**
+
+- **Aux ordres du maître (*Master's Bidding*) :** tant que ce combattant (*fighter*) est à 12" ou moins de son Chef (*Leader*), vous pouvez relancer (*re-roll*) 1 jet d'attaque (*attack roll*) chaque fois qu'il effectue une attaque au corps à corps (*melee attack*).
 
 > "Oui, monseigneur ?"
 
@@ -900,6 +912,9 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 **Règles spéciales :**
 
 - **Inébranlable (*Unshakeable*) :** ce combattant (*fighter*) ignore la règle spéciale (*special rule*) Peur (*Fear*) et toutes les règles qui le feraient dévier (*scatter*), par exemple le trait d'arme (*weapon trait*) Effroi (*Scare*).
+- **Existence creuse (*Hollow Existence*) :** ce combattant (*fighter*) ne peut pas :
+  - Gagner d'expérience (*experience*).
+  - Effectuer d'attaques de main secondaire (*off-hand attack*).
 
 ### Zombie
 
@@ -916,6 +931,9 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 **Règles spéciales :**
 
 - **Inébranlable (*Unshakeable*) :** ce combattant (*fighter*) ignore la règle spéciale (*special rule*) Peur (*Fear*) et toutes les règles qui le feraient dévier (*scatter*), par exemple le trait d'arme (*weapon trait*) Effroi (*Scare*).
+- **Existence creuse (*Hollow Existence*) :** ce combattant (*fighter*) ne peut pas :
+  - Gagner d'expérience (*experience*).
+  - Effectuer d'attaques de main secondaire (*off-hand attack*).
 
 | Nom | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
 |---|---|---|---|---|---|
@@ -938,6 +956,9 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 **Règles spéciales :**
 
 - **Inébranlable (*Unshakeable*) :** ce combattant (*fighter*) ignore la règle spéciale (*special rule*) Peur (*Fear*) et toutes les règles qui le feraient dévier (*scatter*), par exemple le trait d'arme (*weapon trait*) Effroi (*Scare*).
+- **Existence creuse (*Hollow Existence*) :** ce combattant (*fighter*) ne peut pas :
+  - Gagner d'expérience (*experience*).
+  - Effectuer d'attaques de main secondaire (*off-hand attack*).
 
 ### Gargouille (*Gargoyle*)
 
@@ -954,6 +975,9 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement le nom d'un c
 **Règles spéciales :**
 
 - **Inébranlable (*Unshakeable*) :** ce combattant (*fighter*) ignore la règle spéciale (*special rule*) Peur (*Fear*) et toutes les règles qui le feraient dévier (*scatter*), par exemple le trait d'arme (*weapon trait*) Effroi (*Scare*).
+- **Existence creuse (*Hollow Existence*) :** ce combattant (*fighter*) ne peut pas :
+  - Gagner d'expérience (*experience*).
+  - Effectuer d'attaques de main secondaire (*off-hand attack*).
 
 | Nom | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
 |---|---|---|---|---|---|
@@ -1023,6 +1047,14 @@ Voir les règles complètes aux pages xx-xx.
 | Embalmers' Hall | Salle de l'embaumeur | Repaires et règles de repaire |
 | witchfire token | pion Feu sorcier | Domaines de magie et sorts |
 
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| Skeleton Guard | Garde squelette | Repaires et règles de repaire |
+| Hollow Existence | Existence creuse | Règles spéciales de combattants |
+| Master's Bidding | Aux ordres du maître | Règles spéciales de combattants |
+
 ## Notes du traducteur
 
 Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes marquées (v1.11).
@@ -1084,3 +1116,12 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 107 (v1.11) : Guérison surnaturelle : la VO précise "If they are your Leader, pick a Champion...", ce qui lève la remarque de la p. 103 ci-dessus.
 - p. 114 (v1.11) : Guerrier squelette : son équipement cite désormais la Liste des Guerriers squelettes en plus de la Liste principale.
 - p. 99 à 116 (v1.11) : la faction est décalée de 4 pages. La VO écrit "Longbow" et "Shortbow" en un mot. Corrections sans effet en VF : "This fighter's melee weapons" (Force impie), "a Death Coven fighter", "consonant", "the caster's warband", "3 witchfire tokens".
+- Les notes marquées (v1.20) citent les pages imprimées de la VO v1.20 : la faction commence 4 pages plus loin qu'en v1.11 (p. 101), puis 5 pages plus loin à partir du Zombie (p. 119), les parchemins des Hommes de main s'étalant sur une page de plus ; la table de noms passe après les parchemins (p. 122).
+- p. 104 (v1.20) : Ossuaire : la règle Restes ossifiés (*Ossified Remains*) est remplacée par Garde squelette (*Skeleton Guard*), avec un profil en tableau. Tour des gargouilles : "they can circle" remplace "you can say they are circling", sans effet en VF. "a fresh vial" et "an ancient" corrigent deux coquilles.
+- p. 105 (v1.20) : le Serviteur passe de 0-3 à 0-1.
+- p. 106 (v1.20) : Hache lourde à 42 pa (ex 40) ; Bannière ancienne à 15 pa (ex 25), ajoutée à la Liste des Guerriers squelettes.
+- p. 107 et 108 (v1.20) : la VO sépare "Coven Armoury - Armour" et "Coven Armoury - Items" ; la VF garde une seule section. Esprit gardien : la Perforation est ignorée "unless the weapon has the Arcane weapon trait". Compagnon bestial : "melee weapon" précisé.
+- p. 109 et 110 (v1.20) : Relever un Zombie et Relever un Squelette : le combattant invoqué reste "until it is taken down, or until the end of the battle" ; le second invoque désormais nommément un "Skeleton Warrior".
+- p. 111 et 112 (v1.20) : Regard hypnotique est remplacé (effet permanent en défense, sans jet opposé). Marche de la mort est remplacée (relance des jets de course des Squelettes à 12"). Toucher glacial passe avant Entraîner sous terre sur la page.
+- p. 118 à 120 (v1.20) : le Serviteur gagne Aux ordres du maître (*Master's Bidding*) ; la VO écrit "their leader" sans majuscule : "son Chef". Guerrier squelette, Zombie, Ogre zombie et Gargouille gagnent Existence creuse (*Hollow Existence*), imprimée après Inébranlable ; ils gardent le mot-clé Asservi (*Thrall*).
+- p. 121 (v1.20) : Loup sinistre, Pisteurs : la VO écrit désormais "includes a Dire Wolf" (coquille signalée en v1.10 corrigée).

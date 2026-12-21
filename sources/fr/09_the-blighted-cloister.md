@@ -17,7 +17,7 @@ Cette section contient toutes les règles pour recruter une bande (*warband*) du
 
 ## Origines (*Origins*)
 
-Avant d'engager le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) s'accompagne de règles spéciales (*special rule*) et de restrictions différentes. Vous trouverez les repaires (*stronghold*) à la page suivante.
+Avant de recruter le moindre combattant (*fighter*), choisissez une origine (*origin*) pour votre bande (*warband*) et notez-la sur votre feuille de bande (*Warband Roster*). Chaque origine (*origin*) s'accompagne de règles spéciales (*special rule*) et de restrictions différentes. Vous trouverez les repaires (*stronghold*) à la page suivante.
 
 ### Chevaliers militants (*Knights-Militant*)
 
@@ -148,7 +148,7 @@ Pendant la campagne, les bandes (*warband*) du Cloître gangrené (*The Blighted
 
 > Vous prenez à votre service un Éleveur de mouches, qui commence à nourrir un essaim de Mouches bouffies (*Bloat Fly*). Bientôt, l'air autour du Cloître s'emplit d'un bourdonnement pesant.
 
-**Engeance de l'essaim (*Hive-spawn*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), vous pouvez lancer un dé. Sur 5+, vous pouvez recruter (*recruit*) 1 Mouche bouffie (*Bloat Fly*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*).
+**Engeance de l'essaim (*Hive-spawn*) :** tenez un décompte de l'essaim (*hive tally*) sur votre feuille de bande (*Warband Roster*). À l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez un dé et ajoutez-le au décompte (*tally*). Ensuite, si le décompte (*tally*) est de 7 ou plus, vous pouvez recruter (*recruit*) 1 Mouche bouffie (*Bloat Fly*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*) et remettre le décompte (*tally*) à zéro.
 
 ### Tronc des aumônes (*Alms Box*)
 
@@ -213,14 +213,14 @@ Pendant la campagne, les bandes (*warband*) du Cloître gangrené (*The Blighted
 | Lance (*Spear*) | 16 pa |
 | Épée (*Sword*) | 18 pa |
 | Grand gourdin (*Great Club*) | 38 pa |
-| Hache lourde (*Heavy Axe*) | 40 pa |
+| Hache lourde (*Heavy Axe*) | 42 pa |
 
 **Objets (*Items*)**
 
 | Nom | Pièces d'argent |
 |---|---|
 | Bouclier (*Shield*) | 10 pa |
-| Icône du Cloître (*Cloister Icon*) | 25 pa |
+| Icône du Cloître (*Cloister Icon*) | 15 pa |
 
 ### Liste des Champions (*Champion List*)
 
@@ -244,7 +244,7 @@ Pendant la campagne, les bandes (*warband*) du Cloître gangrené (*The Blighted
 | Nom | Pièces d'argent |
 |---|---|
 | Sarbacane (*Blowpipe*) | 16 pa |
-| Fronde (*Sling*) | 14 pa |
+| Fronde (*Sling*) | 12 pa |
 
 ### Liste des Praticiens (*Practitioner List*)
 
@@ -291,7 +291,7 @@ Pendant la campagne, les bandes (*warband*) du Cloître gangrené (*The Blighted
 | Grande lame de pourriture démoniaque (*Great Demonic Rot Blade*) | 3 | -2 | 3 | 1D3+2 | Arcanique (*Arcane*), Contondant (*Bludgeon*), Poison, À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 70 pa |
 | Grand gourdin (*Great Club*) | 3 | -1 | 2 | 1D3+1 | Contondant (*Bludgeon*), À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 38 pa |
 | Hallebarde (*Halberd*) | 3 | -1 | 1 | 1D3+1 | Contre-charge (*Brace*), Arme d'hast (*Polearm*), À deux mains (*Two-handed*) | 34 pa |
-| Hache lourde (*Heavy Axe*) | 3 | -2 | 2 | 1D3+1 | À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 40 pa |
+| Hache lourde (*Heavy Axe*) | 3 | -2 | 2 | 1D3+1 | À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 42 pa |
 | Trompe (*Proboscis*) | 3 | - | 1 | 1 | Arme naturelle (*Natural Weapon*), Poison | - |
 | Lance (*Spear*) | 3 | - | 1 | 1D3 | Contre-charge (*Brace*), Arme d'hast (*Polearm*), À deux mains (*Two-handed*) | 16 pa |
 | Épée (*Sword*) | 3 | - | 1 | 1D3 | Garde (*Guard*), Main secondaire (*Off-hand*) | 18 pa |
@@ -300,7 +300,7 @@ Pendant la campagne, les bandes (*warband*) du Cloître gangrené (*The Blighted
 
 | Nom | Portée | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes | Pièces d'argent |
 |---|---|---|---|---|---|---|---|
-| Fronde (*Sling*) | 16" | 1 | - | 1 | 1D3 | - | 14 pa |
+| Fronde (*Sling*) | 16" | 1 | - | 1 | 1D3 | - | 12 pa |
 | Sarbacane (*Blowpipe*) | 12" | 1 | - | 1 | 1D3 | Poison | 16 pa |
 
 **Rappels des traits d'armes (*Weapon Trait Reminders*)**
@@ -346,7 +346,7 @@ Objet tenu (*Held Item*), Rare : 0-1
 
 **[Action]** Ce combattant (*fighter*) peut utiliser cet objet (*item*) en tant qu'action. Le combattant (*fighter*) effectue un test de Volonté (*Willpower*). S'il le réussit, choisissez un sort (*spell*) d'un domaine de magie (*spell lore*) qu'il connaît : ce sort (*spell*) devient un sort préparé (*prepared spell*).
 
-### Icône du Cloître (*Cloister Icon*) - 25 pa
+### Icône du Cloître (*Cloister Icon*) - 15 pa
 
 Objet tenu (*Held Item*), Rare : 0-1
 
@@ -441,7 +441,7 @@ Sort de Soin (*Healing Spell*)
 
 Placez le gabarit d'explosion (*blast template*) centré sur un point à 12" ou moins du lanceur (*caster*) ; il dévie (*scatter*) ensuite de 1D6".
 
-Chaque combattant (*fighter*) situé dans le gabarit est ciblé (*target*) et est soigné (*heal*) de 1D3 points de vie (*life point*).
+Chaque combattant allié (*friendly fighter*) situé dans le gabarit est ciblé (*target*) et est soigné (*heal*) de 1D3 points de vie (*life point*).
 
 **Lancement critique (*Critical Cast*) [12+] :** il ne dévie (*scatter*) pas.
 
@@ -477,7 +477,7 @@ Sort d'Invocation (*Summon Spell*)
 
 **Valeur de Lancement (*Casting Value*) [9+]**
 
-Un combattant (*fighter*) Pourrisson (*Rotling*) invoqué (*summoned*) (p. xx) est ajouté à la bande (*warband*) du lanceur (*caster*) jusqu'à ce qu'il soit mis hors de combat (*taken down*). Placez le combattant (*fighter*) à 3" ou moins du lanceur (*caster*) et non engagé au corps à corps (*engaged in melee*).
+Un combattant (*fighter*) Pourrisson (*Rotling*) invoqué (*summoned*) (p. xx) est ajouté à la bande (*warband*) du lanceur (*caster*) jusqu'à ce qu'il soit mis hors de combat (*taken down*) ou jusqu'à la fin de la bataille. Placez le combattant (*fighter*) à 3" ou moins du lanceur (*caster*) et non engagé au corps à corps (*engaged in melee*).
 
 Une bande (*warband*) ne peut jamais avoir plus de 3 combattants (*fighter*) invoqués (*summoned*) à la fois. Si la bande (*warband*) du lanceur (*caster*) a déjà 3 combattants (*fighter*) invoqués (*summoned*), il ne peut pas lancer ce sort (*spell*).
 
@@ -583,6 +583,8 @@ Chaque fois que ce combattant (*fighter*) est activé (*activate*), s'il a subi 
 
 Ce combattant (*fighter*) ne peut pas être empoisonné (*poisoned*).
 
+De plus, quand ce combattant (*fighter*) est mis hors de combat (*taken down*), lancez un dé pour chaque combattant ennemi (*enemy fighter*) à 6" ou moins. Sur 4+, il devient empoisonné (*poisoned*), voir le trait d'arme (*weapon trait*) Poison.
+
 ### Miasme toxique (*Toxic Miasma*)
 
 Chaque fois qu'un combattant ennemi (*enemy fighter*) est activé (*activate*) alors qu'il est engagé au corps à corps (*engaged in melee*) avec ce combattant (*fighter*), il doit réussir un test de Volonté (*Willpower*) ou subir 1 point de dégâts (*damage*).
@@ -593,7 +595,9 @@ Soustrayez 1 aux jets d'attaque (*attack roll*) qui ciblent (*target*) ce combat
 
 ### Réceptacle de la Pourriture noire (*Vessel of Black Rot*)
 
-Quand ce combattant (*fighter*) est mis hors de combat (*taken down*), lancez un dé pour chaque combattant ennemi (*enemy fighter*) à 6" ou moins. Sur 4+, il devient empoisonné (*poisoned*), voir le trait d'arme (*weapon trait*) Poison.
+Ce combattant (*fighter*) ne peut pas être tué (*killed*) par la Pourriture noire (*Black Rot*). Une fois qu'il a gagné un 3e niveau de Pourriture noire (*Black Rot*), il ne peut plus en gagner d'autre.
+
+De plus, à chaque bataille, vous pouvez relancer (*re-roll*) un jet d'attaque (*attack roll*) d'une attaque au corps à corps (*melee attack*) effectuée par ce combattant (*fighter*) pour chaque niveau de Pourriture noire (*Black Rot*) qu'il possède. Par exemple, si ce combattant (*fighter*) a 3 niveaux de Pourriture noire (*Black Rot*), vous pouvez relancer (*re-roll*) 3 de ces jets d'attaque (*attack roll*) au cours de la bataille.
 
 ### Vecteur d'entropie (*Vector of Entropy*)
 
@@ -692,11 +696,11 @@ Dégradez de 1 la valeur d'Armure (*Armour*) des combattants ennemis (*enemy fig
 **Règles spéciales :**
 
 - **Magie Sabot-Noir (*Darkcloven Magic*) :** ce combattant (*fighter*) connaît le Domaine des Asticots bénis (*Lore of Blessed Maggots*) et le Domaine démoniaque de la Pourriture (*Demonic Lore of Rot*). Cependant, quand il est recruté, il n'a aucun sort fétiche (*signature spell*). Au début de chaque bataille, il prépare 1 sort (*spell*) aléatoire de chaque domaine.
-- **Cornes de bélier (*Ram Horns*) :** après que ce combattant (*fighter*) a terminé une Charge (*Charge Move*), choisissez comme cible (*target*) 1 combattant ennemi (*enemy fighter*) engagé au corps à corps (*engaged in melee*) avec lui. La cible (*target*) est touchée (*hit*) par 2 attaques (*attack*) comme suit :
+- **Cornes de bélier (*Ram Horns*) :** quand ce combattant (*fighter*) effectue une action d'Attaque au corps à corps (*Melee Attack Action*), s'il a chargé pendant cette activation, il attaque avec ses Cornes de bélier (*Ram Horns*), voir ci-dessous, en plus de ses autres armes.
 
-| Perforation | Dégâts |
-|---|---|
-| -1 | 1 |
+| Nom | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
+|---|---|---|---|---|---|
+| Cornes de bélier (*Ram Horns*) | 1 | -1 | 1 | 1D3 | Arme naturelle (*Natural Weapon*) |
 
 > "Ce soir, la harde se repaîtra de sang et de moelle."
 
@@ -766,11 +770,11 @@ Dégradez de 1 la valeur d'Armure (*Armour*) des combattants ennemis (*enemy fig
 
 **Règles spéciales :**
 
-- **Cornes de bélier (*Ram Horns*) :** après que ce combattant (*fighter*) a terminé une Charge (*Charge Move*), choisissez comme cible (*target*) 1 combattant ennemi (*enemy fighter*) engagé au corps à corps (*engaged in melee*) avec lui. La cible (*target*) est touchée (*hit*) par 2 attaques (*attack*) comme suit :
+- **Cornes de bélier (*Ram Horns*) :** quand ce combattant (*fighter*) effectue une action d'Attaque au corps à corps (*Melee Attack Action*), s'il a chargé pendant cette activation, il attaque avec ses Cornes de bélier (*Ram Horns*), voir ci-dessous, en plus de ses autres armes.
 
-| Perforation | Dégâts |
-|---|---|
-| -1 | 1 |
+| Nom | Attaques | Perforation | Dégâts | Dégâts critiques | Traits d'armes |
+|---|---|---|---|---|---|
+| Cornes de bélier (*Ram Horns*) | 1 | -1 | 1 | 1D3 | Arme naturelle (*Natural Weapon*) |
 
 > "Repaissez-vous de chair !"
 
@@ -852,7 +856,7 @@ Voir les règles complètes aux pages xx-xx.
 
   Un combattant ennemi (*enemy fighter*) qui cause la peur (*causes fear*) lui aussi peut ignorer cette règle.
 
-- **Force démoniaque (*Demonic Strength*) :** ce combattant (*fighter*) ignore le trait d'arme (*weapon trait*) Encombrant (*Unwieldy*) de sa Lame de pourriture démoniaque (*Demonic Rot Blade*).
+- **Force démoniaque (*Demonic Strength*) :** ce combattant (*fighter*) ignore le trait d'arme (*weapon trait*) Encombrant (*Unwieldy*) de sa Grande lame de pourriture démoniaque (*Great Demonic Rot Blade*).
 
 > "Approche, petit mortel."
 
@@ -935,6 +939,12 @@ Vous pouvez utiliser la table ci-dessous pour générer rapidement une épithèt
 | mire | bourbier | États et situations |
 | pit | fosse | États et situations |
 
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| hive tally | décompte de l'essaim | Repaires et règles de repaire |
+
 ## Notes du traducteur
 
 Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes marquées (v1.11).
@@ -985,3 +995,11 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 124 (v1.11) : le Familier démoniaque coûte désormais 30 pa sur sa fiche, comme dans la liste : l'écart relevé p. 118 est corrigé par l'auteur.
 - p. 126 (v1.11) : Entrailles pourries : phrase corrigée dans la VO ("At the end of their activation, a fighter with rotten insides takes a Willpower test") : même VF.
 - p. 119 à 134 (v1.11) : la faction est décalée de 4 pages. Corrections sans effet en VF : "stone talons", "biting fangs", "On a 4+," (Réceptacle de Pourriture noire), "This fighter ignores" (Force démoniaque), "a protective shroud".
+- Les notes marquées (v1.20) citent les pages imprimées de la VO v1.20 : la faction commence 6 pages plus loin qu'en v1.11 (p. 123 à 141).
+- p. 126 (v1.20) : Éleveur de mouches : "hive tally", décompte à 7 (ex : sur 5+ à chaque après-bataille).
+- p. 127 et 128 (v1.20) : la liste écrit désormais "Darkcloven Beastman" au singulier. Hache lourde à 42 pa (ex 40), Icône du Cloître à 15 pa (ex 25), Fronde à 12 pa (ex 14).
+- p. 129 et 130 (v1.20) : la VO sépare "Cloister Armoury - Armour" et "Cloister Armoury - Items" et place les armes à distance après les armures ; la VF garde son ordre.
+- p. 131 et 132 (v1.20) : Pluie d'immondices ne soigne plus que les combattants alliés ("Each friendly fighter in the template"). Invoquer un Pourrisson : "or until the end of the battle".
+- p. 134 (v1.20) : Sang noir reçoit l'ancien effet du Réceptacle de la Pourriture noire (empoisonnement à 6" quand le combattant est mis hors de combat). Le Réceptacle de la Pourriture noire est remplacé : immunité à la mort par la Pourriture noire, maximum de 3 niveaux et relances de jets d'attaque.
+- p. 137 et 139 (v1.20) : Cornes de bélier devient une arme de profil complet (1 attaque, Arme naturelle) utilisée en plus des autres armes après une charge, au lieu de 2 touches automatiques. Sur le parchemin du Chaman, Magie Sabot-Noir est désormais imprimée en premier.
+- p. 140 (v1.20) : Force démoniaque cite désormais la "Great Demonic Rot Blade" (point signalé en v1.10 corrigé).

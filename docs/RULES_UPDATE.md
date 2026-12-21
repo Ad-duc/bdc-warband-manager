@@ -103,7 +103,7 @@ the PDF give one, comes first in the journal.
 
 ## 3. Update the French translation
 
-Files: `sources/fr/01_...` to `10_...` and `00_glossaire.md`. Rules of
+Files: `sources/fr/01_...` to `10_...`, `12_campagne.md`, `13_nachtwraiths.md` and `00_glossaire.md`. Rules of
 translation: `sources/guides/Prompt_traduction_BlackDeathCity.md` (sections "RÈGLES DE
 TERMINOLOGIE", "PRÉCISION DES RÈGLES", "FIDÉLITÉ AU DOCUMENT SOURCE", "STYLE"
 and "CONTRÔLE AVANT ENVOI"). In short:
@@ -140,11 +140,11 @@ npm run -s watch:mark -- --translated <version>
 
 ## 4. Update the application data
 
-| File                                                                | How                                                          |
-| ------------------------------------------------------------------- | ------------------------------------------------------------ |
-| `verminkin.json`, `death-covens.json`, `the-blighted-cloister.json` | `npm run generate:data` (fix the generator if parsing fails) |
-| `common.json`, `guild-mercenaries.json`                             | By hand, from the translation and the VO text                |
-| `src/i18n/glossary.json`                                            | `npm run build:glossary`                                     |
+| File                                                                                     | How                                                          |
+| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| `verminkin.json`, `death-covens.json`, `the-blighted-cloister.json`, `nachtwraiths.json` | `npm run generate:data` (fix the generator if parsing fails) |
+| `common.json`, `guild-mercenaries.json`                                                  | By hand, from the translation and the VO text                |
+| `src/i18n/glossary.json`                                                                 | `npm run build:glossary`                                     |
 
 - Update `sourceRef.page` of every entity whose page moved, and
   `sourceVersion` in `common.json` (`playtest-<version>`).

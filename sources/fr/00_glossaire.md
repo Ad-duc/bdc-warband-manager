@@ -1,6 +1,6 @@
-# Black Death City - Playtest v1.11 : glossaire VO > VF
+# Black Death City - Playtest v1.20 : glossaire VO > VF
 
-Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les ajouts des lots 01 à 10 (version 4), puis mis à jour le 12/10/2026 pour la v1.03 du livre (version 5, ajouts marqués "Ajout v1.03"). Aucun terme validé n'a été modifié : les ajouts sont les termes nouveaux et les variantes d'écriture de la VO rencontrés pendant la traduction. Chacun porte la mention "Ajout du lot NN" dans sa remarque et figure aussi à la fin du lot concerné. Mis à jour le 13/10/2026 (version 6) : noms de factions, mots-clés de faction et nom commun "coven" traduits (décision H17). Mis à jour le 14/10/2026 (version 7) : Wizard devient Magicien (décision H18). Mis à jour le 14/10/2026 (version 8) : noms de combattants traduits (décision H19). Mis à jour le 15/10/2026 (version 9) : Vermigènes devient Vermineux (décision H20), Prêtre Véroleux devient Prêtre Véroleux (décision H21). Mis à jour le 26/10/2026 (version 10) : 14 termes de l'avant-première du chapitre Campagne (Curiosités, Explorer la Cité), marqués "Ajout avant-première Campagne", à confirmer à la parution. Mis à jour le 10/11/2026 (version 11) : 176 termes du chapitre 5, Campagnes, de la v1.10 (possessions, séquence d'après-bataille, curiosités, reliques), marqués "Ajout v1.10". Mis à jour le 10/11/2026 (version 12) : 59 termes des chapitres 01 à 10 de la v1.10 (améliorations de repaire et leurs règles, mot-clé Demi-humain), marqués "Ajout v1.10". Mis à jour le 14/11/2026 (version 13) : 31 termes de la v1.11 (jets de course et de charge, Mouvement de consolidation, infériorité numérique, marques de victoire, scénario VII Les Salles en ruine, tables de noms de la Guilde), marqués "Ajout v1.11", à valider ; les scénarios V et VI échangent leur numéro.
+Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les ajouts des lots 01 à 10 (version 4), puis mis à jour le 12/10/2026 pour la v1.03 du livre (version 5, ajouts marqués "Ajout v1.03"). Aucun terme validé n'a été modifié : les ajouts sont les termes nouveaux et les variantes d'écriture de la VO rencontrés pendant la traduction. Chacun porte la mention "Ajout du lot NN" dans sa remarque et figure aussi à la fin du lot concerné. Mis à jour le 13/10/2026 (version 6) : noms de factions, mots-clés de faction et nom commun "coven" traduits (décision H17). Mis à jour le 14/10/2026 (version 7) : Wizard devient Magicien (décision H18). Mis à jour le 14/10/2026 (version 8) : noms de combattants traduits (décision H19). Mis à jour le 15/10/2026 (version 9) : Vermigènes devient Vermineux (décision H20), Prêtre Véroleux devient Prêtre Véroleux (décision H21). Mis à jour le 26/10/2026 (version 10) : 14 termes de l'avant-première du chapitre Campagne (Curiosités, Explorer la Cité), marqués "Ajout avant-première Campagne", à confirmer à la parution. Mis à jour le 10/11/2026 (version 11) : 176 termes du chapitre 5, Campagnes, de la v1.10 (possessions, séquence d'après-bataille, curiosités, reliques), marqués "Ajout v1.10". Mis à jour le 10/11/2026 (version 12) : 59 termes des chapitres 01 à 10 de la v1.10 (améliorations de repaire et leurs règles, mot-clé Demi-humain), marqués "Ajout v1.10". Mis à jour le 14/11/2026 (version 13) : 31 termes de la v1.11 (jets de course et de charge, Mouvement de consolidation, infériorité numérique, marques de victoire, scénario VII Les Salles en ruine, tables de noms de la Guilde), marqués "Ajout v1.11", à valider ; les scénarios V et VI échangent leur numéro. Mis à jour le 06/12/2026 (version 14) : 169 termes de la v1.20 (faction des Spectres de la Nuit, scénarios VIII Brûlez la sorcière et IX Rumeurs de reliques, trait Fauchage, décomptes des améliorations de repaire, nouveautés des factions existantes), marqués "Ajout v1.20", à valider ; le nom de la faction est arrêté (décision H22).
 
 ## Ligne directrice
 
@@ -18,14 +18,14 @@ Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les aj
 
 ## Mode d'emploi
 
-- Le glossaire compte 1422 entrées réparties en 27 catégories. Il est trié par catégorie, puis par ordre alphabétique de la VO.
+- Le glossaire compte 1591 entrées réparties en 27 catégories. Il est trié par catégorie, puis par ordre alphabétique de la VO.
 - "Imposé" : terme repris tel quel de ton glossaire de départ.
 - "VO conservée" : terme laissé en anglais. Depuis les décisions H17 et H19, les noms de factions, leurs mots-clés et les noms de combattants sont traduits, avec le terme anglais entre parenthèses à chaque occurrence.
 - "Tranché (Hn)" : point que tu as arbitré. "Voir Hn" : entrée qui découle de cette décision.
 - Les numéros de page cités sont ceux imprimés dans la VO (page du PDF = page imprimée + 1).
 - Majuscules : la VF garde les majuscules de la VO sur les termes de jeu. Les titres d'entrées (sorts, compétences, objets, rebondissements) ne prennent la majuscule qu'au premier mot, et au premier nom quand ils commencent par un article défini (La Chapelle, Le Coffre).
 
-## Décisions prises (H1 à H21)
+## Décisions prises (H1 à H22)
 
 | Réf. | VO | VF retenue |
 |---|---|---|
@@ -50,6 +50,7 @@ Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les aj
 | H19 | Noms de combattants (56 noms) | Traduits, avec le nom anglais au singulier entre parenthèses à chaque occurrence : Capitaine de la Guilde (*Guild Captain*). Choix notables : Mercenaire de la Guilde (même nom que la faction, comme en VO), Maître artificier (*Sparkseer*), Bâtard du sang (*Misbegotten*), Sorcier vermineux (*Verminkin Warlock*), démons "de la Pourriture" en forme courte. Les tables de noms D66 ne sont pas traduites. Décision du 14/10/2026. |
 | H20 | Verminkin | Vermineux (nom de faction, mot-clé et adjectif, invariable : un Guerrier vermineux, les Vermineux, Armurerie des Vermineux). Remplace "Vermigènes" (H17), terme employé dans la VF de Mordheim. Pox Priest devient Prêtre Véroleux et Pox Priest's Apprentice Apprenti véroleux (porteur de la maladie plutôt que clergé, voir H19). Décision du 15/10/2026. |
 | H21 | Pox Priest, Pox Priest's Apprentice | Prêtre Véroleux, Apprenti véroleux. Remplacent "Prêtre Véroleux" et "Apprenti véroleux" (H19) : porteur de maladie plutôt que clergé, en écho à Vermineux. Décision du 15/10/2026. |
+| H22 | Nachtwraiths (nom de faction), Wraith (mot-clé et nom de combattant) | Spectres de la Nuit, avec le terme anglais entre parenthèses comme pour les autres factions ; Wraith = Spectre (Seigneur spectre, Champion spectre, Liste des Spectres). Décision du 06/12/2026. |
 
 ## Changements depuis la version 1
 
@@ -76,33 +77,33 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 
 | Code | Catégorie | Entrées |
 |---|---|---|
-| 01 | Général | 125 |
+| 01 | Général | 126 |
 | 02 | Formulations de règles | 28 |
-| 03 | Types de combattants et mots-clés | 37 |
+| 03 | Types de combattants et mots-clés | 39 |
 | 04 | Valeurs et profils | 42 |
-| 05 | Séquence de jeu | 76 |
-| 06 | États et situations | 49 |
-| 07 | Combat | 64 |
-| 08 | Traits d'armes | 20 |
+| 05 | Séquence de jeu | 79 |
+| 06 | États et situations | 54 |
+| 07 | Combat | 65 |
+| 08 | Traits d'armes | 21 |
 | 09 | Magie | 33 |
 | 10 | Terrain | 27 |
-| 11 | Scénarios : termes généraux | 50 |
-| 12 | Scénarios : titres et objectifs | 26 |
-| 13 | Rebondissements et tables de scénario | 50 |
-| 14 | Campagne et feuille de bande | 171 |
-| 15 | Factions et combattants | 61 |
-| 16 | Origines | 18 |
-| 17 | Repaires et règles de repaire | 107 |
-| 18 | Armureries et listes d'équipement | 23 |
-| 19 | Armes de corps à corps | 52 |
-| 20 | Armes à distance | 30 |
+| 11 | Scénarios : termes généraux | 68 |
+| 12 | Scénarios : titres et objectifs | 38 |
+| 13 | Rebondissements et tables de scénario | 85 |
+| 14 | Campagne et feuille de bande | 176 |
+| 15 | Factions et combattants | 77 |
+| 16 | Origines | 23 |
+| 17 | Repaires et règles de repaire | 140 |
+| 18 | Armureries et listes d'équipement | 28 |
+| 19 | Armes de corps à corps | 59 |
+| 20 | Armes à distance | 32 |
 | 21 | Armures | 5 |
-| 22 | Objets | 70 |
-| 23 | Domaines de magie et sorts | 59 |
-| 24 | Compétences | 65 |
-| 25 | Règles spéciales de combattants | 47 |
+| 22 | Objets | 77 |
+| 23 | Domaines de magie et sorts | 74 |
+| 24 | Compétences | 79 |
+| 25 | Règles spéciales de combattants | 59 |
 | 26 | Épithètes du Cloître gangrené | 36 |
-| 27 | Structure du livre | 20 |
+| 27 | Structure du livre | 21 |
 
 ## 01. Général
 
@@ -110,6 +111,9 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 |---|---|---|---|
 | 12-sided dice | dé à 12 faces | Général | Ajout du lot 01. Peut remplacer le dé de direction (p. 4). |
 | 15 Fighters Limit | Limite de 15 combattants | Général | Règle de recrutement. |
+| 1D12 | 1D12 | Général |  |
+| 1D3 | 1D3 | Général |  |
+| 1D6 | 1D6 | Général |  |
 | 1st Item | 1er objet | Général | Ajout du lot 02. Légende du schéma de la limite de port (p. 13). |
 | 1st Melee Weapon | 1re arme de corps à corps | Général | Ajout du lot 02. Légende du schéma de la limite de port (p. 13). |
 | 2nd Item | 2e objet | Général | Ajout du lot 02. Légende du schéma de la limite de port (p. 13). |
@@ -134,9 +138,6 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | commanding player | joueur qui contrôle le combattant | Général | La VO alterne "commanding player" et "controlling player" pour la même notion : une seule VF. Forme courte : "son joueur". |
 | controlling player | joueur qui contrôle le combattant | Général | Même VF que "commanding player". Remplacé partout par "commanding player" en v1.03. |
 | cost | coût | Général |  |
-| 1D12 | 1D12 | Général |  |
-| 1D3 | 1D3 | Général |  |
-| 1D6 | 1D6 | Général |  |
 | d66 | D66 | Général |  |
 | Designer's Note | Note du concepteur | Général | Imposé. |
 | dice | dé | Général |  |
@@ -184,7 +185,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | playtest | version de test | Général | "Playtest v1.03" = "Version de test v1.03" ; "playtest document" = document de test. |
 | Playtest Note | Note de test | Général | Ajout v1.10. Encadré de l'auteur sur une règle encore provisoire. |
 | profile | profil | Général | "weapon profile" = profil d'arme. |
-| Quick Reference Sheet | aide de jeu | Général | Document séparé cité p. 2. Même VF que "Reminder Sheet", la VO employant deux noms pour la même feuille. |
+| Quick Reference Sheet | aide de jeu | Général | Document séparé cité p. 2. Même VF que "Reminder Sheet", la VO employant deux noms pour la même feuille. N'apparaît plus dans la v1.20 ("Reminder Sheet" partout). |
 | ranged weapon | arme à distance | Général |  |
 | recruit | recruter | Général |  |
 | recruit cost | coût de recrutement | Général | "120 silver to recruit" = "120 pa" dans le modèle de profil. |
@@ -212,6 +213,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | test | test | Général | "Initiative test" = test d'Initiative ; "Willpower test" = test de Volonté. |
 | the City | la Cité | Général | Imposé. |
 | the Cloister | le Cloître | Général | Tranché (H1). L'ordre monastique, dans le texte courant. Faction : Le Cloître gangrené ; mot-clé : Cloître (voir H17). |
+| The Closest Enemy Fighter | Le combattant ennemi le plus proche | Général | Ajout v1.20. Rubrique du chapitre 1 (p. 9). |
 | the Guild | la Guilde | Général | Tranché (H1). L'organisation, dans le texte courant. Faction : Mercenaires de la Guilde (voir H17) ; les noms de combattants restent en VO. |
 | the Saints | les Saints | Général | Majuscule conservée, comme pour "Living Saints" = Saints vivants. |
 | token | pion | Général | Par cohérence avec "treasure token" = pion trésor (imposé). |
@@ -273,6 +275,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 |---|---|---|---|
 | Aristocrat | Aristocrate | Types de combattants et mots-clés | Mot-clé de combattant. Tranché (H3). |
 | Assassin | Assassin | Types de combattants et mots-clés | Mot-clé de combattant. Identique en VO et en VF. |
+| Banshee (keyword) | Banshee | Types de combattants et mots-clés | Ajout v1.20. Mot-clé de la Banshee ; VF identique. |
 | Bat | Chauve-souris | Types de combattants et mots-clés | Mot-clé de combattant (Chauve-souris sinistre). Tranché (H3). |
 | Beast | Bête | Types de combattants et mots-clés | Imposé. Pluriel de rubrique : Bêtes. |
 | Beastman | Homme-bête | Types de combattants et mots-clés | Mot-clé de combattant. Tranché (H3). |
@@ -307,6 +310,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Werwulf | Loup-garou | Types de combattants et mots-clés | Tranché (H2). La forme archaïsante de la VO n'est pas reprise. |
 | Witch Hunter | Chasseur de sorcières | Types de combattants et mots-clés | Tranché (H19). Mot-clé identique au nom du combattant. |
 | Wizard | Magicien | Types de combattants et mots-clés | Tranché (H18). Remplace "Sorcier" du glossaire de départ. |
+| Wraith (keyword) | Spectre | Types de combattants et mots-clés | Ajout v1.20. Mot-clé des Spectres de la Nuit. |
 | Zombie | Zombie | Types de combattants et mots-clés | Identique en VO et en VF (mot-clé et nom de combattant). |
 
 ## 04. Valeurs et profils
@@ -454,6 +458,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | bloodied | ensanglanté | États et situations | Imposé. |
 | carrying treasure | porte un trésor | États et situations | Ajout du lot 08. Variante de "holding treasure" (Vestiges du Noble, p. 106). |
 | causes fear | cause la peur | États et situations | Règle spéciale Peur. |
+| chilled to the bone | glacé jusqu'aux os | États et situations | Ajout v1.20. Sort Glacé jusqu'aux os. |
 | climbing | en train d'escalader | États et situations |  |
 | condemned | condamné | États et situations | Rebondissement Condamné (scénario I). |
 | cursed | maudit | États et situations | Arme maudite (sort Lames maudites). |
@@ -482,12 +487,15 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | mire | bourbier | États et situations | Ajout du lot 09. Effet du sort Bourbier noir. |
 | obscured | masqué | États et situations | Imposé. |
 | outnumbered | en infériorité numérique | États et situations | Ajout v1.11. "outnumbered by 2" = en infériorité numérique de 2 (p. 23). |
+| petrified | pétrifié | États et situations | Ajout v1.20. Sort Pétrification. |
+| phantom blade | lame fantôme | États et situations | Ajout v1.20. Sort Lame fantôme. |
 | pit | fosse | États et situations | Ajout du lot 09. Effet du sort Fosse de peste. |
 | poisoned | empoisonné | États et situations | Imposé. |
 | protective shroud | linceul protecteur | États et situations | Effet du sort Linceul protecteur. |
 | putrid blessing | bénédiction putride | États et situations | Effet du sort Bénédiction putride. |
 | rotten armour | armure pourrie | États et situations | Effet du sort Armure pourrie. |
 | rotten insides | entrailles pourries | États et situations | Effet du sort Entrailles pourries. |
+| sentenced | condamné | États et situations | Ajout v1.20. Règle Sentence de mort (Geôle abandonnée). |
 | souped-up | trafiquée | États et situations | Tranché (H12). Arme trafiquée (option Trafiquer de l'action bonus Ingénierie). |
 | swollen | boursouflé | États et situations | Effet du sort Forme boursouflée. |
 | taken down | mis hors de combat | États et situations | Imposé. La VO écrit une fois "taken out of action" (p. 46) : même VF, à signaler en note. |
@@ -585,6 +593,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Rare | Rare | Traits d'armes | Imposé. Notation : "Rare 0-1". |
 | Reload | Rechargement | Traits d'armes | Imposé. |
 | Scare | Effroi | Traits d'armes | Imposé. |
+| Sweep | Fauchage | Traits d'armes | Ajout v1.20. Trait de la Faux (p. 30). |
 | Two-handed | À deux mains | Traits d'armes | Imposé. |
 | Unwieldy | Encombrant | Traits d'armes | Imposé. |
 | Volley | Salve | Traits d'armes | Imposé. |
@@ -670,6 +679,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Attacker | Assaillant | Scénarios : termes généraux | Tranché (H6). Rôle du scénario V, avec majuscule. "attaquant" (imposé) reste réservé à "attacking fighter". |
 | battle group | groupe de combat | Scénarios : termes généraux | Imposé. |
 | Bonus Experience | Expérience bonus | Scénarios : termes généraux | Rubrique de scénario. |
+| burn score | score de combustion | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
 | chapel | chapelle | Scénarios : termes généraux | Zone du scénario IV. |
 | chest | coffre | Scénarios : termes généraux |  |
 | claim (treasure) | revendiquer | Scénarios : termes généraux |  |
@@ -677,7 +687,9 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | courtyard | cour | Scénarios : termes généraux | Ajout v1.11. Zone centrale du scénario VII. |
 | death mark | marque de mort | Scénarios : termes généraux | N'apparaît plus dans la v1.11 (remplacé par "victory mark"). |
 | Defender | Défenseur | Scénarios : termes généraux | Tranché (H6). Rôle des scénarios V et VI, avec majuscule ; "la bande du Défenseur" en cas de doute avec le défenseur d'une attaque. |
+| Delayed | Retardé | Scénarios : termes généraux | Ajout v1.20. Résultat 1-2 de la table des renforts (ex "No Sight, No Sound"). |
 | Deployment | Déploiement | Scénarios : termes généraux | Rubrique de scénario. |
+| Disruptor | Perturbateur | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
 | domination mark | marque de domination | Scénarios : termes généraux | En v1.11, ne subsiste que dans les rebondissements 3, 4 et 5 du scénario III. |
 | drop (treasure) | lâcher | Scénarios : termes généraux |  |
 | During the Battle | Pendant la bataille | Scénarios : termes généraux | Rubrique de scénario. |
@@ -690,9 +702,12 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | home quarter | quartier de départ | Scénarios : termes généraux | "origine" est réservé à "origin". Voir H14. |
 | mark | marque | Scénarios : termes généraux | Marque attribuée par un scénario (par exemple être la Proie). |
 | No Control Area | Zone sans contrôle | Scénarios : termes généraux | Légende du schéma du scénario III. |
-| No Sight, No Sound | Ni vu ni entendu | Scénarios : termes généraux | Résultat 1-2 de la table des renforts. |
+| No Sight, No Sound | Ni vu ni entendu | Scénarios : termes généraux | Résultat 1-2 de la table des renforts. N'apparaît plus dans la v1.20 (résultat renommé "Delayed"). |
 | Outflank | Débordement | Scénarios : termes généraux | Résultat 6 de la table des renforts ; même VF pour le rebondissement homonyme du scénario I. |
+| pail of water | seau d'eau | Scénarios : termes généraux | Ajout v1.20. Scénario VIII, rebondissement 3. |
 | pick up (treasure) | ramasser | Scénarios : termes généraux |  |
+| pyre | bûcher | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
+| pyre roll | jet de bûcher | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
 | quarter | quartier | Scénarios : termes généraux | Tranché (H14). Quart du champ de bataille ; "quartier" conserve le jeu de mots du scénario Pas de quartier. |
 | reinforcement roll | jet de renforts | Scénarios : termes généraux | Imposé. L'aide de jeu de la VO écrit "Reinforcements Roll". |
 | reinforcements | renforts | Scénarios : termes généraux | Imposé. |
@@ -701,6 +716,10 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | relic | relique | Scénarios : termes généraux | "relic table" = table des reliques. |
 | relic table | table des reliques | Scénarios : termes généraux | Ajout du lot 04. Table de campagne citée p. 44, absente de la v1.03. |
 | reserve | réserve | Scénarios : termes généraux | Imposé. |
+| Ritual Master | Maître du rituel | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
+| Ritualist | Ritualiste | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
+| ruined holding | possession en ruine | Scénarios : termes généraux | Ajout v1.20. Scénario V (ex "holding"). |
+| rumour | rumeur | Scénarios : termes généraux | Ajout v1.20. Scénario IX. |
 | sarcophagus | sarcophage | Scénarios : termes généraux |  |
 | scenario | scénario | Scénarios : termes généraux | Imposé. |
 | Scenario Table | Table des scénarios | Scénarios : termes généraux |  |
@@ -710,15 +729,18 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | the hit | la Proie | Scénarios : termes généraux | Tranché (H5). Scénario VI : le combattant visé par l'embuscade. "touche" est réservé à "hit". |
 | the street | la rue | Scénarios : termes généraux | Zone du scénario VI. Légende du schéma : La Rue. |
 | The Twist | Le Rebondissement | Scénarios : termes généraux | Rubrique de scénario. |
+| town square | place publique | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
 | treasure | trésor | Scénarios : termes généraux |  |
 | treasure table | table des trésors | Scénarios : termes généraux | Table de campagne citée p. 95. |
 | treasure token | pion trésor | Scénarios : termes généraux | Imposé. |
 | twist | rebondissement | Scénarios : termes généraux | Imposé. |
 | twist table | table des rebondissements | Scénarios : termes généraux |  |
+| vault | chambre forte | Scénarios : termes généraux | Ajout v1.20. Scénario IX ; comme la Chambre forte cachée (*Hidden Vault*). |
 | victory conditions | conditions de victoire | Scénarios : termes généraux |  |
 | victory mark | marque de victoire | Scénarios : termes généraux | Ajout v1.11. Remplace les points de victoire, les marques de mort et, pour l'objectif, les marques de domination. |
 | victory points | points de victoire | Scénarios : termes généraux | Imposé. N'apparaît plus dans la v1.11 (remplacé par "victory mark"). |
 | Winning the Battle | Remporter la bataille | Scénarios : termes généraux | Rubrique de scénario. |
+| witch | sorcière | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
 
 ## 12. Scénarios : titres et objectifs
 
@@ -727,10 +749,13 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | A Deadly Encounter | Une rencontre mortelle | Scénarios : titres et objectifs | Scénario I. |
 | Ambusher & Defender | Embusqué et Défenseur | Scénarios : titres et objectifs | Rubrique du scénario VI. Voir H6. |
 | Attacker & Defender | Assaillant et Défenseur | Scénarios : titres et objectifs | Rubrique du scénario V. Voir H6. |
+| Burn the Witch | Brûlez la sorcière | Scénarios : titres et objectifs | Ajout v1.20. Scénario VIII. |
 | Claim the Halls | Revendiquer les salles | Scénarios : titres et objectifs | Ajout v1.11. Objectif du scénario VII. |
+| Claim the Vaults | Revendiquer les chambres fortes | Scénarios : titres et objectifs | Ajout v1.20. Scénario IX. |
 | Claim Treasure | Revendiquer les trésors | Scénarios : titres et objectifs | Objectif des scénarios II, IV et V. |
 | Claiming Treasure | Revendiquer un trésor | Scénarios : titres et objectifs | Rubrique des règles de trésor. |
 | Death Marks | Marques de mort | Scénarios : titres et objectifs | Objectif des scénarios I et IV. N'apparaît plus dans la v1.11 (objectif renommé "Draw Blood"). |
+| Disruptor & Ritualist | Perturbateur et Ritualiste | Scénarios : titres et objectifs | Ajout v1.20. Scénario VIII. |
 | Domination | Domination | Scénarios : titres et objectifs | Objectif du scénario III. |
 | Draw Blood (objective) | Faire couler le sang | Scénarios : titres et objectifs | Ajout v1.11. Objectif des scénarios I et IV (ex "Death Marks"). "Saignée" reste le sort du domaine du Sang. |
 | Dropping Treasure | Lâcher un trésor | Scénarios : titres et objectifs | Rubrique des règles de trésor. |
@@ -744,15 +769,19 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Hold the Centre | Tenir le centre | Scénarios : titres et objectifs | Objectif du scénario I. |
 | No Easy Way Out | Aucune issue facile | Scénarios : titres et objectifs | Règle du scénario VI. |
 | No Quarter | Pas de quartier | Scénarios : titres et objectifs | Scénario III. Le double sens repose sur H14. |
+| Opening the Vaults | Ouvrir les chambres fortes | Scénarios : titres et objectifs | Ajout v1.20. Scénario IX. |
 | Picking up Treasure | Ramasser un trésor | Scénarios : titres et objectifs | Rubrique des règles de trésor et du scénario V. |
 | Prying Off the Sarcophagus Lid | Forcer le couvercle du sarcophage | Scénarios : titres et objectifs | Bonus d'expérience du scénario IV. "pry off the lid" = forcer le couvercle. |
 | Ruined Halls | Les Salles en ruine | Scénarios : titres et objectifs | Ajout v1.11. Scénario VII. |
+| Rumours of Relics | Rumeurs de reliques | Scénarios : titres et objectifs | Ajout v1.20. Scénario IX. |
 | Searching a Hall | Fouiller une salle | Scénarios : titres et objectifs | Ajout v1.11. Bonus d'expérience du scénario VII. |
 | Searching the Halls | Fouiller les salles | Scénarios : titres et objectifs | Ajout v1.11. Rubrique du scénario VII. |
 | Street of Death | La Rue de la mort | Scénarios : titres et objectifs | Scénario VI. |
 | The Chapel | La Chapelle | Scénarios : titres et objectifs | Scénario IV. |
 | The Find | La Trouvaille | Scénarios : titres et objectifs | Scénario V. |
 | The Hit & Battle Groups | La Proie et les groupes de combat | Scénarios : titres et objectifs | Rubrique du scénario VI. Voir H5. |
+| The Pyre Burns | Le bûcher brûle | Scénarios : titres et objectifs | Ajout v1.20. Scénario VIII. |
+| The Rumours | Les Rumeurs | Scénarios : titres et objectifs | Ajout v1.20. Scénario IX. |
 | To The Hit or the Hitter | À la Proie ou au Tueur | Scénarios : titres et objectifs | Bonus d'expérience du scénario VI. Voir H5. |
 | Unclaimed Treasure | Trésor non revendiqué | Scénarios : titres et objectifs | Rubrique des règles de trésor. |
 
@@ -761,28 +790,37 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | VO | VF | Catégorie | Remarque |
 |---|---|---|---|
 | A Brewing Storm | L'orage menace | Rebondissements et tables de scénario | Scénario I, rebondissement 1. |
+| A Chest of Silver | Un coffre d'argent | Rebondissements et tables de scénario | Ajout v1.20. Récompense du scénario VIII. |
 | A Hidden Trove | Un trésor caché | Rebondissements et tables de scénario | Scénario IV, rebondissement 1. |
 | A Modest Find | Une modeste trouvaille | Rebondissements et tables de scénario | Table du coffre, résultat 2-5. |
 | A Stash of Silver | Un butin de pièces d'argent | Rebondissements et tables de scénario | Table du coffre, résultat 6. |
 | Alchemist's Estate | Domaine de l'alchimiste | Rebondissements et tables de scénario | Ajout v1.11. Scénario VII, rebondissement 2. |
+| Arcane Wards | Protections arcaniques | Rebondissements et tables de scénario | Ajout v1.20. Scénario IX, rebondissement 2. |
 | Barricaded Holdout | Retranchement barricadé | Rebondissements et tables de scénario | Scénario V, rebondissement 3. |
 | Battle for the Tower | Bataille pour la tour | Rebondissements et tables de scénario | Scénario I, rebondissement 2. |
 | Beggar's Desperation | Le Désespoir du mendiant | Rebondissements et tables de scénario | Scénario II, rebondissement 4. |
 | Blackpowder Storage Room | Réserve de poudre noire | Rebondissements et tables de scénario | Ajout v1.11. Table de la Maison de guilde, résultat 1. |
+| Blade in the Dark | Une lame dans les ténèbres | Rebondissements et tables de scénario | Ajout v1.20. Scénario VIII, rebondissement 2. |
 | blaze | brasier | Rebondissements et tables de scénario | Deuxième stade de l'incendie (rebondissement En feu). |
 | Blood Frenzy | Frénésie sanguinaire | Rebondissements et tables de scénario | Table de la Terre profanée, résultat 5. |
+| Cleansing Ritual | Rituel de purification | Rebondissements et tables de scénario | Ajout v1.20. Récompense du scénario VIII. |
 | Coin Purse | Bourse | Rebondissements et tables de scénario | Table du sarcophage, résultat 5. |
 | Condemned | Condamné | Rebondissements et tables de scénario | Scénario I, rebondissement 5. |
 | critical quarter | quartier critique | Rebondissements et tables de scénario | Scénario III, rebondissement 5. Voir H14. |
 | Cursed Coin | Pièce maudite | Rebondissements et tables de scénario | Scénario II, rebondissement 1. |
+| Dead of Night | Nuit noire | Rebondissements et tables de scénario | Ajout v1.20. Scénario IX, rebondissement 1. |
 | Defiant Stand | Résistance acharnée | Rebondissements et tables de scénario | Scénario V, rebondissement 2. |
-| Delayed Arrival | Arrivée retardée | Rebondissements et tables de scénario | Rebondissement 4 du scénario V ; jusqu'en v1.10, aussi rebondissement 4 du scénario I. |
+| Delayed Arrival | Arrivée retardée | Rebondissements et tables de scénario | Rebondissement 4 du scénario V ; jusqu'en v1.10, aussi rebondissement 4 du scénario I. N'apparaît plus dans la v1.20 (rebondissement renommé "Stragglers"). |
 | Desecrated Ground | Terre profanée | Rebondissements et tables de scénario | Scénario IV, rebondissement 2. |
 | Drunk as an Eel | Soûl comme une grive | Rebondissements et tables de scénario | Scénario VI, rebondissement 1. Équivalent idiomatique ; littéralement "soûl comme une anguille". |
 | Eager for Blood | Avides de sang | Rebondissements et tables de scénario | Ajout v1.11. Scénario I, rebondissement 4. |
+| Eldritch Storm | Tempête occulte | Rebondissements et tables de scénario | Ajout v1.20. Scénario IX, rebondissement 5. |
+| Empty | Vide | Rebondissements et tables de scénario | Ajout v1.20. Table Chambre forte ouverte. |
 | Empty All Along | Vide depuis toujours | Rebondissements et tables de scénario | Table du coffre, résultat 1. |
 | Encircle | Encerclement | Rebondissements et tables de scénario | Ajout v1.11. Scénario I, rebondissement 3. |
 | False Riches | Fausses richesses | Rebondissements et tables de scénario | Scénario II, rebondissement 2. |
+| Favour of the Gods | Faveur des dieux | Rebondissements et tables de scénario | Ajout v1.20. Récompense du scénario VIII. |
+| First to Arrive | Premiers arrivés | Rebondissements et tables de scénario | Ajout v1.20. Scénario IX, rebondissement 4. |
 | forsaken quarter | quartier abandonné | Rebondissements et tables de scénario | Scénario III, rebondissement 3. Voir H14. |
 | Grass sprouts | L'herbe pousse | Rebondissements et tables de scénario | Table de la Terre profanée, résultat 4. |
 | Guild Hall | Maison de guilde | Rebondissements et tables de scénario | Ajout v1.11. Scénario VII, rebondissement 3. Siège de l'une des guildes de la Cité, pas de la Guilde. |
@@ -792,16 +830,22 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Heirloom | Relique de famille | Rebondissements et tables de scénario | Table du sarcophage, résultat 6. La VO le décrit comme une relique et renvoie à la table des reliques. |
 | Hidden Tunnel | Tunnel caché | Rebondissements et tables de scénario | Scénario VI, rebondissement 4. |
 | Hidden Vault | Chambre forte cachée | Rebondissements et tables de scénario | Ajout v1.11. Table du Domaine de l'alchimiste, résultat 6. |
+| Howling Winds | Vents hurlants | Rebondissements et tables de scénario | Ajout v1.20. Scénario VIII, rebondissement 1. |
 | inferno | fournaise | Rebondissements et tables de scénario | Troisième stade de l'incendie (rebondissement En feu). |
 | Infested with Rot | Infestée par la Pourriture | Rebondissements et tables de scénario | Ajout v1.11. Table de l'Hospice de pestiférés, résultat 1-3. |
+| Join the Ranks | Rejoindre les rangs | Rebondissements et tables de scénario | Ajout v1.20. Récompense du scénario VIII. |
 | Light Rain | Pluie fine | Rebondissements et tables de scénario | Table de la Terre profanée, résultat 1-2. |
 | Mundane Hall | Salle ordinaire | Rebondissements et tables de scénario | Ajout v1.11. Tables du Domaine de l'alchimiste (3-5) et de la Maison de guilde (3). |
 | Old Debt Collector's House | La Maison du vieux collecteur de dettes | Rebondissements et tables de scénario | Scénario V, rebondissement 6. La VO peut aussi se lire "la vieille maison du collecteur de dettes". |
 | On Fire | En feu | Rebondissements et tables de scénario | Scénario V, rebondissement 1. |
+| Opened Vault | Chambre forte ouverte | Rebondissements et tables de scénario | Ajout v1.20. Table du scénario IX. |
 | Outflank (twist) | Débordement | Rebondissements et tables de scénario | Scénario I, rebondissement 3 ; même VF que le résultat de la table des renforts. Rebondissement supprimé en v1.11 (remplacé par "Encircle"). |
+| Pails of Water | Seaux d'eau | Rebondissements et tables de scénario | Ajout v1.20. Scénario VIII, rebondissement 3. |
 | Plague Hospice | Hospice de pestiférés | Rebondissements et tables de scénario | Ajout v1.11. Scénario VII, rebondissement 1. |
 | Poison Trap | Piège empoisonné | Rebondissements et tables de scénario | Ajout v1.11. Table du Domaine de l'alchimiste, résultat 1. |
 | rain roll | jet de pluie | Rebondissements et tables de scénario | Rebondissement L'orage menace (scénario I). |
+| Red Moon Rises | La Lune rouge se lève | Rebondissements et tables de scénario | Ajout v1.20. Scénario VIII, rebondissement 5. |
+| Riches Galore | Richesses à foison | Rebondissements et tables de scénario | Ajout v1.20. Scénario IX, rebondissement 6. |
 | Rolling Fog | Nappes de brouillard | Rebondissements et tables de scénario | Scénario III, rebondissement 1. |
 | Rotten Black Mulch | Terreau noir pourri | Rebondissements et tables de scénario | Table du sarcophage, résultat 2-4. |
 | Saint Trickster's Game | Le Jeu de Saint Farceur | Rebondissements et tables de scénario | Scénario II, rebondissement 5. |
@@ -809,19 +853,26 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Shadows Lurk Above | Des ombres rôdent en hauteur | Rebondissements et tables de scénario | Scénario VI, rebondissement 5. |
 | Show of Strength | Démonstration de force | Rebondissements et tables de scénario | Scénario III, rebondissement 2. |
 | smouldering | couvant | Rebondissements et tables de scénario | Premier stade de l'incendie (rebondissement En feu). |
+| Stragglers | Retardataires | Rebondissements et tables de scénario | Ajout v1.20. Scénario V, rebondissement 4 (ex "Delayed Arrival"). |
 | Stripped Hall | Salle dépouillée | Rebondissements et tables de scénario | Ajout v1.11. Tables du Domaine de l'alchimiste et de la Maison de guilde, résultat 2. |
 | Surrounded on All Sides | Encerclés de toutes parts | Rebondissements et tables de scénario | Scénario V, rebondissement 5. |
+| The 1st Rumour is True | La 1re rumeur est vraie | Rebondissements et tables de scénario | Ajout v1.20. Table Chambre forte ouverte. |
+| The 2nd Rumour is True | La 2e rumeur est vraie | Rebondissements et tables de scénario | Ajout v1.20. Table Chambre forte ouverte. |
 | The Chest | Le Coffre | Rebondissements et tables de scénario | Scénario I, rebondissement 6. |
 | The Critical Quarter | Le Quartier critique | Rebondissements et tables de scénario | Scénario III, rebondissement 5. Voir H14. |
+| The Curious Corpse | Le Cadavre curieux | Rebondissements et tables de scénario | Ajout v1.20. Scénario VIII, rebondissement 4. |
 | The Forsaken Quarter | Le Quartier abandonné | Rebondissements et tables de scénario | Scénario III, rebondissement 3. Voir H14. |
 | The Saint's Sarcophagus | Le Sarcophage du Saint | Rebondissements et tables de scénario | Scénario IV, rebondissement 3. |
-| Thieves in the Dark | Voleurs dans les ténèbres | Rebondissements et tables de scénario | Scénario II, rebondissement 3. Reprend "dans les ténèbres" du titre du scénario. |
+| The Witch Speaks | La Sorcière parle | Rebondissements et tables de scénario | Ajout v1.20. Scénario VIII, rebondissement 6. |
+| Thieves in the Dark | Voleurs dans les ténèbres | Rebondissements et tables de scénario | Scénario II, rebondissement 3. Reprend "dans les ténèbres" du titre du scénario. N'apparaît plus dans la v1.20 (rebondissement renommé "Thieves in the Night"). |
+| Thieves in the Night | Voleurs dans la nuit | Rebondissements et tables de scénario | Ajout v1.20. Scénario II, rebondissement 3 (ex "Thieves in the Dark"). |
 | Thunder Claps | Coups de tonnerre | Rebondissements et tables de scénario | Table de la Terre profanée, résultat 6. |
 | Tip-off | Avertissement | Rebondissements et tables de scénario | Scénario VI, rebondissement 6. |
 | Treasure Chamber | Salle du trésor | Rebondissements et tables de scénario | Ajout v1.11. Table de la Maison de guilde, résultat 4-5. |
 | Turf War | Guerre de territoire | Rebondissements et tables de scénario | Scénario III, rebondissement 4. |
 | Unholy Curse | Malédiction impie | Rebondissements et tables de scénario | Table du sarcophage, résultat 1. |
 | Upturned Wagon | Chariot renversé | Rebondissements et tables de scénario | Scénario II, rebondissement 6. |
+| Vault Keys | Clés des chambres fortes | Rebondissements et tables de scénario | Ajout v1.20. Scénario IX, rebondissement 3. |
 | Vow of Blood | Serment de sang | Rebondissements et tables de scénario | Scénario VI, rebondissement 3. |
 
 ## 14. Campagne et feuille de bande
@@ -962,7 +1013,8 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Shield Rack | Râtelier de boucliers | Campagne et feuille de bande | Ajout v1.10. Table de la Forge incendiée. |
 | Silver Bounty | Prime en argent | Campagne et feuille de bande | Ajout v1.10. Bonus d'outsider, 5. |
 | Silver Mine | Mine d'argent | Campagne et feuille de bande | Ajout v1.10. Possession 65. |
-| Skeleton & Thrall Injury Table | Table des blessures des Squelettes et des Asservis | Campagne et feuille de bande |  |
+| Skeleton & Thrall Injury Table | Table des blessures des Squelettes et des Asservis | Campagne et feuille de bande | Renommée "Skeleton, Thrall & Wraith Injury Table" en v1.20. |
+| Skeleton, Thrall & Wraith Injury Table | Table des blessures des Squelettes, des Asservis et des Spectres | Campagne et feuille de bande | Ajout v1.20. Nouveau nom de la "Skeleton & Thrall Injury Table". |
 | Skeletons & Thralls | Squelettes et Asservis | Campagne et feuille de bande | Rubrique des règles de campagne des Cabales de la Mort. |
 | Speed | Vitesse | Campagne et feuille de bande | Ajout v1.10. Jet de progression, 2. |
 | Spy the City | Épier la Cité | Campagne et feuille de bande | Ajout v1.10. Règle de la Tour en ruine. |
@@ -975,6 +1027,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Swarm of Rats | Nuée de rats | Campagne et feuille de bande | Ajout v1.10. Exploration 41. |
 | Tainted Well | Puits souillé | Campagne et feuille de bande | Ajout v1.10. Possession 42. |
 | Taking an Enemy Down | Mettre un ennemi hors de combat | Campagne et feuille de bande | Ajout v1.10. Gain d'expérience. |
+| tally | décompte | Campagne et feuille de bande | Ajout v1.20. Compteur tenu sur la feuille de bande pour certaines améliorations de repaire. |
 | temporary injury | blessure temporaire | Campagne et feuille de bande | Ajout avant-première Campagne (p. 137-156). |
 | tens dice | dé des dizaines | Campagne et feuille de bande | Ajout avant-première Campagne (p. 137-156). "units dice" = dé des unités. |
 | The Belfry | Le beffroi | Campagne et feuille de bande | Ajout v1.10. Exploration 51-52. |
@@ -1007,7 +1060,12 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 
 | VO | VF | Catégorie | Remarque |
 |---|---|---|---|
+| Amethyst High Mage | Haut mage d'améthyste | Factions et combattants | Ajout v1.20. Chef des Spectres de la Nuit. |
+| Amethyst Mage | Mage d'améthyste | Factions et combattants | Ajout v1.20. Champion des Spectres de la Nuit. |
 | Assassin's Apprentice | Apprenti assassin | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
+| Banshee | Banshee | Factions et combattants | Ajout v1.20. Homme de main des Spectres de la Nuit ; VF identique. |
+| Banshee Matriarch | Matriarche banshee | Factions et combattants | Ajout v1.20. Chef des Spectres de la Nuit. |
+| Banshee Witch | Sorcière banshee | Factions et combattants | Ajout v1.20. Champion des Spectres de la Nuit. |
 | Barrow Champion | Champion des tumulus | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Barrow Lord | Seigneur des tumulus | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Bloat Fly | Mouche bouffie | Factions et combattants | Tranché (H19). Combattant du Cloître gangrené. |
@@ -1026,8 +1084,10 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Dire Bat | Chauve-souris sinistre | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Dire Wolf | Loup sinistre | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Dreg Cultist | Cultiste de la lie | Factions et combattants | Tranché (H19). Combattant du Cloître gangrené. |
+| Executioner | Bourreau | Factions et combattants | Ajout v1.20. Chef des Spectres de la Nuit. |
 | Gargoyle | Gargouille | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Giant Rat | Rat géant | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
+| Grave Wretch | Misérable des tombes | Factions et combattants | Ajout v1.20. Homme de main des Spectres de la Nuit ; la VO écrit aussi "Grave-wretch". |
 | Guild Captain | Capitaine de la Guilde | Factions et combattants | Tranché (H19). Combattant des Mercenaires de la Guilde. |
 | Guild Champion | Champion de la Guilde | Factions et combattants | Tranché (H19). Combattant des Mercenaires de la Guilde. |
 | Guild Cleric | Clerc de la Guilde | Factions et combattants | Tranché (H19). Combattant des Mercenaires de la Guilde. |
@@ -1045,6 +1105,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Manservant | Serviteur | Factions et combattants | Ajout v1.10. Validé le 09/11/2026. Combattant des Cabales de la Mort. |
 | Mercenary Ogre | Ogre mercenaire | Factions et combattants | Tranché (H19). Combattant des Mercenaires de la Guilde. |
 | Misbegotten | Bâtard du sang | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
+| Nachtwraiths | Spectres de la Nuit | Factions et combattants | Ajout v1.20. Faction ; nom retenu le 06/12/2026. La VO écrit aussi "Nachtwraith". |
 | Necromancer | Nécromancien | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. Le nom commun "necromancer" du texte d'ambiance devient "nécromancien". |
 | Necromancer's Apprentice | Apprenti nécromancien | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Nightfang Assassin | Assassin Croc-de-Nuit | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
@@ -1053,19 +1114,27 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Pox Priest | Prêtre Véroleux | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
 | Pox Priest's Apprentice | Apprenti véroleux | Factions et combattants | Tranché (H19). Combattant des Vermineux. La VO écrit aussi "Pox Priest Apprentices" (p. 74). |
 | Rat-Mutant | Rat-mutant | Factions et combattants | Tranché (H19). Combattant des Vermineux. La liste p. 77 écrit "Rat Mutant". |
+| Revenant Host | Légion de revenants | Factions et combattants | Ajout v1.20. Brute des Spectres de la Nuit ; "Host" comme la Légion rampante. |
 | Rolling-Contraption | Engin roulant | Factions et combattants | Tranché (H19). Combattant des Vermineux. La VO écrit aussi "Rolling Contraptions" (p. 74). |
 | Rot Demon | Démon de la Pourriture | Factions et combattants | Tranché (H19). Combattant du Cloître gangrené. |
 | Rotling | Pourrisson | Factions et combattants | Tranché (H19). Combattant du Cloître gangrené. |
+| Shade | Ombre | Factions et combattants | Ajout v1.20. Cité par la règle Lieu de rassemblement ; aucun profil de ce nom dans la v1.20. |
+| Skeleton Guard | Garde squelette | Factions et combattants | Ajout v1.20. Guerrier squelette amélioré par l'Ossuaire (Cabales de la Mort). |
 | Skeleton Warrior | Guerrier squelette | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Sparkseer | Maître artificier | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
 | Sparkseer's Apprentice | Apprenti artificier | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
+| Spectral Horseman | Cavalier spectral | Factions et combattants | Ajout v1.20. Brute des Spectres de la Nuit. |
 | The Blighted Cloister | Le Cloître gangrené | Factions et combattants | Faction. Tranché (H17). Forme courte en VO : "Blighted Cloister". Mot-clé : Cloître. |
 | Verminkin | Vermineux | Factions et combattants | Faction. Tranché (H17). Mot-clé : Vermineux. |
 | Verminkin Champion | Champion vermineux | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
 | Verminkin Warlock | Sorcier vermineux | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
 | Verminkin Warrior | Guerrier vermineux | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
+| warden | gardien | Factions et combattants | Ajout v1.20. Misérable des tombes amélioré par les Chambres des gardiens. |
 | Witch Hunter | Chasseur de sorcières | Factions et combattants | Tranché (H19). Combattant des Mercenaires de la Guilde. |
 | Witch Hunter's Apprentice | Apprenti chasseur de sorcières | Factions et combattants | Tranché (H19). Combattant des Mercenaires de la Guilde. |
+| Wraith | Spectre | Factions et combattants | Ajout v1.20. Homme de main des Spectres de la Nuit. |
+| Wraith Champion | Champion spectre | Factions et combattants | Ajout v1.20. Champion des Spectres de la Nuit. |
+| Wraith Lord | Seigneur spectre | Factions et combattants | Ajout v1.20. Chef des Spectres de la Nuit. |
 | Zombie | Zombie | Factions et combattants | VO conservée (identique en VF). Combattant des Cabales de la Mort. |
 | Zombie Ogre | Ogre zombie | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 
@@ -1074,11 +1143,16 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | VO | VF | Catégorie | Remarque |
 |---|---|---|---|
 | Acolytes of Plague | Acolytes de la peste | Origines | Origine des Vermineux. |
+| Amethyst Scholars | Érudits d'améthyste | Origines | Ajout v1.20. Origine des Spectres de la Nuit. |
 | Aristocrats of Blood | Aristocrates du sang | Origines | Origine des Cabales de la Mort. |
 | Awakened Lord | Seigneur éveillé | Origines | Origine des Cabales de la Mort. |
 | Blessed Rabble | Populace bénie | Origines | Origine du Cloître gangrené. |
+| Collegiate of Sorcerers | Collège des sorciers | Origines | Ajout v1.20. Texte d'ambiance des Érudits d'améthyste. |
+| Condemned Souls | Âmes condamnées | Origines | Ajout v1.20. Origine des Spectres de la Nuit. |
 | Disgraced Noble | Noble déchu | Origines | Origine des Mercenaires de la Guilde. |
+| Forsaken Convent | Couvent abandonné | Origines | Ajout v1.20. Origine des Spectres de la Nuit ; "Forsaken" comme Le Quartier abandonné. |
 | Knights-Militant | Chevaliers militants | Origines | Origine du Cloître gangrené. |
+| Massacred Hamlet | Hameau massacré | Origines | Ajout v1.20. Origine des Spectres de la Nuit. |
 | Merciless Tyrant | Tyran impitoyable | Origines | Origine des Vermineux. |
 | Perks | Avantages | Origines | Rubrique des origines du Cloître gangrené ; les autres factions écrivent "Special Rules". |
 | Priesthood of Sorcerers | Clergé de sorciers | Origines | Origine du Cloître gangrené. Nom commun traduit (voir H1 et H18 : sorcerer = sorcier) ; les combattants restent "High Sorcerer" et "Cloister Sorcerer". |
@@ -1098,42 +1172,56 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 |---|---|---|---|
 | A Howl in the Night | Un hurlement dans la nuit | Repaires et règles de repaire | Règle du Grand pavillon. |
 | A Night's Work | Le travail d'une nuit | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
+| Abandoned Gaol | Geôle abandonnée | Repaires et règles de repaire | Ajout v1.20. Repaire des Spectres de la Nuit. |
 | Add to the Collection | Compléter la collection | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
 | Alms Box | Tronc des aumônes | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cloître gangrené). |
+| Amethyst Lodestone | Pierre d'ancrage d'améthyste | Repaires et règles de repaire | Ajout v1.20. Amélioration des Spectres de la Nuit. |
+| Anchored Spirit | Esprit ancré | Repaires et règles de repaire | Ajout v1.20. Règle de la Pierre d'ancrage d'améthyste. |
 | Ancient Barrows | Tumulus anciens | Repaires et règles de repaire | Repaire des Cabales de la Mort. |
 | Apothecary | Apothicairerie | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Mercenaires de la Guilde). |
+| Arcane Extraction | Extraction arcanique | Repaires et règles de repaire | Ajout v1.20. Règle de la Salle de désenchantement. |
 | Arcane Rivalry | Rivalité arcanique | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
+| Armoured Vermin | Vermine cuirassée | Repaires et règles de repaire | Ajout v1.20. Règle de l'Armurier de ferraille (Vermineux). |
 | Armourer | Armurier | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Mercenaires de la Guilde). |
+| armourer tally | décompte de l'armurier | Repaires et règles de repaire | Ajout v1.20. Armurier (Mercenaires de la Guilde) et Armurier de ferraille (Vermineux). |
+| Astronomer's Tower | Tour de l'astronome | Repaires et règles de repaire | Ajout v1.20. Repaire des Spectres de la Nuit. |
 | Atonement for Sin | Expiation des péchés | Repaires et règles de repaire | Règle de la Maison capitulaire. |
 | Banquet of Blood | Banquet de sang | Repaires et règles de repaire | Règle du Manoir opulent. |
 | Barrow Offering | Offrande au tumulus | Repaires et règles de repaire | Règle des Tumulus anciens. |
 | Bell Tower | Clocher | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cloître gangrené). |
 | Bestial Trophies | Trophées de Bêtes | Repaires et règles de repaire | Règle du Grand pavillon. La règle porte sur le mot-clé Bête ; "bestiaux" se lirait "bétail". |
-| Black Market Wares | Marchandises du marché noir | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
+| Black Market Wares | Marchandises du marché noir | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). N'apparaît plus dans la v1.20. |
 | Blackrose Orchard | Verger de roses noires | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cabales de la Mort). |
 | Blasphemous Study | Étude blasphématoire | Repaires et règles de repaire | Règle du Scriptorium isolé. |
+| Blood Moon | Lune de sang | Repaires et règles de repaire | Ajout v1.20. Résultat de Scruter le firmament. |
 | Breeding Pens | Enclos d'élevage | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). |
+| breeding tally | décompte d'élevage | Repaires et règles de repaire | Ajout v1.20. Enclos d'élevage (Vermineux). |
 | Brew Concoctions | Préparer des décoctions | Repaires et règles de repaire | Option de l'Étude blasphématoire. |
 | Canonise the Fallen | Canoniser les défunts | Repaires et règles de repaire | Règle de la Chaire de rue. |
 | Captured Poisoner | Empoisonneur captif | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). |
+| Chandlery | Ciergerie | Repaires et règles de repaire | Ajout v1.20. Amélioration des Spectres de la Nuit. |
 | Chapter House | Maison capitulaire | Repaires et règles de repaire | Repaire des Mercenaires de la Guilde. La VO écrit aussi "Chapter house". |
 | Chirurgeon's Practice | Cabinet du chirurgien | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Mercenaires de la Guilde). |
 | Circle the Skies Above | Tournoyer dans les cieux | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
+| Clear Moon | Lune claire | Repaires et règles de repaire | Ajout v1.20. Résultat de Scruter le firmament. |
 | Combat Drills | Exercices de combat | Repaires et règles de repaire | Règle de la Caserne de la Guilde. |
 | Communion with the Saints | Communion avec les Saints | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
 | Congregation Collection | Quête de la congrégation | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cloître gangrené). |
 | Create a Zombie | Créer un Zombie | Repaires et règles de repaire | Option de l'Étude nécromantique. |
 | Damnation | Damnation | Repaires et règles de repaire | Table de la Communion démoniaque, résultat 2. |
 | Dark Harvest | Sombre récolte | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
+| Death Sentence | Sentence de mort | Repaires et règles de repaire | Ajout v1.20. Règle de la Geôle abandonnée. |
 | Demonic Ally | Allié démoniaque | Repaires et règles de repaire | Table de la Communion démoniaque, résultat 13-15. |
 | Demonic Communion | Communion démoniaque | Repaires et règles de repaire | Règle de l'Autel impie. |
 | Desecrated Chapel | Chapelle profanée | Repaires et règles de repaire | Repaire des Vermineux. |
 | Dilapidated Manor | Manoir délabré | Repaires et règles de repaire | Repaire des Mercenaires de la Guilde. |
+| Disenchantment Hall | Salle de désenchantement | Repaires et règles de repaire | Ajout v1.20. Amélioration des Spectres de la Nuit. |
 | Eager to Prove | Avides de faire leurs preuves | Repaires et règles de repaire | Règle de la Caserne de la Guilde. |
 | Embalmer's Hall | Salle de l'embaumeur | Repaires et règles de repaire | Repaire des Cabales de la Mort. La VO écrit aussi "Embalmers' Hall". |
 | Embalmers' Hall | Salle de l'embaumeur | Repaires et règles de repaire | Ajout du lot 08. Variante de "Embalmer's Hall" dans le texte d'ambiance du repaire (p. 95). |
 | engineering points | points d'ingénierie | Repaires et règles de repaire | Règles Bricoleurs fous et Ingénierie folle. |
 | Exhumed Crypt | Crypte exhumée | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cabales de la Mort). |
+| Ferryman | Passeur | Repaires et règles de repaire | Ajout v1.20. Amélioration des Spectres de la Nuit. |
 | Fighting Pits | Fosses de combat | Repaires et règles de repaire | Règle du Terrier fortifié. |
 | Flykeeper | Éleveur de mouches | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cloître gangrené). |
 | Fortified Keep | Donjon fortifié | Repaires et règles de repaire | Repaire du Cloître gangrené. |
@@ -1146,14 +1234,19 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Herbalist's Garden | Jardin de l'herboriste | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cloître gangrené). |
 | Hidden Library | Bibliothèque cachée | Repaires et règles de repaire | Repaire des Mercenaires de la Guilde. |
 | Hidden Vantage | Poste d'observation caché | Repaires et règles de repaire | Repaire des Vermineux. |
+| hive tally | décompte de l'essaim | Repaires et règles de repaire | Ajout v1.20. Éleveur de mouches (Cloître gangrené). |
 | Hive-spawn | Engeance de l'essaim | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cloître gangrené). |
 | Holy Relics | Saintes reliques | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
+| Horde of Wraiths | Horde de spectres | Repaires et règles de repaire | Ajout v1.20. Règle de la Vieille salle communale. |
+| House of Mercy | Maison de la miséricorde | Repaires et règles de repaire | Ajout v1.20. Repaire des Spectres de la Nuit. |
 | Household Poisoner | Empoisonneur de la maisonnée | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cabales de la Mort). |
 | Immortal Slumber | Sommeil immortel | Repaires et règles de repaire | Règle des Tumulus anciens. |
 | Income | Revenu | Repaires et règles de repaire | Ligne de profil des repaires. |
 | Kennels | Chenil | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Mercenaires de la Guilde). |
+| kennels tally | décompte du chenil | Repaires et règles de repaire | Ajout v1.20. Chenil (Mercenaires de la Guilde). |
 | Lethal Concoctions | Concoctions mortelles | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
 | Living Saints | Saints vivants | Repaires et règles de repaire | "the Saints" = les Saints. |
+| Lunar Eclipse | Éclipse de lune | Repaires et règles de repaire | Ajout v1.20. Résultat de Scruter le firmament. |
 | Mad Tinkerers | Bricoleurs fous | Repaires et règles de repaire | Règle de l'Atelier branlant. |
 | Maintained Firearms | Armes à feu entretenues | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
 | Major Boon | Faveur majeure | Repaires et règles de repaire | Table de la Communion démoniaque, résultat 16+. |
@@ -1165,10 +1258,13 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Necromantic Study | Étude nécromantique | Repaires et règles de repaire | Règle de la Salle de l'embaumeur. |
 | Nexus of Dark Magic | Nexus de magie noire | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
 | Nurture Sickness | Cultiver la maladie | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cloître gangrené). |
+| Old Village Hall | Vieille salle communale | Repaires et règles de repaire | Ajout v1.20. Repaire des Spectres de la Nuit. |
 | Opulent Manor | Manoir opulent | Repaires et règles de repaire | Repaire des Cabales de la Mort. |
-| Ossified Remains | Restes ossifiés | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
+| Ossified Remains | Restes ossifiés | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). N'apparaît plus dans la v1.20 (règle remplacée par "Skeleton Guard"). |
 | Ossuary | Ossuaire | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cabales de la Mort). |
+| Oubliette | Oubliette | Repaires et règles de repaire | Ajout v1.20. Amélioration des Spectres de la Nuit ; VF identique. |
 | Patch 'em Up | Rafistolage | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
+| Place of Gathering | Lieu de rassemblement | Repaires et règles de repaire | Ajout v1.20. Règle de la Vieille salle communale. |
 | Prayer Room | Salle de prière | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Mercenaires de la Guilde). |
 | Prayers of Plague | Prières de peste | Repaires et règles de repaire | Règle de la Chapelle profanée. |
 | Raised Canine | Chien élevé | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
@@ -1179,12 +1275,16 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Rooftop Ratways | Passerelles des toits | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). |
 | Run the Roofs | Courir les toits | Repaires et règles de repaire | Règle du Poste d'observation caché. |
 | Scour the City | Écumer la Cité | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
+| Scrap-heap Armourer | Armurier de ferraille | Repaires et règles de repaire | Ajout v1.20. Amélioration des Vermineux ; remplace le Repaire de contrebandiers. |
 | Scry Ancient Scrolls | Scruter les parchemins anciens | Repaires et règles de repaire | Option de l'Étude blasphématoire. |
+| Scry the Firmament | Scruter le firmament | Repaires et règles de repaire | Ajout v1.20. Règle de la Tour de l'astronome. |
 | Search the City | Fouiller la Cité | Repaires et règles de repaire | Règle du Donjon fortifié. |
 | Secluded Scriptorium | Scriptorium isolé | Repaires et règles de repaire | Repaire du Cloître gangrené. |
 | Silence (boon table) | Silence | Repaires et règles de repaire | Table de la Communion démoniaque, résultat 3-8 ; même VF que le sort homonyme. |
-| Smuggler's Den | Repaire de contrebandiers | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). |
+| Skeleton Guard (rule) | Garde squelette | Repaires et règles de repaire | Ajout v1.20. Règle de l'Ossuaire ; remplace Restes ossifiés. |
+| Smuggler's Den | Repaire de contrebandiers | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). N'apparaît plus dans la v1.20 (amélioration remplacée par "Scrap-heap Armourer"). |
 | Sorcerous Study | Étude de la sorcellerie | Repaires et règles de repaire | Règle de la Bibliothèque cachée. |
+| Spare Organs | Organes de rechange | Repaires et règles de repaire | Ajout v1.20. Option de Coudre et greffer (Vermineux). |
 | Spliced-brains | Cerveaux greffés | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
 | Splicer | Greffeur | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). |
 | Stitch and Splice | Coudre et greffer | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
@@ -1193,21 +1293,29 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Tend the Wounded | Soigner les blessés | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
 | The Apothecary's Potion | La potion de l'apothicaire | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Mercenaires de la Guilde). |
 | The Bell Tolls | Le glas sonne | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cloître gangrené). |
+| The Candlemaker's Work | L'ouvrage du cirier | Repaires et règles de repaire | Ajout v1.20. Règle de la Ciergerie. |
+| The Oubliette's Prisoner | Le prisonnier de l'oubliette | Repaires et règles de repaire | Ajout v1.20. Règle de l'Oubliette. |
 | Treasure of the Crypt | Trésor de la crypte | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
 | Trophy Room | Salle des trophées | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cabales de la Mort). |
 | Unholy Altar | Autel impie | Repaires et règles de repaire | Repaire du Cloître gangrené. |
 | Unholy Pacts | Pactes impies | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Cloître gangrené). |
 | Vector of Plague | Vecteur de peste | Repaires et règles de repaire | Ajout v1.10. Règle de repaire ou d'amélioration (Vermineux). |
+| Veiled Moon | Lune voilée | Repaires et règles de repaire | Ajout v1.20. Résultat de Scruter le firmament. |
 | Venerate Living Saints | Vénérer les Saints vivants | Repaires et règles de repaire | Règle de la Chaire de rue. |
 | vintage wine | grand cru | Repaires et règles de repaire | Ajout du lot 06. Bouteille de grand cru (règle Grands crus du Manoir délabré). |
 | Vintage Wines | Grands crus | Repaires et règles de repaire | Règle du Manoir délabré. "bottle of vintage wine" = bouteille de grand cru. |
+| Wailing Lamentations | Lamentations plaintives | Repaires et règles de repaire | Ajout v1.20. Règle de la Maison de la miséricorde. |
+| Warden Chambers | Chambres des gardiens | Repaires et règles de repaire | Ajout v1.20. Amélioration des Spectres de la Nuit. |
+| Wardens | Gardiens | Repaires et règles de repaire | Ajout v1.20. Règle des Chambres des gardiens. |
 | Warlock's Den | Antre du sorcier | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Vermineux). |
+| Waterway Passage | Passage par les canaux | Repaires et règles de repaire | Ajout v1.20. Règle du Passeur. |
 | Woodland Estate | Domaine forestier | Repaires et règles de repaire | Ajout v1.10. Repaire ou amélioration de repaire (Cabales de la Mort). |
 
 ## 18. Armureries et listes d'équipement
 
 | VO | VF | Catégorie | Remarque |
 |---|---|---|---|
+| Assassin List | Liste des Assassins | Armureries et listes d'équipement | Ajout v1.20. Armurerie des Vermineux. |
 | Champion List | Liste des Champions | Armureries et listes d'équipement | Toutes les armureries. |
 | Cleric List | Liste des Clercs | Armureries et listes d'équipement | Armurerie de la Guilde. Reprend le nom du combattant Clerc de la Guilde. |
 | Cloister Armoury | Armurerie du Cloître | Armureries et listes d'équipement | Voir H1. |
@@ -1218,6 +1326,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Fighter Scrolls | Parchemins de combattants | Armureries et listes d'équipement | Rubrique de faction. |
 | Fighters List | Liste des combattants | Armureries et listes d'équipement | Rubrique de faction. La VO écrit aussi "Fighter List". |
 | Guild Armoury | Armurerie de la Guilde | Armureries et listes d'équipement | Voir H1. |
+| Horseman List | Liste des Cavaliers | Armureries et listes d'équipement | Ajout v1.20. Armurerie spectrale. |
 | Main List | Liste principale | Armureries et listes d'équipement | Toutes les armureries. |
 | Munitions List | Liste d'armement | Armureries et listes d'équipement | Armurerie de la Guilde. "munitions" serait un faux ami : la liste contient quatre armes et un seul projectile. |
 | Ogre List | Liste des Ogres | Armureries et listes d'équipement | Armurerie de la Guilde. |
@@ -1225,11 +1334,14 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Practitioner List | Liste des Praticiens | Armureries et listes d'équipement | Armureries des Vermineux, de la Cabale et du Cloître. |
 | Rat-Mutant List | Liste des Rats-mutants | Armureries et listes d'équipement | Armurerie des Vermineux. Reprend le nom du combattant. |
 | Sparkseer List | Liste des Artificiers | Armureries et listes d'équipement | Armurerie des Vermineux. Reprend le nom du combattant. |
+| Spectral Armoury | Armurerie spectrale | Armureries et listes d'équipement | Ajout v1.20. Armurerie des Spectres de la Nuit. |
 | Vermin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement | Ajout du lot 07. Variante de "Verminkin Armoury" employée dans les titres des p. 78 à 80. Voir H17. |
 | Verminkin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement | Les titres des p. 78 à 80 écrivent "Vermin Armoury" : même VF. Voir H17. |
 | Witch Hunter List | Liste des Chasseurs de sorcières | Armureries et listes d'équipement | Ajout du lot 06. Variante de "Witch Hunters List" employée dans les parchemins (p. 68 et 70). |
 | Witch Hunters List | Liste des Chasseurs de sorcières | Armureries et listes d'équipement | Armurerie de la Guilde. Reprend le nom du combattant. La VO écrit aussi "Witch Hunter List". |
 | Wizard List | Liste des Magiciens | Armureries et listes d'équipement | Armurerie de la Guilde. Voir H18. |
+| Wraith List | Liste des Spectres | Armureries et listes d'équipement | Ajout v1.20. Armurerie spectrale. |
+| Wretch List | Liste des Misérables | Armureries et listes d'équipement | Ajout v1.20. Armurerie spectrale. |
 | Zombie Ogre List | Liste des Ogres zombies | Armureries et listes d'équipement | Armurerie de la Cabale. Reprend le nom du combattant. |
 
 ## 19. Armes de corps à corps
@@ -1254,9 +1366,12 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Demonic Rot Strike | Frappe de pourriture démoniaque | Armes de corps à corps | Arme naturelle du Pourrisson. |
 | Dwarven Axe | Hache naine | Armes de corps à corps | Ajout v1.10. Relique 55. |
 | Ensorcelled Halberd | Hallebarde ensorcelée | Armes de corps à corps |  |
+| Ensorcelled Scythe | Faux ensorcelée | Armes de corps à corps | Ajout v1.20. Citée par la compétence Faucheur ; absente de l'Armurerie spectrale. |
 | Ensorcelled Weapon | Arme ensorcelée | Armes de corps à corps |  |
+| Executioner's Axe | Hache du bourreau | Armes de corps à corps | Ajout v1.20. Arme du Bourreau, non achetable. |
 | Flail | Fléau | Armes de corps à corps |  |
 | Great Club | Grand gourdin | Armes de corps à corps |  |
+| Great Club/Warhammer | Grand gourdin/Marteau de guerre | Armes de corps à corps | Ajout v1.20. Armurerie spectrale. |
 | Great Demonic Rot Blade | Grande lame de pourriture démoniaque | Armes de corps à corps |  |
 | Great Mace | Grande masse | Armes de corps à corps |  |
 | Halberd | Hallebarde | Armes de corps à corps |  |
@@ -1277,11 +1392,15 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Poison Needle | Aiguille empoisonnée | Armes de corps à corps | Ajout v1.10. Relique 54. |
 | Proboscis | Trompe | Armes de corps à corps | Arme naturelle de la Mouche bouffie. |
 | Rat-Mutant Blade | Lame de Rat-mutant | Armes de corps à corps |  |
+| Scythe | Faux | Armes de corps à corps | Ajout v1.20. Armurerie spectrale ; trait Fauchage. |
 | Spark-Drill | Foreuse à étincelles | Armes de corps à corps |  |
 | Spark-Powered Fists | Poings à étincelles | Armes de corps à corps |  |
 | Spear | Lance | Armes de corps à corps |  |
+| Spectral Claws | Griffes spectrales | Armes de corps à corps | Ajout v1.20. Arme de la Légion de revenants. |
+| Spectral Touch | Toucher spectral | Armes de corps à corps | Ajout v1.20. Arme des Banshees. |
 | Stone Talons | Serres de pierre | Armes de corps à corps | Arme naturelle de la Gargouille. |
 | Sword | Épée | Armes de corps à corps |  |
+| Trampling Hooves | Sabots piétinants | Armes de corps à corps | Ajout v1.20. Arme du Cavalier spectral. |
 | Unarmed Strike | Frappe à mains nues | Armes de corps à corps | Arme des combattants désarmés. |
 | Vicious Bite | Morsure féroce | Armes de corps à corps | Arme naturelle du Chien de chasse. |
 | Warhammer | Marteau de guerre | Armes de corps à corps |  |
@@ -1301,6 +1420,8 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Blunderbuss | Tromblon | Armes à distance |  |
 | Brace of Pistols | Paire de pistolets | Armes à distance |  |
 | Crossbow | Arbalète | Armes à distance |  |
+| Cursed Crossbow | Arbalète maudite | Armes à distance | Ajout v1.20. Armurerie spectrale. |
+| Ensorcelled Throwing Stars | Étoiles de jet ensorcelées | Armes à distance | Ajout v1.20. Liste des Assassins (Vermineux). |
 | Fire Bombs | Bombes incendiaires | Armes à distance |  |
 | Flame Canister | Bonbonne à flammes | Armes à distance | Ajout du lot 07. Variante sans trait d'union de "Flame-Canister" (Liste des Rats-mutants, p. 78). |
 | Flame-Canister | Bonbonne à flammes | Armes à distance | La VO écrit aussi "Flame Canister". |
@@ -1308,8 +1429,8 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Hand Crossbow | Arbalète de poing | Armes à distance |  |
 | Heavy Gatling Gun | Gatling lourde | Armes à distance |  |
 | Heirloom Duelling Pistol | Pistolet de duel de famille | Armes à distance | Ajout v1.10. Relique 51. |
-| Longbow | Arc long | Armes à distance | Écrit "Long Bow" jusqu'en v1.10. |
 | Long Rifle | Fusil long | Armes à distance |  |
+| Longbow | Arc long | Armes à distance | Écrit "Long Bow" jusqu'en v1.10. |
 | Ogre Arbalest | Arbalète lourde d'ogre | Armes à distance | Ajout v1.03. Liste des Ogres de la Guilde ; remplace l'Arbalète lourde dans cette liste. |
 | Ogre Cannon | Canon d'ogre | Armes à distance |  |
 | Ogre Pistol | Pistolet d'ogre | Armes à distance |  |
@@ -1355,6 +1476,8 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Cauldron | Chaudron | Objets | Armurerie du Cloître. |
 | Clan Banner | Bannière de clan | Objets | Armurerie des Vermineux. |
 | Cloister Icon | Icône du Cloître | Objets | Voir H1. |
+| Cursed Candelabra | Candélabre maudit | Objets | Ajout v1.20. Armurerie spectrale ; la liste écrit "Candelebra". |
+| Dark Hourglass | Sablier sombre | Objets | Ajout v1.20. Armurerie spectrale. |
 | Deepwood Boots | Bottes de Boisprofond | Objets | Ajout v1.10. Relique 41. |
 | Demonic Familiar | Familier démoniaque | Objets | Armurerie du Cloître. |
 | Drive the Stake | Planter le pieu | Objets | Action bonus des Pieux en bois. |
@@ -1379,6 +1502,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Jar of Canal Leeches | Bocal de sangsues des canaux | Objets | Ajout v1.10. Curiosité 21-26. |
 | Lantern/Torch | Lanterne/Torche | Objets | La description p. 62 écrit "Torchlight/Lantern" : même VF, à signaler en note. |
 | Loyal Companion | Compagnon fidèle | Objets | Armurerie de la Guilde. |
+| Mortuary Candle | Cierge mortuaire | Objets | Ajout v1.20. Objet consommable donné par la Ciergerie. |
 | Net | Filet | Objets |  |
 | Peculiar Flask | Flasque singulière | Objets | Ajout v1.10. Relique 35-36. |
 | Periscope | Périscope | Objets |  |
@@ -1392,8 +1516,10 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Set Up Bomb Rat | Placer le rat-bombe | Objets | Action bonus du Rat-bombe. |
 | Shield | Bouclier | Objets |  |
 | Shield of Thorns | Bouclier d'épines | Objets | Ajout v1.10. Relique 45. |
+| Silver Bullets | Balles d'argent | Objets | Ajout v1.20. Liste des Chasseurs de sorcières ; comme les Balles d'argent gravées. |
 | Silver Locket | Médaillon en argent | Objets | Ajout v1.10. Curiosité 15. |
 | Smoke Bomb | Bombe fumigène | Objets |  |
+| Spectral Banner | Bannière spectrale | Objets | Ajout v1.20. Armurerie spectrale. |
 | Spirit Guardian | Esprit gardien | Objets | Armurerie de la Cabale. |
 | Tonic of Fortitude | Tonique de robustesse | Objets | Ajout v1.10. Curiosité 44. |
 | Tonic of Levitation | Tonique de lévitation | Objets | Ajout v1.10. Curiosité 46. |
@@ -1403,7 +1529,9 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Tonic of Strength | Tonique de force | Objets | Ajout v1.10. Curiosité 42. |
 | Torchlight/Lantern | Lanterne/Torche | Objets | Ajout du lot 06. Variante de "Lantern/Torch" employée dans le titre de l'objet (p. 62). |
 | Treasure Map | Carte au trésor | Objets | Ajout v1.10. Curiosité 64. |
+| Twilight Lantern | Lanterne crépusculaire | Objets | Ajout v1.20. Armurerie spectrale ; "Twilight" comme Translocation crépusculaire. |
 | Von Zikmund Pocketwatch | Montre de gousset Von Zikmund | Objets | Ajout v1.10. Relique 15-16. |
+| Warding Wisps | Feux follets protecteurs | Objets | Ajout v1.20. Armurerie spectrale. |
 | Wheel-Spikes | Pointes de roue | Objets | Armurerie des Vermineux. |
 | Winged Familiar | Familier ailé | Objets | Armurerie de la Cabale. |
 | Wooden Stakes | Pieux en bois | Objets |  |
@@ -1421,6 +1549,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Bless Thy Blade | Bénédiction des lames | Domaines de magie et sorts | Saints, 2. Même racine que l'état "lames bénies". |
 | Bouncing Blast | Explosion rebondissante | Domaines de magie et sorts | Tunnels profonds, 6. |
 | Chain Lightning | Chaîne d'éclairs | Domaines de magie et sorts | Tunnels profonds, 3. |
+| Chill To The Bone | Glacé jusqu'aux os | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune pâle. |
 | Consecrated Ground | Terre consacrée | Domaines de magie et sorts | Saints, 6. |
 | Cursed Blades | Lames maudites | Domaines de magie et sorts | Sang, 2. |
 | Dark Vitality | Sombre vitalité | Domaines de magie et sorts | Véroles, 5. |
@@ -1430,21 +1559,31 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Doom | Fatalité | Domaines de magie et sorts | Tranché (H4). Tunnels profonds, 2. |
 | Draw Blood | Saignée | Domaines de magie et sorts | Sang, 1. |
 | Eldritch Barrier | Barrière occulte | Domaines de magie et sorts | Magie autorisée, 3. "barrier" = barrière. |
+| Eldritch Moonlight | Clair de lune occulte | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune pâle ; "Eldritch" comme Barrière occulte. |
 | Erupting Sores | Plaies éruptives | Domaines de magie et sorts | Asticots bénis, 3. |
 | Ethereal Armour | Armure éthérée | Domaines de magie et sorts | Nécromancie, 2. |
+| Fell Wind | Vent funeste | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune sombre. |
 | Fetid Blades | Lames fétides | Domaines de magie et sorts | Véroles, 2. |
 | Flaming Weapon | Arme enflammée | Domaines de magie et sorts | Magie autorisée, 2. |
 | Gathering Shadows | Ombres grandissantes | Domaines de magie et sorts | Tunnels profonds, 5. |
 | Godspeed | Célérité divine | Domaines de magie et sorts | Saints, 3. |
 | Healing Essence | Essence curative | Domaines de magie et sorts | Saints, 1. |
 | Holy Strength | Force sacrée | Domaines de magie et sorts | Saints, 5. |
+| Infernal Flames | Flammes infernales | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune sombre. |
 | Lore of Blessed Maggots | Domaine des Asticots bénis | Domaines de magie et sorts | Domaine du Cloître gangrené. |
 | Lore of Blood | Domaine du Sang | Domaines de magie et sorts | Domaine des Cabales de la Mort. |
 | Lore of Necromancy | Domaine de la Nécromancie | Domaines de magie et sorts | Domaine des Cabales de la Mort. |
 | Lore of Poxes | Domaine des Véroles | Domaines de magie et sorts | Domaine des Vermineux. "pox" = vérole. |
 | Lore of Sanctioned Magic | Domaine de la Magie autorisée | Domaines de magie et sorts | Tranché (H10). Domaine des Mercenaires de la Guilde. |
+| Lore of the Dark Moon | Domaine de la Lune sombre | Domaines de magie et sorts | Ajout v1.20. Domaine des Spectres de la Nuit. |
+| Lore of the Pale Moon | Domaine de la Lune pâle | Domaines de magie et sorts | Ajout v1.20. Domaine des Spectres de la Nuit. |
 | Lore of the Saints | Domaine des Saints | Domaines de magie et sorts | Domaine des Mercenaires de la Guilde. |
 | Lore of the Under-Tunnels | Domaine des Tunnels profonds | Domaines de magie et sorts | Domaine des Vermineux. |
+| Pale Light Blessing | Bénédiction de la lumière pâle | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune pâle. |
+| Petrify | Pétrification | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune pâle. |
+| Phantasmal Mist | Brume fantasmagorique | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune pâle. |
+| Phantom Blade | Lame fantôme | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune sombre. |
+| Piercing Shard | Éclat perforant | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune pâle. |
 | Plague Bomb | Bombe de peste | Domaines de magie et sorts | Véroles, 6. |
 | Plague Pit | Fosse de peste | Domaines de magie et sorts | Pourriture, 6. "pit" = fosse. |
 | Plague Wind | Vent de peste | Domaines de magie et sorts | Pourriture, 4. |
@@ -1461,13 +1600,17 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Sanguine Spear | Lance sanguine | Domaines de magie et sorts | Sang, 6. |
 | Shadow Leap | Bond d'ombre | Domaines de magie et sorts | Tunnels profonds, 1. |
 | Silence | Silence | Domaines de magie et sorts | Magie autorisée, 4. |
+| Spectral Summons | Convocation spectrale | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune sombre. |
 | Spray of Vomit | Gerbe de vomi | Domaines de magie et sorts | Véroles, 1. "Gerbe" plutôt que "Jet", réservé aux jets de dés. |
 | Summon Rotling | Invoquer un Pourrisson | Domaines de magie et sorts | Pourriture, 1. |
 | Swollen Form | Forme boursouflée | Domaines de magie et sorts | Asticots bénis, 1. |
 | Torrent of Fire | Torrent de feu | Domaines de magie et sorts | Magie autorisée, 5. |
+| transference amount | montant de transfert | Domaines de magie et sorts | Ajout v1.20. Sort Transfert d'essence. |
+| Transference of Essence | Transfert d'essence | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune sombre. |
 | Tunnel from Below | Tunnel venu d'en bas | Domaines de magie et sorts | Tunnels profonds, 4. |
 | Twilight Translocation | Translocation crépusculaire | Domaines de magie et sorts | Nécromancie, 4. |
 | Umbral Vortex | Vortex d'ombre | Domaines de magie et sorts | Magie autorisée, 6. "vortex" = vortex. |
+| Will o' Wisps | Feux follets | Domaines de magie et sorts | Ajout v1.20. Domaine de la Lune sombre. |
 | Will of the Saints | Volonté des Saints | Domaines de magie et sorts | Tranché (H16). Saints, 4. Sans rapport avec la valeur de Volonté (Willpower), que le sort ne modifie pas. La VO écrit aussi "Will of The Saints", et "Critical Cast [1o+]" avec la lettre o : à signaler en note. |
 | Witchfire | Feu sorcier | Domaines de magie et sorts | Nécromancie, 1. "witchfire token" = pion Feu sorcier. |
 | Witchfire Attack | Attaque de feu sorcier | Domaines de magie et sorts | Action bonus du sort Feu sorcier. |
@@ -1497,35 +1640,49 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Duellist | Duelliste | Compétences | Compétences de vétéran. |
 | Escape Artist | Roi de l'évasion | Compétences | Coureurs de tunnels. Compétence et action bonus du même nom. |
 | Explorer's Instincts | Instinct d'explorateur | Compétences | Vieux briscards. |
+| Fade from Existence | S'effacer de l'existence | Compétences | Ajout v1.20. Dons d'outre-tombe. |
 | Fast Learner | Apprend vite | Compétences | Compétences de vétéran. |
+| Feed on Pain | Se nourrir de la douleur | Compétences | Ajout v1.20. Puissantes apparitions. |
 | Feint | Feinte | Compétences | Vieux briscards. |
 | Fight Till the End | Se battre jusqu'au bout | Compétences | Ruse de soldat. |
 | From Unseen Quarter | Venu de nulle part | Compétences | Machinations magistrales. "quarter" a ici le sens de direction, pas de quartier. |
+| Ghastly Visage | Visage effroyable | Compétences | Ajout v1.20. Puissantes apparitions. |
+| Gifts Beyond the Grave | Dons d'outre-tombe | Compétences | Ajout v1.20. Table de compétences des Spectres de la Nuit. |
 | Great Weapon Master | Maître des grandes armes | Compétences | Compétences de vétéran. |
+| Impervious to Steel | Insensible à l'acier | Compétences | Ajout v1.20. Puissantes apparitions. |
 | Impetuous | Impétueux | Compétences | Coureurs de tunnels. |
+| Incorporeal | Incorporel | Compétences | Ajout v1.20. Dons d'outre-tombe. |
 | Infested with Maggots | Infesté d'asticots | Compétences | Bénédictions de Sainte Pourriture. |
 | Kingsguard | Garde royale | Compétences | Seigneurs immortels. |
 | Last Rites | Derniers sacrements | Compétences | Ordonnés du Cloître. |
+| Lead the Procession | Mener la procession | Compétences | Ajout v1.20. Puissantes apparitions. |
 | Leech Blood | Drain de sang | Compétences | Sombre aristocratie. Compétence et action bonus du même nom. |
+| Lingering Essence | Essence persistante | Compétences | Ajout v1.20. Dons d'outre-tombe. |
 | Marksman | Tireur d'élite | Compétences | Ruse de soldat. |
 | Master of Dark Science | Maître de la sombre science | Compétences | Machinations magistrales. |
 | Masterful Schemes | Machinations magistrales | Compétences | Table de compétences des Vermineux (Chefs et Champions Vermineux). |
 | Mesmeric Gaze | Regard hypnotique | Compétences | Sombre aristocratie. |
+| Mighty Apparitions | Puissantes apparitions | Compétences | Ajout v1.20. Table de compétences des Spectres de la Nuit ; la VO écrit "Apperations". |
 | Old Dogs | Vieux briscards | Compétences | Table de compétences des Mercenaires de la Guilde (Chefs et Champions Mercenaires). |
 | Ordained of the Cloister | Ordonnés du Cloître | Compétences | Table de compétences du Cloître gangrené (Chefs et Champions Cloître). Voir H1. |
+| Phantom Strike | Frappe fantôme | Compétences | Ajout v1.20. Puissantes apparitions. |
 | Point Blank Shot | Tir à bout portant | Compétences | Vieux briscards. |
 | Purveyor of Poisons | Empoisonneur | Compétences | Machinations magistrales. |
 | Rallying Cry | Cri de ralliement | Compétences | Vieux briscards. Compétence et action bonus du même nom. |
+| Reaper | Faucheur | Compétences | Ajout v1.20. Dons d'outre-tombe. |
 | Relentless Attacker | Attaquant implacable | Compétences | Sombre aristocratie. |
 | Right On Time | Pile à l'heure | Compétences | Vieux briscards. |
 | Rise Again | Se relever | Compétences | Seigneurs immortels. |
+| Rise from Below | Surgir d'en bas | Compétences | Ajout v1.20. Dons d'outre-tombe. |
 | Rite of Contagion | Rite de contagion | Compétences | Ordonnés du Cloître. Compétence et action bonus du même nom. |
 | Shadow Lurker | Rôdeur des ombres | Compétences | Coureurs de tunnels. |
 | Shepherd the Afflicted | Guider les affligés | Compétences | Ordonnés du Cloître. |
+| Shepherd the Lost | Guider les égarés | Compétences | Ajout v1.20. Puissantes apparitions ; comme Guider les affligés. |
 | Shield Expert | Expert du bouclier | Compétences | Ruse de soldat. |
 | Shooting Drills | Exercices de tir | Compétences | Compétences de vétéran. |
 | Shroud of Flies | Linceul de mouches | Compétences | Bénédictions de Sainte Pourriture. |
 | Soldier's Cunning | Ruse de soldat | Compétences | Table de compétences des Mercenaires de la Guilde (tout Mercenaire). |
+| Spectral Guardian | Gardien spectral | Compétences | Ajout v1.20. Dons d'outre-tombe. |
 | Stand Ground | Tenir bon | Compétences | Ruse de soldat. À distinguer de "Hold Ground" = Tenir le terrain. |
 | Steady Aim | Visée stable | Compétences | Compétences de vétéran. |
 | Supernatural Healing | Guérison surnaturelle | Compétences | Sombre aristocratie. |
@@ -1548,34 +1705,45 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | VO | VF | Catégorie | Remarque |
 |---|---|---|---|
 | Ambitious Warlord | Seigneur de guerre ambitieux | Règles spéciales de combattants | Seigneur de guerre Croc-de-Fer. |
+| Banshee Scream | Cri de banshee | Règles spéciales de combattants | Ajout v1.20. Action des Banshees. |
 | Bat Wings | Ailes de chauve-souris | Règles spéciales de combattants | Mutation de lignée du Bâtard du sang. |
 | Bestial Transformation | Transformation bestiale | Règles spéciales de combattants | Noble lycanthrope. |
 | Blood Magic | Magie du sang | Règles spéciales de combattants | Courtisane au sang maudit. |
 | Bloodline Mutations | Mutations de lignée | Règles spéciales de combattants | Bâtard du sang. |
+| Dark Magic | Magie sombre | Règles spéciales de combattants | Ajout v1.20. Mage d'améthyste. |
 | Dark Spellcraft | Sombre art de la magie | Règles spéciales de combattants | Sorcier du Cloître. |
 | Darkcloven Magic | Magie Sabot-Noir | Règles spéciales de combattants | Chaman Sabot-Noir. Reprend le nom du combattant (voir H19). |
 | Demonic Spellcraft | Art démoniaque de la magie | Règles spéciales de combattants | Héraut de la Pourriture. |
 | Demonic Wards | Protections démoniaques | Règles spéciales de combattants | Héraut de la Pourriture, Démon de la Pourriture, Rejeton de la Pourriture, Colosse de la Pourriture. |
 | Engineer | Ingénierie | Règles spéciales de combattants | Action bonus du Maître artificier et de son apprenti. |
+| Ethereal (special rule) | Éthéré | Règles spéciales de combattants | Ajout v1.20. Règle des Spectres de la Nuit ; l'état "ethereal" du sort Armure éthérée reste "éthéré". |
 | Guild Magic | Magie de la Guilde | Règles spéciales de combattants | Magicien de la Guilde. Voir H1. |
+| Hollow Existence | Existence creuse | Règles spéciales de combattants | Ajout v1.20. Asservis des Cabales de la Mort et Misérable des tombes. |
 | Holy Magic | Magie sacrée | Règles spéciales de combattants | Clerc de la Guilde et Apprenti véroleux. |
 | Hulking Form | Carrure massive | Règles spéciales de combattants | Mutation de lignée du Bâtard du sang. |
+| Immortal Champion | Champion immortel | Règles spéciales de combattants | Ajout v1.20. Bourreau et Champion spectre. |
+| Immortal Lord | Seigneur immortel | Règles spéciales de combattants | Ajout v1.20. Seigneur spectre. |
 | Incredible Strength | Force incroyable | Règles spéciales de combattants | v1.02 uniquement (Ogre mercenaire, Rat-mutant, Ogre zombie, Colosse de la Pourriture) : supprimée en v1.03. |
 | Large and Heavy | Grand et lourd | Règles spéciales de combattants | Engin roulant. |
 | Lord of the Cloister | Seigneur du Cloître | Règles spéciales de combattants | Chevalier-Abbé et Champion du Cloître. Voir H1. |
 | Mad Engineering | Ingénierie folle | Règles spéciales de combattants | Maître artificier et Apprenti artificier. |
 | Martial Lineage | Lignée martiale | Règles spéciales de combattants | Chevalier au sang maudit. |
+| Master of Dark Magic | Maître de la magie sombre | Règles spéciales de combattants | Ajout v1.20. Haut mage d'améthyste. |
 | Master of Dark Spellcraft | Maître du sombre art de la magie | Règles spéciales de combattants | Grand Sorcier. |
 | Master of Necromancy | Maître de la nécromancie | Règles spéciales de combattants | Nécromancien. |
+| Master of Pale Magic | Maître de la magie pâle | Règles spéciales de combattants | Ajout v1.20. Matriarche banshee. |
 | Master of Plague Magic | Maître de la magie de peste | Règles spéciales de combattants | Prêtre Véroleux. |
 | Master of Spellcraft | Maître de l'art de la magie | Règles spéciales de combattants | Grand Magicien de la Guilde. |
+| Master's Bidding | Aux ordres du maître | Règles spéciales de combattants | Ajout v1.20. Serviteur (Cabales de la Mort). |
 | Noble Blood | Sang noble | Règles spéciales de combattants | Noble au sang maudit et Noble lycanthrope. |
 | Noble Lineage | Noble lignée | Règles spéciales de combattants | Seigneur des tumulus. |
 | One-cut, One-kill | Un coup, un mort | Règles spéciales de combattants | Assassin Croc-de-Nuit et Apprenti assassin. |
+| Pale Magic | Magie pâle | Règles spéciales de combattants | Ajout v1.20. Sorcière banshee. |
 | Patch You Up | Je te rafistole | Règles spéciales de combattants | Action du Médecin de peste. |
 | Patch-up | Rafistoler | Règles spéciales de combattants | Option de l'action bonus Ingénierie. |
 | Ram Horns | Cornes de bélier | Règles spéciales de combattants | Chaman Sabot-Noir et Homme-bête Sabot-Noir. |
 | Recite Holy Litanies | Réciter les litanies sacrées | Règles spéciales de combattants | Action du Chasseur de sorcières et de son apprenti. |
+| Ride Them Down | Piétinez-les ! | Règles spéciales de combattants | Ajout v1.20. Cavalier spectral. |
 | Sawbones | Chirurgien | Règles spéciales de combattants | Médecin de peste. Ta correction : "sawbones" désigne un chirurgien. |
 | Seasoned Warrior | Guerrier aguerri | Règles spéciales de combattants | Chasseur de sorcières, Champion de la Guilde, Champion vermineux. |
 | Skilled Killer | Tueur accompli | Règles spéciales de combattants | Assassin Croc-de-Nuit. |
@@ -1588,6 +1756,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Tinkerer's Know-how | Savoir-faire de bricoleur | Règles spéciales de combattants | Maître artificier. |
 | Trackers | Pisteurs | Règles spéciales de combattants | Chien de chasse et Loup sinistre. |
 | Trained Duellist | Duelliste entraîné | Règles spéciales de combattants | Noble. |
+| Uncanny Dodge | Esquive surnaturelle | Règles spéciales de combattants | Ajout v1.20. Assassin Croc-de-Nuit et Apprenti assassin. |
 | Unpredictable Movement | Mouvement imprévisible | Règles spéciales de combattants | Engin roulant. |
 | Vampyric Bite | Morsure vampirique | Règles spéciales de combattants | Chauve-souris sinistre. Voir H2. |
 | Vestiges of the Noble | Vestiges du Noble | Règles spéciales de combattants | Bête lycanthrope. |
@@ -1645,6 +1814,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Campaigns | Campagnes | Structure du livre | Chapitre 5, absent de la v1.03. |
 | Core Concepts | Concepts de base | Structure du livre | Chapitre 1. |
 | Explore the City | Explorer la Cité | Structure du livre | Ajout du lot 01. Rubrique de la vue d'ensemble. |
+| Factions of the City | Les factions de la Cité | Structure du livre | Ajout v1.20. Titre de la page des blasons (ex "The Factions"). |
 | Fight Battles | Livrer des batailles | Structure du livre | Ajout du lot 01. Rubrique de la vue d'ensemble. |
 | Fighter Cards | cartes de combattants | Structure du livre | Ajout v1.10. Introduction du chapitre 6. |
 | How to use this book | Comment utiliser ce livre | Structure du livre |  |
@@ -1682,6 +1852,7 @@ Ces rappels reviennent dans une quinzaine d'encadrés du livre. La VO les fait l
 | Rare | Rare | Limited by the number listed | Limité au nombre indiqué |
 | Reload | Rechargement | Forgo a Move or Action to reload | Renoncer à un Mouvement ou une Action pour recharger |
 | Scare | Effroi | Unengaged fighters pass Willpower test or scatter 1D6" | Les combattants non engagés réussissent un test de Volonté ou dévient de 1D6" |
+| Sweep | Fauchage | Critical hits also deal 1 damage to another enemy fighter within 2" of the attacker | Les touches critiques infligent aussi 1 dégât à un autre combattant ennemi à 2" ou moins de l'attaquant |
 | Two-handed | À deux mains | 1 per fighter. No off-hand attack | 1 par combattant. Pas d'attaque de main secondaire |
 | Unwieldy | Encombrant | -1 to attack rolls | -1 aux jets d'attaque |
 | Volley | Salve | Multiple targets within 3" | Plusieurs cibles à 3" ou moins |

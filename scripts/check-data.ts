@@ -349,7 +349,8 @@ const fighterKey = (s: string): string =>
 /** Where each part of a faction chapter lives in its translation file. */
 interface FactionLayout {
   file: string;
-  names: string;
+  /** null when the faction has no name table (Nachtwraiths). */
+  names: string | null;
   armouryStart: string;
   melee: string;
   /** null when the faction has no ranged weapon page. */
@@ -373,7 +374,7 @@ const LAYOUTS: Record<string, FactionLayout> = {
     armourItems: "Armurerie de la Guilde - Armures et objets",
     skillSections: ["Vieux briscards", "Ruse de soldat"],
     loreSections: ["Domaine de la Magie autorisée", "Domaine des Saints"],
-    meleeTableExtras: ["nobles-rapier"],
+    meleeTableExtras: ["nobles-rapier", "vicious-bite"],
     naturalWeaponsInMeleeTable: false,
   },
   verminkin: {
@@ -409,6 +410,18 @@ const LAYOUTS: Record<string, FactionLayout> = {
     armourItems: "Armurerie du Cloître - Armures et objets",
     skillSections: ["Ordonnés du Cloître", "Bénédictions de Sainte Pourriture"],
     loreSections: ["Domaine des Asticots bénis", "Domaine démoniaque de la Pourriture"],
+    meleeTableExtras: [],
+    naturalWeaponsInMeleeTable: true,
+  },
+  nachtwraiths: {
+    file: "13_nachtwraiths.md",
+    names: null,
+    armouryStart: "## Armurerie spectrale (*Spectral Armoury*)",
+    melee: "Armurerie spectrale - Armes de corps à corps",
+    ranged: "Armurerie spectrale - Armes à distance",
+    armourItems: "Armurerie spectrale - Objets",
+    skillSections: ["Puissantes apparitions", "Dons d'outre-tombe"],
+    loreSections: ["Domaine de la Lune sombre", "Domaine de la Lune pâle"],
     meleeTableExtras: [],
     naturalWeaponsInMeleeTable: true,
   },
@@ -464,8 +477,11 @@ function compareFaction(dir: string, f: FactionData, c: CommonData): void {
   };
   const entries = (table: { entries: Record<string, string> }): string[] =>
     Object.entries(table.entries).map(([k, v]) => `${k}=${v}`);
-  const names = section(md, 2, layout.names);
-  if (f.femaleNameTable === null || f.surnameTable === null) {
+  const names = layout.names === null ? [] : section(md, 2, layout.names);
+  if (layout.names === null || f.nameTable === null) {
+    if (layout.names !== null || f.nameTable !== null)
+      fail(`${f.id}: the name table is in the data or in the Markdown layout, not in both`);
+  } else if (f.femaleNameTable === null || f.surnameTable === null) {
     compareSets("D66 name table", d66Rows(names), entries(f.nameTable));
   } else {
     compareSets("D66 male name table", d66Rows(section(names, 3, "Prénoms masculins")), entries(f.nameTable));
@@ -629,7 +645,9 @@ function compareCommon(dir: string, c: CommonData): void {
   if (existsSync(reminder)) {
     const md = readFileSync(reminder, "utf8").split("\n");
     const start = md.findIndex((l) => l.startsWith("**Rappels des traits d'armes"));
-    const rows = tableRows(md.slice(start, start + 26)).filter((r) => r[0] !== "Trait");
+    // The table ends at the next bold title of the sheet (21 traits since v1.20).
+    const next = md.findIndex((l, i) => i > start && l.startsWith("**"));
+    const rows = tableRows(md.slice(start, next < 0 ? md.length : next)).filter((r) => r[0] !== "Trait");
     compareSets(
       "Weapon traits (FR name: FR reminder)",
       rows.map((r) => `${splitTerm(r[0] ?? "").fr}: ${r[1] ?? ""}`),
@@ -705,7 +723,7 @@ for (const f of factions) {
     `  ${f.id}: ${f.origins.length} origins, ${f.strongholds.length} strongholds, ${f.fighters.length} fighters, ` +
       `${count("melee")} melee, ${count("ranged")} ranged, ${count("armour")} armour, ${count("item")} items, ` +
       `${f.armouryLists.length} armoury lists, ${f.skillTables.flatMap((t) => t.skills).length} skills, ` +
-      `${f.spellLores.flatMap((l) => l.spells).length} spells, ${Object.keys(f.nameTable.entries).length} names`,
+      `${f.spellLores.flatMap((l) => l.spells).length} spells, ${Object.keys(f.nameTable?.entries ?? {}).length} names`,
   );
 }
 

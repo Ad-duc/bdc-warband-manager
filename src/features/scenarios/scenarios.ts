@@ -6,10 +6,10 @@
  *              groups, reserve, treasure) and, for each scenario, its sections
  *              before / during the battle and for the campaign, its map legend,
  *              its twist table, the number of battle groups and the rounds the
- *              reinforcements arrive. Since playtest v1.11 a result of the
- *              scenario table can ask for a second dice (6: 1-3 or 4-6). The
- *              text stays the translation's: nothing is rewritten, the
- *              sections are only cut out.
+ *              reinforcements arrive. Since playtest v1.20 the scenario table
+ *              is rolled with 2D6 and a row covers one total or a range of
+ *              totals ("2-3"). The text stays the translation's: nothing is
+ *              rewritten, the sections are only cut out.
  * Author:      Adrien Duclaud
  * Created:     2026-10-13
  * License:     MIT (code). The rules text belongs to its author, see README.
@@ -32,7 +32,7 @@ export interface Twist {
 }
 
 export interface Scenario {
-  /** Scenario number of the book (I to VII). Its result on the scenario table is in `ScenarioChapter.table`. */
+  /** Scenario number of the book (I to IX). Its result on the scenario table is in `ScenarioChapter.table`. */
   number: number;
   /** French title without the original term, eg. "Une rencontre mortelle". */
   title: string;
@@ -51,32 +51,27 @@ export interface Scenario {
   reinforcementRounds: number[];
 }
 
-/** Scenario picked by a result of the scenario table, for a range of the second dice. */
-export interface TablePick {
+/** Row of the scenario table: a range of 2D6 totals and the scenario it gives (v1.20, p. 35). */
+export interface TableRow {
+  /** Lowest and highest total of the two dice for this row ("2-3": 2 and 3; "7": 7 and 7). */
   from: number;
   to: number;
-  /** Scenario number. */
-  number: number;
-}
-
-export interface TableRow {
-  roll: number;
   label: string;
-  /** One scenario (second dice 1 to 6, not rolled) or several, each with its range. */
-  picks: TablePick[];
+  /** Scenario number, null when the label names no known scenario. */
+  number: number | null;
 }
 
 export interface ScenarioChapter {
   title: string;
   intro: string;
-  /** Scenario table, one row per result of the first dice. */
+  /** Scenario table, one row per range of the 2D6 roll. */
   table: TableRow[];
   /** Rules shared by the scenarios: battle groups, reserve, treasure. */
   shared: Section[];
   scenarios: Scenario[];
 }
 
-const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8 };
+const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9 };
 const PHASES: [Phase, RegExp][] = [
   ["before", /^Avant la bataille/],
   ["during", /^Pendant la bataille/],
@@ -166,9 +161,14 @@ export function parseScenarios(markdown: string): ScenarioChapter {
       if (EXTRA.test(block.heading)) continue;
       if (/^Déterminer le scénario/.test(block.heading)) {
         for (const line of block.lines) {
-          const row = /^\|\s*(\d)\s*\|\s*(.*?)\s*\|$/.exec(line);
+          const row = /^\|\s*(\d+)(?:-(\d+))?\s*\|\s*(.*?)\s*\|$/.exec(line);
           if (row !== null)
-            result.table.push({ roll: Number(row[1]), label: (row[2] ?? "").trim(), picks: [] });
+            result.table.push({
+              from: Number(row[1]),
+              to: Number(row[2] ?? row[1]),
+              label: (row[3] ?? "").trim(),
+              number: null,
+            });
         }
         continue;
       }
@@ -225,7 +225,7 @@ export function parseScenarios(markdown: string): ScenarioChapter {
     }
   }
 
-  for (const row of result.table) row.picks = tablePicks(row.label, result.scenarios);
+  for (const row of result.table) row.number = tableScenario(row.label, result.scenarios);
 
   for (const s of result.scenarios) {
     const all = [...s.phases.before, ...s.phases.during].map((x) => x.markdown).join("\n");
@@ -239,38 +239,23 @@ export function parseScenarios(markdown: string): ScenarioChapter {
   return result;
 }
 
-/**
- * Scenarios named by a row of the scenario table. "La Chapelle (*The Chapel*)"
- * names one scenario; "Lancez un dé. 1-3 : A (*A*) (p. xx). 4-6 : B (*B*)"
- * names two, each with the range of the second dice.
- */
-function tablePicks(label: string, scenarios: Scenario[]): TablePick[] {
-  const numberOf = (original: string): number | undefined =>
-    scenarios.find((s) => s.originalTitle === original)?.number;
-  const picks: TablePick[] = [];
-  for (const m of label.matchAll(/(\d)-(\d) : [^(]*\(\*([^*]+)\*\)/g)) {
-    const number = numberOf(m[3] ?? "");
-    if (number !== undefined) picks.push({ from: Number(m[1]), to: Number(m[2]), number });
-  }
-  if (picks.length > 0) return picks;
-  const number = numberOf(/\(\*([^*]+)\*\)/.exec(label)?.[1] ?? "");
-  return number === undefined ? [] : [{ from: 1, to: 6, number }];
+/** Scenario named by a row of the scenario table: "Scénario IV : La Chapelle (*The Chapel*) (p. xx)". */
+function tableScenario(label: string, scenarios: Scenario[]): number | null {
+  const original = /\(\*([^*]+)\*\)/.exec(label)?.[1] ?? "";
+  return scenarios.find((s) => s.originalTitle === original)?.number ?? null;
 }
 
-/** Scenario number for a roll on the scenario table; the second dice is only read when the row needs it. */
+/** Scenario number for a roll of two dice on the scenario table (the dice are added, v1.20). */
 export function scenarioNumberForRoll(table: TableRow[], first: number, second: number): number | null {
-  const picks = table.find((row) => row.roll === first)?.picks ?? [];
-  return picks.find((pick) => second >= pick.from && second <= pick.to)?.number ?? null;
+  const total = first + second;
+  return table.find((row) => total >= row.from && total <= row.to)?.number ?? null;
 }
 
-/** Result of the scenario table that gives a scenario: "5", or "6 (1-3)" when a second dice is rolled. */
+/** Result of the scenario table that gives a scenario: "7", or "2-3" for a range. */
 export function scenarioTableResult(table: TableRow[], number: number): string {
-  for (const row of table) {
-    const pick = row.picks.find((p) => p.number === number);
-    if (pick === undefined) continue;
-    return row.picks.length === 1 ? String(row.roll) : `${row.roll} (${pick.from}-${pick.to})`;
-  }
-  return "";
+  const row = table.find((r) => r.number === number);
+  if (row === undefined) return "";
+  return row.from === row.to ? String(row.from) : `${row.from}-${row.to}`;
 }
 
 let cached: ScenarioChapter | null = null;

@@ -128,6 +128,21 @@
       "category": "01"
     },
     {
+      "vo": "1D12",
+      "vf": "1D12",
+      "category": "01"
+    },
+    {
+      "vo": "1D3",
+      "vf": "1D3",
+      "category": "01"
+    },
+    {
+      "vo": "1D6",
+      "vf": "1D6",
+      "category": "01"
+    },
+    {
       "vo": "1st Item",
       "vf": "1er objet",
       "category": "01"
@@ -245,21 +260,6 @@
     {
       "vo": "cost",
       "vf": "coût",
-      "category": "01"
-    },
-    {
-      "vo": "1D12",
-      "vf": "1D12",
-      "category": "01"
-    },
-    {
-      "vo": "1D3",
-      "vf": "1D3",
-      "category": "01"
-    },
-    {
-      "vo": "1D6",
-      "vf": "1D6",
       "category": "01"
     },
     {
@@ -638,6 +638,11 @@
       "category": "01"
     },
     {
+      "vo": "The Closest Enemy Fighter",
+      "vf": "Le combattant ennemi le plus proche",
+      "category": "01"
+    },
+    {
       "vo": "the Guild",
       "vf": "la Guilde",
       "category": "01"
@@ -893,6 +898,11 @@
       "category": "03"
     },
     {
+      "vo": "Banshee (keyword)",
+      "vf": "Banshee",
+      "category": "03"
+    },
+    {
       "vo": "Bat",
       "vf": "Chauve-souris",
       "category": "03"
@@ -1060,6 +1070,11 @@
     {
       "vo": "Wizard",
       "vf": "Magicien",
+      "category": "03"
+    },
+    {
+      "vo": "Wraith (keyword)",
+      "vf": "Spectre",
       "category": "03"
     },
     {
@@ -1723,6 +1738,11 @@
       "category": "06"
     },
     {
+      "vo": "chilled to the bone",
+      "vf": "glacé jusqu'aux os",
+      "category": "06"
+    },
+    {
       "vo": "climbing",
       "vf": "en train d'escalader",
       "category": "06"
@@ -1863,6 +1883,16 @@
       "category": "06"
     },
     {
+      "vo": "petrified",
+      "vf": "pétrifié",
+      "category": "06"
+    },
+    {
+      "vo": "phantom blade",
+      "vf": "lame fantôme",
+      "category": "06"
+    },
+    {
       "vo": "pit",
       "vf": "fosse",
       "category": "06"
@@ -1890,6 +1920,11 @@
     {
       "vo": "rotten insides",
       "vf": "entrailles pourries",
+      "category": "06"
+    },
+    {
+      "vo": "sentenced",
+      "vf": "condamné",
       "category": "06"
     },
     {
@@ -2328,6 +2363,11 @@
       "category": "08"
     },
     {
+      "vo": "Sweep",
+      "vf": "Fauchage",
+      "category": "08"
+    },
+    {
       "vo": "Two-handed",
       "vf": "À deux mains",
       "category": "08"
@@ -2678,6 +2718,11 @@
       "category": "11"
     },
     {
+      "vo": "burn score",
+      "vf": "score de combustion",
+      "category": "11"
+    },
+    {
       "vo": "chapel",
       "vf": "chapelle",
       "category": "11"
@@ -2713,8 +2758,18 @@
       "category": "11"
     },
     {
+      "vo": "Delayed",
+      "vf": "Retardé",
+      "category": "11"
+    },
+    {
       "vo": "Deployment",
       "vf": "Déploiement",
+      "category": "11"
+    },
+    {
+      "vo": "Disruptor",
+      "vf": "Perturbateur",
       "category": "11"
     },
     {
@@ -2788,8 +2843,23 @@
       "category": "11"
     },
     {
+      "vo": "pail of water",
+      "vf": "seau d'eau",
+      "category": "11"
+    },
+    {
       "vo": "pick up (treasure)",
       "vf": "ramasser",
+      "category": "11"
+    },
+    {
+      "vo": "pyre",
+      "vf": "bûcher",
+      "category": "11"
+    },
+    {
+      "vo": "pyre roll",
+      "vf": "jet de bûcher",
       "category": "11"
     },
     {
@@ -2830,6 +2900,26 @@
     {
       "vo": "reserve",
       "vf": "réserve",
+      "category": "11"
+    },
+    {
+      "vo": "Ritual Master",
+      "vf": "Maître du rituel",
+      "category": "11"
+    },
+    {
+      "vo": "Ritualist",
+      "vf": "Ritualiste",
+      "category": "11"
+    },
+    {
+      "vo": "ruined holding",
+      "vf": "possession en ruine",
+      "category": "11"
+    },
+    {
+      "vo": "rumour",
+      "vf": "rumeur",
       "category": "11"
     },
     {
@@ -2878,6 +2968,11 @@
       "category": "11"
     },
     {
+      "vo": "town square",
+      "vf": "place publique",
+      "category": "11"
+    },
+    {
       "vo": "treasure",
       "vf": "trésor",
       "category": "11"
@@ -2903,6 +2998,11 @@
       "category": "11"
     },
     {
+      "vo": "vault",
+      "vf": "chambre forte",
+      "category": "11"
+    },
+    {
       "vo": "victory conditions",
       "vf": "conditions de victoire",
       "category": "11"
@@ -2923,6 +3023,11 @@
       "category": "11"
     },
     {
+      "vo": "witch",
+      "vf": "sorcière",
+      "category": "11"
+    },
+    {
       "vo": "A Deadly Encounter",
       "vf": "Une rencontre mortelle",
       "category": "12"
@@ -2938,8 +3043,18 @@
       "category": "12"
     },
     {
+      "vo": "Burn the Witch",
+      "vf": "Brûlez la sorcière",
+      "category": "12"
+    },
+    {
       "vo": "Claim the Halls",
       "vf": "Revendiquer les salles",
+      "category": "12"
+    },
+    {
+      "vo": "Claim the Vaults",
+      "vf": "Revendiquer les chambres fortes",
       "category": "12"
     },
     {
@@ -2955,6 +3070,11 @@
     {
       "vo": "Death Marks",
       "vf": "Marques de mort",
+      "category": "12"
+    },
+    {
+      "vo": "Disruptor & Ritualist",
+      "vf": "Perturbateur et Ritualiste",
       "category": "12"
     },
     {
@@ -3023,6 +3143,11 @@
       "category": "12"
     },
     {
+      "vo": "Opening the Vaults",
+      "vf": "Ouvrir les chambres fortes",
+      "category": "12"
+    },
+    {
       "vo": "Picking up Treasure",
       "vf": "Ramasser un trésor",
       "category": "12"
@@ -3035,6 +3160,11 @@
     {
       "vo": "Ruined Halls",
       "vf": "Les Salles en ruine",
+      "category": "12"
+    },
+    {
+      "vo": "Rumours of Relics",
+      "vf": "Rumeurs de reliques",
       "category": "12"
     },
     {
@@ -3068,6 +3198,16 @@
       "category": "12"
     },
     {
+      "vo": "The Pyre Burns",
+      "vf": "Le bûcher brûle",
+      "category": "12"
+    },
+    {
+      "vo": "The Rumours",
+      "vf": "Les Rumeurs",
+      "category": "12"
+    },
+    {
       "vo": "To The Hit or the Hitter",
       "vf": "À la Proie ou au Tueur",
       "category": "12"
@@ -3080,6 +3220,11 @@
     {
       "vo": "A Brewing Storm",
       "vf": "L'orage menace",
+      "category": "13"
+    },
+    {
+      "vo": "A Chest of Silver",
+      "vf": "Un coffre d'argent",
       "category": "13"
     },
     {
@@ -3103,6 +3248,11 @@
       "category": "13"
     },
     {
+      "vo": "Arcane Wards",
+      "vf": "Protections arcaniques",
+      "category": "13"
+    },
+    {
       "vo": "Barricaded Holdout",
       "vf": "Retranchement barricadé",
       "category": "13"
@@ -3123,6 +3273,11 @@
       "category": "13"
     },
     {
+      "vo": "Blade in the Dark",
+      "vf": "Une lame dans les ténèbres",
+      "category": "13"
+    },
+    {
       "vo": "blaze",
       "vf": "brasier",
       "category": "13"
@@ -3130,6 +3285,11 @@
     {
       "vo": "Blood Frenzy",
       "vf": "Frénésie sanguinaire",
+      "category": "13"
+    },
+    {
+      "vo": "Cleansing Ritual",
+      "vf": "Rituel de purification",
       "category": "13"
     },
     {
@@ -3150,6 +3310,11 @@
     {
       "vo": "Cursed Coin",
       "vf": "Pièce maudite",
+      "category": "13"
+    },
+    {
+      "vo": "Dead of Night",
+      "vf": "Nuit noire",
       "category": "13"
     },
     {
@@ -3178,6 +3343,16 @@
       "category": "13"
     },
     {
+      "vo": "Eldritch Storm",
+      "vf": "Tempête occulte",
+      "category": "13"
+    },
+    {
+      "vo": "Empty",
+      "vf": "Vide",
+      "category": "13"
+    },
+    {
       "vo": "Empty All Along",
       "vf": "Vide depuis toujours",
       "category": "13"
@@ -3190,6 +3365,16 @@
     {
       "vo": "False Riches",
       "vf": "Fausses richesses",
+      "category": "13"
+    },
+    {
+      "vo": "Favour of the Gods",
+      "vf": "Faveur des dieux",
+      "category": "13"
+    },
+    {
+      "vo": "First to Arrive",
+      "vf": "Premiers arrivés",
       "category": "13"
     },
     {
@@ -3238,6 +3423,11 @@
       "category": "13"
     },
     {
+      "vo": "Howling Winds",
+      "vf": "Vents hurlants",
+      "category": "13"
+    },
+    {
       "vo": "inferno",
       "vf": "fournaise",
       "category": "13"
@@ -3245,6 +3435,11 @@
     {
       "vo": "Infested with Rot",
       "vf": "Infestée par la Pourriture",
+      "category": "13"
+    },
+    {
+      "vo": "Join the Ranks",
+      "vf": "Rejoindre les rangs",
       "category": "13"
     },
     {
@@ -3268,8 +3463,18 @@
       "category": "13"
     },
     {
+      "vo": "Opened Vault",
+      "vf": "Chambre forte ouverte",
+      "category": "13"
+    },
+    {
       "vo": "Outflank (twist)",
       "vf": "Débordement",
+      "category": "13"
+    },
+    {
+      "vo": "Pails of Water",
+      "vf": "Seaux d'eau",
       "category": "13"
     },
     {
@@ -3285,6 +3490,16 @@
     {
       "vo": "rain roll",
       "vf": "jet de pluie",
+      "category": "13"
+    },
+    {
+      "vo": "Red Moon Rises",
+      "vf": "La Lune rouge se lève",
+      "category": "13"
+    },
+    {
+      "vo": "Riches Galore",
+      "vf": "Richesses à foison",
       "category": "13"
     },
     {
@@ -3323,6 +3538,11 @@
       "category": "13"
     },
     {
+      "vo": "Stragglers",
+      "vf": "Retardataires",
+      "category": "13"
+    },
+    {
       "vo": "Stripped Hall",
       "vf": "Salle dépouillée",
       "category": "13"
@@ -3330,6 +3550,16 @@
     {
       "vo": "Surrounded on All Sides",
       "vf": "Encerclés de toutes parts",
+      "category": "13"
+    },
+    {
+      "vo": "The 1st Rumour is True",
+      "vf": "La 1re rumeur est vraie",
+      "category": "13"
+    },
+    {
+      "vo": "The 2nd Rumour is True",
+      "vf": "La 2e rumeur est vraie",
       "category": "13"
     },
     {
@@ -3343,6 +3573,11 @@
       "category": "13"
     },
     {
+      "vo": "The Curious Corpse",
+      "vf": "Le Cadavre curieux",
+      "category": "13"
+    },
+    {
       "vo": "The Forsaken Quarter",
       "vf": "Le Quartier abandonné",
       "category": "13"
@@ -3353,8 +3588,18 @@
       "category": "13"
     },
     {
+      "vo": "The Witch Speaks",
+      "vf": "La Sorcière parle",
+      "category": "13"
+    },
+    {
       "vo": "Thieves in the Dark",
       "vf": "Voleurs dans les ténèbres",
+      "category": "13"
+    },
+    {
+      "vo": "Thieves in the Night",
+      "vf": "Voleurs dans la nuit",
       "category": "13"
     },
     {
@@ -3385,6 +3630,11 @@
     {
       "vo": "Upturned Wagon",
       "vf": "Chariot renversé",
+      "category": "13"
+    },
+    {
+      "vo": "Vault Keys",
+      "vf": "Clés des chambres fortes",
       "category": "13"
     },
     {
@@ -4068,6 +4318,11 @@
       "category": "14"
     },
     {
+      "vo": "Skeleton, Thrall & Wraith Injury Table",
+      "vf": "Table des blessures des Squelettes, des Asservis et des Spectres",
+      "category": "14"
+    },
+    {
       "vo": "Skeletons & Thralls",
       "vf": "Squelettes et Asservis",
       "category": "14"
@@ -4125,6 +4380,11 @@
     {
       "vo": "Taking an Enemy Down",
       "vf": "Mettre un ennemi hors de combat",
+      "category": "14"
+    },
+    {
+      "vo": "tally",
+      "vf": "décompte",
       "category": "14"
     },
     {
@@ -4263,8 +4523,33 @@
       "category": "14"
     },
     {
+      "vo": "Amethyst High Mage",
+      "vf": "Haut mage d'améthyste",
+      "category": "15"
+    },
+    {
+      "vo": "Amethyst Mage",
+      "vf": "Mage d'améthyste",
+      "category": "15"
+    },
+    {
       "vo": "Assassin's Apprentice",
       "vf": "Apprenti assassin",
+      "category": "15"
+    },
+    {
+      "vo": "Banshee",
+      "vf": "Banshee",
+      "category": "15"
+    },
+    {
+      "vo": "Banshee Matriarch",
+      "vf": "Matriarche banshee",
+      "category": "15"
+    },
+    {
+      "vo": "Banshee Witch",
+      "vf": "Sorcière banshee",
       "category": "15"
     },
     {
@@ -4358,6 +4643,11 @@
       "category": "15"
     },
     {
+      "vo": "Executioner",
+      "vf": "Bourreau",
+      "category": "15"
+    },
+    {
       "vo": "Gargoyle",
       "vf": "Gargouille",
       "category": "15"
@@ -4365,6 +4655,11 @@
     {
       "vo": "Giant Rat",
       "vf": "Rat géant",
+      "category": "15"
+    },
+    {
+      "vo": "Grave Wretch",
+      "vf": "Misérable des tombes",
       "category": "15"
     },
     {
@@ -4453,6 +4748,11 @@
       "category": "15"
     },
     {
+      "vo": "Nachtwraiths",
+      "vf": "Spectres de la Nuit",
+      "category": "15"
+    },
+    {
       "vo": "Necromancer",
       "vf": "Nécromancien",
       "category": "15"
@@ -4493,6 +4793,11 @@
       "category": "15"
     },
     {
+      "vo": "Revenant Host",
+      "vf": "Légion de revenants",
+      "category": "15"
+    },
+    {
       "vo": "Rolling-Contraption",
       "vf": "Engin roulant",
       "category": "15"
@@ -4508,6 +4813,16 @@
       "category": "15"
     },
     {
+      "vo": "Shade",
+      "vf": "Ombre",
+      "category": "15"
+    },
+    {
+      "vo": "Skeleton Guard",
+      "vf": "Garde squelette",
+      "category": "15"
+    },
+    {
       "vo": "Skeleton Warrior",
       "vf": "Guerrier squelette",
       "category": "15"
@@ -4520,6 +4835,11 @@
     {
       "vo": "Sparkseer's Apprentice",
       "vf": "Apprenti artificier",
+      "category": "15"
+    },
+    {
+      "vo": "Spectral Horseman",
+      "vf": "Cavalier spectral",
       "category": "15"
     },
     {
@@ -4548,6 +4868,11 @@
       "category": "15"
     },
     {
+      "vo": "warden",
+      "vf": "gardien",
+      "category": "15"
+    },
+    {
       "vo": "Witch Hunter",
       "vf": "Chasseur de sorcières",
       "category": "15"
@@ -4555,6 +4880,21 @@
     {
       "vo": "Witch Hunter's Apprentice",
       "vf": "Apprenti chasseur de sorcières",
+      "category": "15"
+    },
+    {
+      "vo": "Wraith",
+      "vf": "Spectre",
+      "category": "15"
+    },
+    {
+      "vo": "Wraith Champion",
+      "vf": "Champion spectre",
+      "category": "15"
+    },
+    {
+      "vo": "Wraith Lord",
+      "vf": "Seigneur spectre",
       "category": "15"
     },
     {
@@ -4573,6 +4913,11 @@
       "category": "16"
     },
     {
+      "vo": "Amethyst Scholars",
+      "vf": "Érudits d'améthyste",
+      "category": "16"
+    },
+    {
       "vo": "Aristocrats of Blood",
       "vf": "Aristocrates du sang",
       "category": "16"
@@ -4588,13 +4933,33 @@
       "category": "16"
     },
     {
+      "vo": "Collegiate of Sorcerers",
+      "vf": "Collège des sorciers",
+      "category": "16"
+    },
+    {
+      "vo": "Condemned Souls",
+      "vf": "Âmes condamnées",
+      "category": "16"
+    },
+    {
       "vo": "Disgraced Noble",
       "vf": "Noble déchu",
       "category": "16"
     },
     {
+      "vo": "Forsaken Convent",
+      "vf": "Couvent abandonné",
+      "category": "16"
+    },
+    {
       "vo": "Knights-Militant",
       "vf": "Chevaliers militants",
+      "category": "16"
+    },
+    {
+      "vo": "Massacred Hamlet",
+      "vf": "Hameau massacré",
       "category": "16"
     },
     {
@@ -4668,6 +5033,11 @@
       "category": "17"
     },
     {
+      "vo": "Abandoned Gaol",
+      "vf": "Geôle abandonnée",
+      "category": "17"
+    },
+    {
       "vo": "Add to the Collection",
       "vf": "Compléter la collection",
       "category": "17"
@@ -4675,6 +5045,16 @@
     {
       "vo": "Alms Box",
       "vf": "Tronc des aumônes",
+      "category": "17"
+    },
+    {
+      "vo": "Amethyst Lodestone",
+      "vf": "Pierre d'ancrage d'améthyste",
+      "category": "17"
+    },
+    {
+      "vo": "Anchored Spirit",
+      "vf": "Esprit ancré",
       "category": "17"
     },
     {
@@ -4688,13 +5068,33 @@
       "category": "17"
     },
     {
+      "vo": "Arcane Extraction",
+      "vf": "Extraction arcanique",
+      "category": "17"
+    },
+    {
       "vo": "Arcane Rivalry",
       "vf": "Rivalité arcanique",
       "category": "17"
     },
     {
+      "vo": "Armoured Vermin",
+      "vf": "Vermine cuirassée",
+      "category": "17"
+    },
+    {
       "vo": "Armourer",
       "vf": "Armurier",
+      "category": "17"
+    },
+    {
+      "vo": "armourer tally",
+      "vf": "décompte de l'armurier",
+      "category": "17"
+    },
+    {
+      "vo": "Astronomer's Tower",
+      "vf": "Tour de l'astronome",
       "category": "17"
     },
     {
@@ -4738,8 +5138,18 @@
       "category": "17"
     },
     {
+      "vo": "Blood Moon",
+      "vf": "Lune de sang",
+      "category": "17"
+    },
+    {
       "vo": "Breeding Pens",
       "vf": "Enclos d'élevage",
+      "category": "17"
+    },
+    {
+      "vo": "breeding tally",
+      "vf": "décompte d'élevage",
       "category": "17"
     },
     {
@@ -4758,6 +5168,11 @@
       "category": "17"
     },
     {
+      "vo": "Chandlery",
+      "vf": "Ciergerie",
+      "category": "17"
+    },
+    {
       "vo": "Chapter House",
       "vf": "Maison capitulaire",
       "category": "17"
@@ -4770,6 +5185,11 @@
     {
       "vo": "Circle the Skies Above",
       "vf": "Tournoyer dans les cieux",
+      "category": "17"
+    },
+    {
+      "vo": "Clear Moon",
+      "vf": "Lune claire",
       "category": "17"
     },
     {
@@ -4803,6 +5223,11 @@
       "category": "17"
     },
     {
+      "vo": "Death Sentence",
+      "vf": "Sentence de mort",
+      "category": "17"
+    },
+    {
       "vo": "Demonic Ally",
       "vf": "Allié démoniaque",
       "category": "17"
@@ -4820,6 +5245,11 @@
     {
       "vo": "Dilapidated Manor",
       "vf": "Manoir délabré",
+      "category": "17"
+    },
+    {
+      "vo": "Disenchantment Hall",
+      "vf": "Salle de désenchantement",
       "category": "17"
     },
     {
@@ -4845,6 +5275,11 @@
     {
       "vo": "Exhumed Crypt",
       "vf": "Crypte exhumée",
+      "category": "17"
+    },
+    {
+      "vo": "Ferryman",
+      "vf": "Passeur",
       "category": "17"
     },
     {
@@ -4908,6 +5343,11 @@
       "category": "17"
     },
     {
+      "vo": "hive tally",
+      "vf": "décompte de l'essaim",
+      "category": "17"
+    },
+    {
       "vo": "Hive-spawn",
       "vf": "Engeance de l'essaim",
       "category": "17"
@@ -4915,6 +5355,16 @@
     {
       "vo": "Holy Relics",
       "vf": "Saintes reliques",
+      "category": "17"
+    },
+    {
+      "vo": "Horde of Wraiths",
+      "vf": "Horde de spectres",
+      "category": "17"
+    },
+    {
+      "vo": "House of Mercy",
+      "vf": "Maison de la miséricorde",
       "category": "17"
     },
     {
@@ -4938,6 +5388,11 @@
       "category": "17"
     },
     {
+      "vo": "kennels tally",
+      "vf": "décompte du chenil",
+      "category": "17"
+    },
+    {
       "vo": "Lethal Concoctions",
       "vf": "Concoctions mortelles",
       "category": "17"
@@ -4945,6 +5400,11 @@
     {
       "vo": "Living Saints",
       "vf": "Saints vivants",
+      "category": "17"
+    },
+    {
+      "vo": "Lunar Eclipse",
+      "vf": "Éclipse de lune",
       "category": "17"
     },
     {
@@ -5003,6 +5463,11 @@
       "category": "17"
     },
     {
+      "vo": "Old Village Hall",
+      "vf": "Vieille salle communale",
+      "category": "17"
+    },
+    {
       "vo": "Opulent Manor",
       "vf": "Manoir opulent",
       "category": "17"
@@ -5018,8 +5483,18 @@
       "category": "17"
     },
     {
+      "vo": "Oubliette",
+      "vf": "Oubliette",
+      "category": "17"
+    },
+    {
       "vo": "Patch 'em Up",
       "vf": "Rafistolage",
+      "category": "17"
+    },
+    {
+      "vo": "Place of Gathering",
+      "vf": "Lieu de rassemblement",
       "category": "17"
     },
     {
@@ -5073,8 +5548,18 @@
       "category": "17"
     },
     {
+      "vo": "Scrap-heap Armourer",
+      "vf": "Armurier de ferraille",
+      "category": "17"
+    },
+    {
       "vo": "Scry Ancient Scrolls",
       "vf": "Scruter les parchemins anciens",
+      "category": "17"
+    },
+    {
+      "vo": "Scry the Firmament",
+      "vf": "Scruter le firmament",
       "category": "17"
     },
     {
@@ -5093,6 +5578,11 @@
       "category": "17"
     },
     {
+      "vo": "Skeleton Guard (rule)",
+      "vf": "Garde squelette",
+      "category": "17"
+    },
+    {
       "vo": "Smuggler's Den",
       "vf": "Repaire de contrebandiers",
       "category": "17"
@@ -5100,6 +5590,11 @@
     {
       "vo": "Sorcerous Study",
       "vf": "Étude de la sorcellerie",
+      "category": "17"
+    },
+    {
+      "vo": "Spare Organs",
+      "vf": "Organes de rechange",
       "category": "17"
     },
     {
@@ -5143,6 +5638,16 @@
       "category": "17"
     },
     {
+      "vo": "The Candlemaker's Work",
+      "vf": "L'ouvrage du cirier",
+      "category": "17"
+    },
+    {
+      "vo": "The Oubliette's Prisoner",
+      "vf": "Le prisonnier de l'oubliette",
+      "category": "17"
+    },
+    {
       "vo": "Treasure of the Crypt",
       "vf": "Trésor de la crypte",
       "category": "17"
@@ -5168,6 +5673,11 @@
       "category": "17"
     },
     {
+      "vo": "Veiled Moon",
+      "vf": "Lune voilée",
+      "category": "17"
+    },
+    {
       "vo": "Venerate Living Saints",
       "vf": "Vénérer les Saints vivants",
       "category": "17"
@@ -5183,14 +5693,39 @@
       "category": "17"
     },
     {
+      "vo": "Wailing Lamentations",
+      "vf": "Lamentations plaintives",
+      "category": "17"
+    },
+    {
+      "vo": "Warden Chambers",
+      "vf": "Chambres des gardiens",
+      "category": "17"
+    },
+    {
+      "vo": "Wardens",
+      "vf": "Gardiens",
+      "category": "17"
+    },
+    {
       "vo": "Warlock's Den",
       "vf": "Antre du sorcier",
+      "category": "17"
+    },
+    {
+      "vo": "Waterway Passage",
+      "vf": "Passage par les canaux",
       "category": "17"
     },
     {
       "vo": "Woodland Estate",
       "vf": "Domaine forestier",
       "category": "17"
+    },
+    {
+      "vo": "Assassin List",
+      "vf": "Liste des Assassins",
+      "category": "18"
     },
     {
       "vo": "Champion List",
@@ -5243,6 +5778,11 @@
       "category": "18"
     },
     {
+      "vo": "Horseman List",
+      "vf": "Liste des Cavaliers",
+      "category": "18"
+    },
+    {
       "vo": "Main List",
       "vf": "Liste principale",
       "category": "18"
@@ -5278,6 +5818,11 @@
       "category": "18"
     },
     {
+      "vo": "Spectral Armoury",
+      "vf": "Armurerie spectrale",
+      "category": "18"
+    },
+    {
       "vo": "Vermin Armoury",
       "vf": "Armurerie des Vermineux",
       "category": "18"
@@ -5300,6 +5845,16 @@
     {
       "vo": "Wizard List",
       "vf": "Liste des Magiciens",
+      "category": "18"
+    },
+    {
+      "vo": "Wraith List",
+      "vf": "Liste des Spectres",
+      "category": "18"
+    },
+    {
+      "vo": "Wretch List",
+      "vf": "Liste des Misérables",
       "category": "18"
     },
     {
@@ -5398,8 +5953,18 @@
       "category": "19"
     },
     {
+      "vo": "Ensorcelled Scythe",
+      "vf": "Faux ensorcelée",
+      "category": "19"
+    },
+    {
       "vo": "Ensorcelled Weapon",
       "vf": "Arme ensorcelée",
+      "category": "19"
+    },
+    {
+      "vo": "Executioner's Axe",
+      "vf": "Hache du bourreau",
       "category": "19"
     },
     {
@@ -5410,6 +5975,11 @@
     {
       "vo": "Great Club",
       "vf": "Grand gourdin",
+      "category": "19"
+    },
+    {
+      "vo": "Great Club/Warhammer",
+      "vf": "Grand gourdin/Marteau de guerre",
       "category": "19"
     },
     {
@@ -5513,6 +6083,11 @@
       "category": "19"
     },
     {
+      "vo": "Scythe",
+      "vf": "Faux",
+      "category": "19"
+    },
+    {
       "vo": "Spark-Drill",
       "vf": "Foreuse à étincelles",
       "category": "19"
@@ -5528,6 +6103,16 @@
       "category": "19"
     },
     {
+      "vo": "Spectral Claws",
+      "vf": "Griffes spectrales",
+      "category": "19"
+    },
+    {
+      "vo": "Spectral Touch",
+      "vf": "Toucher spectral",
+      "category": "19"
+    },
+    {
       "vo": "Stone Talons",
       "vf": "Serres de pierre",
       "category": "19"
@@ -5535,6 +6120,11 @@
     {
       "vo": "Sword",
       "vf": "Épée",
+      "category": "19"
+    },
+    {
+      "vo": "Trampling Hooves",
+      "vf": "Sabots piétinants",
       "category": "19"
     },
     {
@@ -5608,6 +6198,16 @@
       "category": "20"
     },
     {
+      "vo": "Cursed Crossbow",
+      "vf": "Arbalète maudite",
+      "category": "20"
+    },
+    {
+      "vo": "Ensorcelled Throwing Stars",
+      "vf": "Étoiles de jet ensorcelées",
+      "category": "20"
+    },
+    {
       "vo": "Fire Bombs",
       "vf": "Bombes incendiaires",
       "category": "20"
@@ -5643,13 +6243,13 @@
       "category": "20"
     },
     {
-      "vo": "Longbow",
-      "vf": "Arc long",
+      "vo": "Long Rifle",
+      "vf": "Fusil long",
       "category": "20"
     },
     {
-      "vo": "Long Rifle",
-      "vf": "Fusil long",
+      "vo": "Longbow",
+      "vf": "Arc long",
       "category": "20"
     },
     {
@@ -5828,6 +6428,16 @@
       "category": "22"
     },
     {
+      "vo": "Cursed Candelabra",
+      "vf": "Candélabre maudit",
+      "category": "22"
+    },
+    {
+      "vo": "Dark Hourglass",
+      "vf": "Sablier sombre",
+      "category": "22"
+    },
+    {
       "vo": "Deepwood Boots",
       "vf": "Bottes de Boisprofond",
       "category": "22"
@@ -5948,6 +6558,11 @@
       "category": "22"
     },
     {
+      "vo": "Mortuary Candle",
+      "vf": "Cierge mortuaire",
+      "category": "22"
+    },
+    {
       "vo": "Net",
       "vf": "Filet",
       "category": "22"
@@ -6013,6 +6628,11 @@
       "category": "22"
     },
     {
+      "vo": "Silver Bullets",
+      "vf": "Balles d'argent",
+      "category": "22"
+    },
+    {
       "vo": "Silver Locket",
       "vf": "Médaillon en argent",
       "category": "22"
@@ -6020,6 +6640,11 @@
     {
       "vo": "Smoke Bomb",
       "vf": "Bombe fumigène",
+      "category": "22"
+    },
+    {
+      "vo": "Spectral Banner",
+      "vf": "Bannière spectrale",
       "category": "22"
     },
     {
@@ -6068,8 +6693,18 @@
       "category": "22"
     },
     {
+      "vo": "Twilight Lantern",
+      "vf": "Lanterne crépusculaire",
+      "category": "22"
+    },
+    {
       "vo": "Von Zikmund Pocketwatch",
       "vf": "Montre de gousset Von Zikmund",
+      "category": "22"
+    },
+    {
+      "vo": "Warding Wisps",
+      "vf": "Feux follets protecteurs",
       "category": "22"
     },
     {
@@ -6133,6 +6768,11 @@
       "category": "23"
     },
     {
+      "vo": "Chill To The Bone",
+      "vf": "Glacé jusqu'aux os",
+      "category": "23"
+    },
+    {
       "vo": "Consecrated Ground",
       "vf": "Terre consacrée",
       "category": "23"
@@ -6178,6 +6818,11 @@
       "category": "23"
     },
     {
+      "vo": "Eldritch Moonlight",
+      "vf": "Clair de lune occulte",
+      "category": "23"
+    },
+    {
       "vo": "Erupting Sores",
       "vf": "Plaies éruptives",
       "category": "23"
@@ -6185,6 +6830,11 @@
     {
       "vo": "Ethereal Armour",
       "vf": "Armure éthérée",
+      "category": "23"
+    },
+    {
+      "vo": "Fell Wind",
+      "vf": "Vent funeste",
       "category": "23"
     },
     {
@@ -6218,6 +6868,11 @@
       "category": "23"
     },
     {
+      "vo": "Infernal Flames",
+      "vf": "Flammes infernales",
+      "category": "23"
+    },
+    {
       "vo": "Lore of Blessed Maggots",
       "vf": "Domaine des Asticots bénis",
       "category": "23"
@@ -6243,6 +6898,16 @@
       "category": "23"
     },
     {
+      "vo": "Lore of the Dark Moon",
+      "vf": "Domaine de la Lune sombre",
+      "category": "23"
+    },
+    {
+      "vo": "Lore of the Pale Moon",
+      "vf": "Domaine de la Lune pâle",
+      "category": "23"
+    },
+    {
       "vo": "Lore of the Saints",
       "vf": "Domaine des Saints",
       "category": "23"
@@ -6250,6 +6915,31 @@
     {
       "vo": "Lore of the Under-Tunnels",
       "vf": "Domaine des Tunnels profonds",
+      "category": "23"
+    },
+    {
+      "vo": "Pale Light Blessing",
+      "vf": "Bénédiction de la lumière pâle",
+      "category": "23"
+    },
+    {
+      "vo": "Petrify",
+      "vf": "Pétrification",
+      "category": "23"
+    },
+    {
+      "vo": "Phantasmal Mist",
+      "vf": "Brume fantasmagorique",
+      "category": "23"
+    },
+    {
+      "vo": "Phantom Blade",
+      "vf": "Lame fantôme",
+      "category": "23"
+    },
+    {
+      "vo": "Piercing Shard",
+      "vf": "Éclat perforant",
       "category": "23"
     },
     {
@@ -6333,6 +7023,11 @@
       "category": "23"
     },
     {
+      "vo": "Spectral Summons",
+      "vf": "Convocation spectrale",
+      "category": "23"
+    },
+    {
       "vo": "Spray of Vomit",
       "vf": "Gerbe de vomi",
       "category": "23"
@@ -6353,6 +7048,16 @@
       "category": "23"
     },
     {
+      "vo": "transference amount",
+      "vf": "montant de transfert",
+      "category": "23"
+    },
+    {
+      "vo": "Transference of Essence",
+      "vf": "Transfert d'essence",
+      "category": "23"
+    },
+    {
       "vo": "Tunnel from Below",
       "vf": "Tunnel venu d'en bas",
       "category": "23"
@@ -6365,6 +7070,11 @@
     {
       "vo": "Umbral Vortex",
       "vf": "Vortex d'ombre",
+      "category": "23"
+    },
+    {
+      "vo": "Will o' Wisps",
+      "vf": "Feux follets",
       "category": "23"
     },
     {
@@ -6488,8 +7198,18 @@
       "category": "24"
     },
     {
+      "vo": "Fade from Existence",
+      "vf": "S'effacer de l'existence",
+      "category": "24"
+    },
+    {
       "vo": "Fast Learner",
       "vf": "Apprend vite",
+      "category": "24"
+    },
+    {
+      "vo": "Feed on Pain",
+      "vf": "Se nourrir de la douleur",
       "category": "24"
     },
     {
@@ -6508,13 +7228,33 @@
       "category": "24"
     },
     {
+      "vo": "Ghastly Visage",
+      "vf": "Visage effroyable",
+      "category": "24"
+    },
+    {
+      "vo": "Gifts Beyond the Grave",
+      "vf": "Dons d'outre-tombe",
+      "category": "24"
+    },
+    {
       "vo": "Great Weapon Master",
       "vf": "Maître des grandes armes",
       "category": "24"
     },
     {
+      "vo": "Impervious to Steel",
+      "vf": "Insensible à l'acier",
+      "category": "24"
+    },
+    {
       "vo": "Impetuous",
       "vf": "Impétueux",
+      "category": "24"
+    },
+    {
+      "vo": "Incorporeal",
+      "vf": "Incorporel",
       "category": "24"
     },
     {
@@ -6533,8 +7273,18 @@
       "category": "24"
     },
     {
+      "vo": "Lead the Procession",
+      "vf": "Mener la procession",
+      "category": "24"
+    },
+    {
       "vo": "Leech Blood",
       "vf": "Drain de sang",
+      "category": "24"
+    },
+    {
+      "vo": "Lingering Essence",
+      "vf": "Essence persistante",
       "category": "24"
     },
     {
@@ -6558,6 +7308,11 @@
       "category": "24"
     },
     {
+      "vo": "Mighty Apparitions",
+      "vf": "Puissantes apparitions",
+      "category": "24"
+    },
+    {
       "vo": "Old Dogs",
       "vf": "Vieux briscards",
       "category": "24"
@@ -6565,6 +7320,11 @@
     {
       "vo": "Ordained of the Cloister",
       "vf": "Ordonnés du Cloître",
+      "category": "24"
+    },
+    {
+      "vo": "Phantom Strike",
+      "vf": "Frappe fantôme",
       "category": "24"
     },
     {
@@ -6583,6 +7343,11 @@
       "category": "24"
     },
     {
+      "vo": "Reaper",
+      "vf": "Faucheur",
+      "category": "24"
+    },
+    {
       "vo": "Relentless Attacker",
       "vf": "Attaquant implacable",
       "category": "24"
@@ -6598,6 +7363,11 @@
       "category": "24"
     },
     {
+      "vo": "Rise from Below",
+      "vf": "Surgir d'en bas",
+      "category": "24"
+    },
+    {
       "vo": "Rite of Contagion",
       "vf": "Rite de contagion",
       "category": "24"
@@ -6610,6 +7380,11 @@
     {
       "vo": "Shepherd the Afflicted",
       "vf": "Guider les affligés",
+      "category": "24"
+    },
+    {
+      "vo": "Shepherd the Lost",
+      "vf": "Guider les égarés",
       "category": "24"
     },
     {
@@ -6630,6 +7405,11 @@
     {
       "vo": "Soldier's Cunning",
       "vf": "Ruse de soldat",
+      "category": "24"
+    },
+    {
+      "vo": "Spectral Guardian",
+      "vf": "Gardien spectral",
       "category": "24"
     },
     {
@@ -6718,6 +7498,11 @@
       "category": "25"
     },
     {
+      "vo": "Banshee Scream",
+      "vf": "Cri de banshee",
+      "category": "25"
+    },
+    {
       "vo": "Bat Wings",
       "vf": "Ailes de chauve-souris",
       "category": "25"
@@ -6735,6 +7520,11 @@
     {
       "vo": "Bloodline Mutations",
       "vf": "Mutations de lignée",
+      "category": "25"
+    },
+    {
+      "vo": "Dark Magic",
+      "vf": "Magie sombre",
       "category": "25"
     },
     {
@@ -6763,8 +7553,18 @@
       "category": "25"
     },
     {
+      "vo": "Ethereal (special rule)",
+      "vf": "Éthéré",
+      "category": "25"
+    },
+    {
       "vo": "Guild Magic",
       "vf": "Magie de la Guilde",
+      "category": "25"
+    },
+    {
+      "vo": "Hollow Existence",
+      "vf": "Existence creuse",
       "category": "25"
     },
     {
@@ -6775,6 +7575,16 @@
     {
       "vo": "Hulking Form",
       "vf": "Carrure massive",
+      "category": "25"
+    },
+    {
+      "vo": "Immortal Champion",
+      "vf": "Champion immortel",
+      "category": "25"
+    },
+    {
+      "vo": "Immortal Lord",
+      "vf": "Seigneur immortel",
       "category": "25"
     },
     {
@@ -6803,6 +7613,11 @@
       "category": "25"
     },
     {
+      "vo": "Master of Dark Magic",
+      "vf": "Maître de la magie sombre",
+      "category": "25"
+    },
+    {
       "vo": "Master of Dark Spellcraft",
       "vf": "Maître du sombre art de la magie",
       "category": "25"
@@ -6813,6 +7628,11 @@
       "category": "25"
     },
     {
+      "vo": "Master of Pale Magic",
+      "vf": "Maître de la magie pâle",
+      "category": "25"
+    },
+    {
       "vo": "Master of Plague Magic",
       "vf": "Maître de la magie de peste",
       "category": "25"
@@ -6820,6 +7640,11 @@
     {
       "vo": "Master of Spellcraft",
       "vf": "Maître de l'art de la magie",
+      "category": "25"
+    },
+    {
+      "vo": "Master's Bidding",
+      "vf": "Aux ordres du maître",
       "category": "25"
     },
     {
@@ -6835,6 +7660,11 @@
     {
       "vo": "One-cut, One-kill",
       "vf": "Un coup, un mort",
+      "category": "25"
+    },
+    {
+      "vo": "Pale Magic",
+      "vf": "Magie pâle",
       "category": "25"
     },
     {
@@ -6855,6 +7685,11 @@
     {
       "vo": "Recite Holy Litanies",
       "vf": "Réciter les litanies sacrées",
+      "category": "25"
+    },
+    {
+      "vo": "Ride Them Down",
+      "vf": "Piétinez-les !",
       "category": "25"
     },
     {
@@ -6915,6 +7750,11 @@
     {
       "vo": "Trained Duellist",
       "vf": "Duelliste entraîné",
+      "category": "25"
+    },
+    {
+      "vo": "Uncanny Dodge",
+      "vf": "Esquive surnaturelle",
       "category": "25"
     },
     {
@@ -7150,6 +7990,11 @@
     {
       "vo": "Explore the City",
       "vf": "Explorer la Cité",
+      "category": "27"
+    },
+    {
+      "vo": "Factions of the City",
+      "vf": "Les factions de la Cité",
       "category": "27"
     },
     {

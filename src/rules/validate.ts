@@ -200,7 +200,13 @@ function checkWargear(
     const lists = index.listPrices.get(w.id);
     if (!profile.allowedWargearLists.some((l) => lists?.has(l) === true))
       push("wargear.notAllowed", { wargear: w.id }, id);
-    if (profile.category === "henchman" && lists?.has("champion") === true)
+    // v1.20: an item of the Champion List that a list of the Henchman's own scroll also holds is his to take
+    // (Ancient Banner in the Skeleton Warrior List, Cursed Candelabra in the Wretch List; A66).
+    if (
+      profile.category === "henchman" &&
+      lists?.has("champion") === true &&
+      !profile.allowedWargearLists.some((l) => l !== "champion" && lists.has(l))
+    )
       push("henchman.championItem", { wargear: w.id }, id);
   }
 

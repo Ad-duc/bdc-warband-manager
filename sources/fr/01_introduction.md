@@ -2,7 +2,7 @@
 
 Par Sam Pearson
 
-Version de test v1.11
+Version de test v1.20
 
 > Sentez-vous le vent sur votre visage, voyageur ?
 >
@@ -34,9 +34,9 @@ La première page du document indique son **numéro de version** (à partir de 1
 
 En plus de ce document, vous aurez besoin d'imprimer quelques exemplaires de la **feuille de bande** (*Warband Roster*), que vous trouverez en téléchargement séparé. Elle est indispensable pour y consigner tous les renseignements sur votre bande (*warband*).
 
-### Aide de jeu (*Quick Reference Sheet*)
+### Aide de jeu (*Reminder Sheet*)
 
-Le dernier document disponible en téléchargement est l'**aide de jeu** (*Quick Reference Sheet*). Elle regorge de rappels sur toutes les règles les plus importantes dont les joueurs ont besoin quand ils livrent des batailles. Pensez donc à en imprimer au moins un exemplaire, et de préférence deux.
+Le dernier document disponible en téléchargement est l'**aide de jeu** (*Reminder Sheet*). Elle regorge de rappels sur toutes les règles les plus importantes dont les joueurs ont besoin quand ils livrent des batailles. Pensez donc à en imprimer au moins un exemplaire, et de préférence deux.
 
 ### Rejoignez la communauté (*Join the Community*)
 
@@ -70,7 +70,7 @@ Ces batailles sont reliées en un récit continu appelé **campagne**, où l'iss
 
 Pour jouer à Black Death City, vous aurez besoin des éléments suivants :
 
-- **Des figurines :** les combattants (*fighter*) de la bande (*warband*) d'un joueur sont représentés par des figurines. Le jeu est conçu pour des figurines à l'échelle 25mm-30mm. Une fois qu'un joueur a choisi la faction dont sa bande (*warband*) est issue, il peut utiliser n'importe quelles figurines appropriées de sa collection pour représenter les combattants (*fighter*). Les combattants (*fighter*) de taille humaine devraient être montés sur un socle de 25mm à 40mm. Les combattants (*fighter*) plus grands (comme les Ogres mercenaires (*Mercenary Ogre*) et autres brutes) peuvent être montés sur un socle de 40mm à 60mm. Les socles peuvent être ronds ou carrés.
+- **Des figurines :** les combattants (*fighter*) de la bande (*warband*) d'un joueur sont représentés par des figurines. Le jeu est conçu pour des figurines à l'échelle 25mm-30mm. Une fois qu'un joueur a choisi la faction dont sa bande (*warband*) est issue, il peut utiliser n'importe quelles figurines appropriées de sa collection pour représenter les combattants (*fighter*). Les combattants (*fighter*) de taille humaine devraient être montés sur un socle de 25mm à 40mm. Les combattants (*fighter*) plus grands (comme les Ogres mercenaires (*Mercenary Ogre*) et autres brutes) devraient être montés sur un socle de 40mm à 60mm. Les socles peuvent être ronds ou carrés.
 
 - **Un champ de bataille (*battlefield*) et des décors (*terrain*) :** le jeu est conçu pour être joué sur un champ de bataille (*battlefield*) de 36 pouces sur 36 pouces (3 pieds sur 3 pieds), mais il peut aussi fonctionner sur un champ de bataille (*battlefield*) de 30 pouces sur 44 pouces. Ce sont deux formats standards, utilisés dans d'autres jeux, et l'on trouve à la vente un large choix de tapis de jeu.
 
@@ -90,14 +90,15 @@ Pour jouer à Black Death City, vous aurez besoin des éléments suivants :
 
   Le gabarit de flamme (*flame template*) sert pour les attaques (*attack*) de feu. Il a la forme d'une larme de 8" de long.
 
-## Les Factions (*The Factions*)
+## Les factions de la Cité (*Factions of the City*)
 
-[Illustration : quatre blasons, chacun accompagné du nom d'une faction.]
+[Illustration : cinq blasons, chacun accompagné du nom d'une faction.]
 
 - Mercenaires de la Guilde (*Guild Mercenaries*)
 - Vermineux (*Verminkin*)
 - Cabales de la Mort (*Death Covens*)
 - Le Cloître gangrené (*The Blighted Cloister*)
+- Spectres de la Nuit (*Nachtwraiths*)
 
 ## Comment utiliser ce livre... (*How to use this book...*)
 
@@ -147,6 +148,13 @@ Le dernier chapitre est rempli de tables et de tableaux de référence rapide. U
 | Recruit a Warband | Recruter une bande | Structure du livre |
 | Version Numbers | Numéros de version | Structure du livre |
 
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| Factions of the City | Les factions de la Cité | Structure du livre |
+| Nachtwraiths | Spectres de la Nuit | Factions et combattants |
+
 ## Notes du traducteur
 
 Les numéros de page sont ceux imprimés dans la VO v1.11 (la couverture n'est pas numérotée).
@@ -169,3 +177,6 @@ Les numéros de page sont ceux imprimés dans la VO v1.11 (la couverture n'est p
 - p. 6 : le "Chapter 5 - Campaigns" présenté ici existe depuis la v1.10 (fichier `12_campagne.md`).
 - p. 2 (v1.10) : la rubrique "Et ensuite ?" annonce désormais de nouvelles factions (huit au total) ; la mention du journal des modifications du site disparaît de "Numéros de version".
 - p. 2 à 6 (v1.11) : corrections de ponctuation et d'orthographe de la VO ("venture within the City", "burned-down", "the game: how measuring works"), sans effet en VF.
+- p. 2 (v1.20) : la feuille de rappel s'appelle désormais "Reminder Sheet" partout (ex "Quick Reference Sheet") : même VF, "aide de jeu".
+- p. 4 (v1.20) : la page des blasons, intitulée "Factions of the City", passe avant le matériel et compte un cinquième blason, celui des Spectres de la Nuit (*Nachtwraiths*), dont le nom est imprimé deux fois. L'ordre de la VF n'est pas modifié.
+- p. 5 (v1.20) : les grands combattants "should be mounted" (ex "might be mounted") sur un socle de 40mm à 60mm : "devraient". Les dimensions s'écrivent "25-30mm", "25-40mm", "40-60mm" et les titres de la liste se terminent par un point : sans effet en VF.

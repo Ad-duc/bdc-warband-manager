@@ -44,7 +44,7 @@ La campagne propose de nombreux objets ésotériques. Les **curiosités** (*curi
 
 **Une fin spectaculaire (*A Climatic End*)**
 
-Quand les joueurs sont prêts à conclure la campagne, différents arcs de fin peuvent être joués ; chacun clôt le récit de Black Death City de façon spectaculaire et couronne le vainqueur de la campagne.
+Quand les joueurs sont prêts à conclure la campagne, différents arcs de campagne peuvent être joués ; chacun clôt le récit de Black Death City de façon spectaculaire et couronne le vainqueur de la campagne.
 
 ## Jouer la campagne (*Playing the Campaign*)
 
@@ -563,14 +563,14 @@ Les Bêtes (*Beast*), les Démons (*Demon*) et les Morts-vivants (*Undead*) sont
 
 ### Autres tables de blessures (*Other Injury Tables*)
 
-Les Bêtes (*Beast*), les Squelettes (*Skeleton*), les Asservis (*Thrall*) et les Démons (*Demon*) n'effectuent pas leurs jets de blessure (*injury roll*) sur la table des blessures (*Injury Table*) normale : lancez plutôt les dés sur la table appropriée ci-dessous.
+Les Bêtes (*Beast*), les Squelettes (*Skeleton*), les Asservis (*Thrall*), les Spectres (*Wraith*) et les Démons (*Demon*) n'effectuent pas leurs jets de blessure (*injury roll*) sur la table des blessures (*Injury Table*) normale : lancez plutôt les dés sur la table appropriée ci-dessous.
 
 | 1D6 | Table des blessures des Bêtes (*Beast Injury Table*) |
 |---|---|
 | 1-2 | **Tué (*Killed*) :** le combattant (*fighter*) est tué (*killed*). |
 | 3-6 | **Rétablissement complet (*Full Recovery*) :** le combattant (*fighter*) obtient un rétablissement complet (*full recovery*). |
 
-| 1D6 | Table des blessures des Squelettes et des Asservis (*Skeleton & Thrall Injury Table*) |
+| 1D6 | Table des blessures des Squelettes, des Asservis et des Spectres (*Skeleton, Thrall & Wraith Injury Table*) |
 |---|---|
 | 1 | **Repos éternel (*Laid to Rest*) :** *la créature morte-vivante est défaite.* Traitez ce résultat comme tué (*killed*). |
 | 2-6 | **Rétablissement complet (*Full Recovery*) :** *le combattant ne subit aucun effet durable.* Traitez ce résultat comme un rétablissement complet (*full recovery*). |
@@ -646,9 +646,9 @@ Chaque combattant (*fighter*) gagne de l'expérience (*experience*) à cette ét
 
 Les combattants (*fighter*) peuvent gagner de l'**expérience bonus** (*bonus experience*) de nombreuses sources, la plus courante étant les règles du scénario. Chaque fois qu'un combattant gagne de l'expérience bonus, les règles indiquent qui y a droit et combien d'expérience est gagnée.
 
-**Asservis et Bêtes (*Thralls & Beasts*)**
+**Bêtes (*Beasts*)**
 
-Les Asservis (*Thrall*) et les Bêtes (*Beast*) ne gagnent pas d'expérience (*experience*) et ne gagnent donc jamais de rang (*rank*). Ignorez toute expérience qu'un Asservi ou une Bête gagnerait.
+Les Bêtes (*Beast*) ne gagnent pas d'expérience (*experience*) et ne gagnent donc jamais de rang (*rank*). Ignorez toute expérience qu'une Bête gagnerait.
 
 ### Jets de progression (*Advancement Rolls*)
 
@@ -1608,8 +1608,8 @@ Par exemple, si vous obtenez 3 puis 1 sur la table "Lames des Saints", la Lame l
 | 1 | Sanctifié (*The Hallowed*) | Elle possède le trait d'arme (*weapon trait*) Garde (*Guard*). | Défenseur (*Defender*) | Elle possède le trait d'arme (*weapon trait*) Contre-charge (*Brace*). |
 | 2 | de vif-argent (*The Quicksilver*) | Portez la valeur d'Attaques (*Attacks*) à 4. | Châtieur (*Smiter*) | Elle possède le trait d'arme (*weapon trait*) Contondant (*Bludgeon*). |
 | 3 | d'argent (*The Argent*) | Augmentez de 1 la valeur de Perforation (*Rend*). | Grande lame (*Greatblade*) | Elle possède les traits d'armes (*weapon trait*) À deux mains (*Two-handed*) et Encombrant (*Unwieldy*). Augmentez de 1 les valeurs de Dégâts (*Damage*) et de Dégâts critiques (*Critical Damage*). |
-| 4 | Juste (*The Righteous*) | Augmentez de 1 la valeur de Dégâts critiques (*Critical Damage*). | Exorcisme (*Exorcism*) | Règle spéciale : **Exorcisme (*Exorcism*) :** vous pouvez relancer (*re-roll*) les jets d'attaque (*attack roll*) de 1 naturel pour les attaques qui ciblent un Mort-vivant (*Undead*). |
-| 5 | Pieux (*The Pious*) | Règle spéciale : **Pieux (*Pious*) :** un combattant (*fighter*) ne peut pas être empoisonné (*poisoned*) tant qu'il est équipé de cette arme. | Fléau des démons (*Demonsbane*) | Règle spéciale : **Fléau des démons (*Demonsbane*) :** vous pouvez relancer (*re-roll*) les jets d'attaque (*attack roll*) de 1 naturel pour les attaques qui ciblent un Démon (*Demon*). |
+| 4 | Juste (*The Righteous*) | Augmentez de 1 la valeur de Dégâts critiques (*Critical Damage*). | Exorcisme (*Exorcism*) | Règle spéciale : **Exorcisme (*Exorcism*) :** vous pouvez relancer (*re-roll*) les jets d'attaque (*attack roll*) de 1 naturel pour les attaques effectuées avec cette arme qui ciblent un Mort-vivant (*Undead*). |
+| 5 | Pieux (*The Pious*) | Règle spéciale : **Pieux (*Pious*) :** un combattant (*fighter*) ne peut pas être empoisonné (*poisoned*) tant qu'il est équipé de cette arme. | Fléau des démons (*Demonsbane*) | Règle spéciale : **Fléau des démons (*Demonsbane*) :** vous pouvez relancer (*re-roll*) les jets d'attaque (*attack roll*) de 1 naturel pour les attaques effectuées avec cette arme qui ciblent un Démon (*Demon*). |
 | 6 | Béni des Saints (*The Saint-blessed*) | Règle spéciale : **Béni des Saints (*Saint-blessed*) :** chaque fois qu'un combattant (*fighter*) équipé de cette arme est activé, il peut être soigné (*heal*) de 1 point de vie (*life point*). | Martyr | Règle spéciale : **Martyr :** si un combattant (*fighter*) équipé de cette arme est mis hors de combat (*taken down*) pendant une action d'Attaque au corps à corps (*Melee Attack action*), il n'est mis hors de combat qu'à la fin de l'action et peut continuer à attaquer et à parer. |
 
 ### Lames de la ruine (*Blades of Ruination*)
@@ -1620,7 +1620,7 @@ Par exemple, si vous obtenez 3 puis 1 sur la table "Lames des Saints", la Lame l
 | 2 | Maudite (*The Accursed*) | Elle possède le trait d'arme (*weapon trait*) Poison. | Faucheuse (*Reaper*) | Portez la valeur d'Attaques (*Attacks*) à 4. |
 | 3 | Impie (*The Unholy*) | Augmentez de 1 la valeur de Perforation (*Rend*). | Grande lame (*Greatblade*) | Elle possède les traits d'armes (*weapon trait*) À deux mains (*Two-handed*) et Encombrant (*Unwieldy*). Augmentez de 1 les valeurs de Dégâts (*Damage*) et de Dégâts critiques (*Critical Damage*). |
 | 4 | Frénétique (*The Frenzied*) | Règle spéciale : **Frénétique (*Frenzied*) :** ajoutez 3 aux jets de charge (*charge roll*) des combattants (*fighter*) équipés de cette arme. | Blasphème (*Blasphemy*) | Augmentez de 1 la valeur de Dégâts critiques (*Critical Damage*). |
-| 5 | Voilée (*The Shrouded*) | Règle spéciale : **Voilée (*Shrouded*) :** soustrayez 1 aux jets d'attaque (*attack roll*) au corps à corps qui ciblent un combattant (*fighter*) équipé de cette arme. | Tueuse de sorciers (*Witchslayer*) | Règle spéciale : **Tueuse de sorciers (*Witchslayer*) :** vous pouvez relancer (*re-roll*) les jets d'attaque (*attack roll*) de 1 naturel pour les attaques qui ciblent un Magicien (*Wizard*) ou un Prêtre (*Priest*). |
+| 5 | Voilée (*The Shrouded*) | Règle spéciale : **Voilée (*Shrouded*) :** soustrayez 1 aux jets d'attaque (*attack roll*) au corps à corps qui ciblent un combattant (*fighter*) équipé de cette arme. | Tueuse de sorciers (*Witchslayer*) | Règle spéciale : **Tueuse de sorciers (*Witchslayer*) :** vous pouvez relancer (*re-roll*) les jets d'attaque (*attack roll*) de 1 naturel pour les attaques effectuées avec cette arme qui ciblent un Magicien (*Wizard*) ou un Prêtre (*Priest*). |
 | 6 | Forgée par la peste (*The Plaguewrought*) | Règle spéciale : **Forgée par la peste (*Plaguewrought*) :** quand vous effectuez un jet de blessure (*injury roll*) pour un combattant (*fighter*) mis hors de combat (*taken down*) avec cette arme, il gagne 1 niveau de Pourriture noire (*level of Black Rot*) en plus du jet de blessure. | Buveuse d'âmes (*Soul-drinker*) | Règle spéciale : **Buveuse d'âmes (*Soul-drinker*) :** chaque fois qu'une attaque effectuée avec cette arme obtient une touche critique (*critical hit*), le combattant (*fighter*) équipé de cette arme est soigné (*heal*) de 1 point de vie (*life point*). |
 
 **Rappels des traits d'armes (*Weapon Trait Reminders*)**
@@ -1639,6 +1639,13 @@ Voir les règles complètes aux pages xx-xx.
 | À deux mains (*Two-handed*) | 1 par combattant. Pas d'attaque de main secondaire |
 | Encombrant (*Unwieldy*) | -1 aux jets d'attaque |
 | Contournement (*Wrap*) | Ne peut ni parer ni être parée |
+
+Ajouts de la mise à jour v1.20 :
+
+| VO | VF | Catégorie |
+|---|---|---|
+| Skeleton, Thrall & Wraith Injury Table | Table des blessures des Squelettes, des Asservis et des Spectres | Campagne et feuille de bande |
+| Wraith | Spectre | Types de combattants et mots-clés |
 
 ## Notes du traducteur
 
@@ -1688,3 +1695,9 @@ Pages imprimées de la VO v1.10 (page du PDF moins 1).
 - p. 157 et 158 (v1.11) : babioles : la Montre de gousset Von Zikmund cassée passe du résultat 16 au résultat 12 et les quatre objets suivants reculent d'un rang. Les prix restent attachés au rang (2D6, 3D6, 1D6x5, 2D6x5, 3D6x5 pa) : chaque objet change donc de prix. La table et les fiches portent désormais le même nom.
 - p. 163 (v1.11) : "Reliques et valeur de bande" : l'encadré dit désormais "Do include the cost of relics", ce qui confirme la décision du 09/11/2026.
 - p. 137 à 170 (v1.11) : le chapitre est décalé de 4 pages. Corrections de la VO sans effet en VF : "A Climactic End", "taken down" à l'étape 2, "fewer than 5 Henchmen", "A Treasure Hoard", "If the total is 15 or more", "equal to or greater than", "whichever", "lost souls stir" et une trentaine de fautes d'orthographe ou de ponctuation.
+- Les notes marquées (v1.20) citent les pages imprimées de la VO v1.20 : le chapitre commence 24 pages plus loin qu'en v1.11 (p. 161).
+- p. 162 (v1.20) : "different campaign arcs" remplace "different ending arcs" : "arcs de campagne".
+- p. 173 (v1.20) : les Spectres (*Wraith*) effectuent leurs jets de blessure sur la table des Squelettes et des Asservis, renommée "Skeleton, Thrall & Wraith Injury Table".
+- p. 174 (v1.20) : la rubrique "Thralls & Beasts" devient "Beasts" : seuls les combattants Bêtes sont privés d'expérience par cette rubrique. Les Asservis des Cabales de la Mort et le Misérable des tombes le sont désormais par leur règle spéciale Existence creuse (*Hollow Existence*).
+- p. 182 (v1.20) : le Tonique de soin passe en tête de page, sans changement de texte. La VO écrit désormais les multiplications avec le signe de la multiplication ("1D6x5" devient "1D6×5") : la VF garde "1D6x5".
+- p. 194 (v1.20) : Lame légendaire : Exorcisme, Fléau des démons et Tueuse de sorciers ne valent que pour les attaques "made with this weapon" ; la table des propriétés est remise en page.

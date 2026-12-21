@@ -1,0 +1,1831 @@
+{
+  "_header": {
+    "file": "src/data/nachtwraiths.json",
+    "role": "Nachtwraiths faction data: origins, strongholds, stronghold upgrades, fighters, Spectral Armoury, skills, spell lores",
+    "author": "Adrien Duclaud",
+    "created": "2026-12-06",
+    "license": "MIT for the file structure. Game content belongs to Sam Pearson (Black Death City)."
+  },
+  "schemaVersion": 1,
+  "id": "nachtwraiths",
+  "name": { "en": "Nachtwraiths", "fr": "Spectres de la Nuit" },
+  "description": {
+    "en": "The Black Rot unleashed a wave of death upon the City on a scale never before seen. Corpses were left piled in the streets to fester, and without the proper burial rites, some of these anguished souls lingered, tethered to the City by the suffering of their final moments.\nIn the days since the City's fall, its surviving inhabitants have learned to tread with care on nights when the moon shines clearly, for bands of restless spectres now prowl the streets, seeking vengeance and blood.\nNachtwraiths, as they are named, can take many forms, from the spirits of massacred villagers and executed prisoners to the souls of scholars who have delved too far into forbidden magics. These phantoms are bound to the City. Unable to find peace and slumber, they gather into bands to torment the living.",
+    "fr": "La Pourriture noire a déchaîné sur la Cité une vague de mort d'une ampleur jamais vue. Les cadavres ont été laissés en tas dans les rues, à pourrir, et, privées des rites funéraires qui leur étaient dus, certaines de ces âmes tourmentées se sont attardées, enchaînées à la Cité par la souffrance de leurs derniers instants.\nDepuis l'effondrement de la Cité, ses habitants survivants ont appris à avancer avec prudence les nuits où la lune brille d'un éclat clair, car des bandes de spectres sans repos rôdent désormais dans les rues, en quête de vengeance et de sang.\nLes Spectres de la Nuit, comme on les nomme, peuvent prendre bien des formes, des esprits de villageois massacrés et de prisonniers exécutés aux âmes d'érudits qui se sont aventurés trop loin dans les magies interdites. Ces fantômes sont liés à la Cité. Incapables de trouver la paix et le sommeil, ils se rassemblent en bandes pour tourmenter les vivants."
+  },
+  "armouryName": { "en": "Spectral Armoury", "fr": "Armurerie spectrale" },
+  "sourceRef": { "page": 143, "md": "13_nachtwraiths.md > Spectres de la Nuit" },
+  "assets": { "shield": "bouclier_nachtwraiths.webp", "accentColor": null },
+
+  "origins": [
+    {
+      "id": "massacred-hamlet",
+      "name": { "en": "Massacred Hamlet", "fr": "Hameau massacré" },
+      "flavour": {
+        "en": "A single case of infection was enough to condemn the inhabitants of this hamlet on the City's outskirts to death. Now its dead rise again, compelled by the injustice of their deaths to exact revenge upon the denizens of the City.",
+        "fr": "Un seul cas d'infection a suffi à condamner à mort les habitants de ce hameau des faubourgs de la Cité. Ses morts se relèvent à présent, poussés par l'injustice de leur trépas à se venger des habitants de la Cité."
+      },
+      "requiredLeaderId": "wraith-lord",
+      "strongholdId": "old-village-hall",
+      "specialRules": [],
+      "profileLimits": [],
+      "uncappedFighterIds": [],
+      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Hameau massacré" }
+    },
+    {
+      "id": "amethyst-scholars",
+      "name": { "en": "Amethyst Scholars", "fr": "Érudits d'améthyste" },
+      "flavour": {
+        "en": "Exiled from the Collegiate of Sorcerers for dabbling in the Necromantic arts. This sect of wizards sought to escape the Black Rot by transforming themselves into immortal wraiths.",
+        "fr": "Exilée du Collège des sorciers pour avoir touché aux arts nécromantiques, cette secte de magiciens a cherché à échapper à la Pourriture noire en se transformant en spectres immortels."
+      },
+      "requiredLeaderId": "amethyst-high-mage",
+      "strongholdId": "astronomers-tower",
+      "specialRules": [],
+      "profileLimits": [{ "fighterId": "amethyst-mage", "limit": 2 }],
+      "uncappedFighterIds": [],
+      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Érudits d'améthyste" }
+    },
+    {
+      "id": "condemned-souls",
+      "name": { "en": "Condemned Souls", "fr": "Âmes condamnées" },
+      "flavour": {
+        "en": "Bound to the spirit of the Executioner who took their mortal lives, this band of spectres has risen again. They follow their former executioner in a procession of death, seeking to claim the souls of the living and bind them to their ranks.",
+        "fr": "Liée à l'esprit du Bourreau qui lui a ôté la vie, cette bande de spectres s'est relevée. Elle suit son ancien bourreau dans une procession de mort, cherchant à s'emparer des âmes des vivants pour les lier à ses rangs."
+      },
+      "requiredLeaderId": "executioner",
+      "strongholdId": "abandoned-gaol",
+      "specialRules": [],
+      "profileLimits": [],
+      "uncappedFighterIds": [],
+      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Âmes condamnées" }
+    },
+    {
+      "id": "forsaken-convent",
+      "name": { "en": "Forsaken Convent", "fr": "Couvent abandonné" },
+      "flavour": {
+        "en": "The sisters of this convent had devoted their lives to tending the sick and comforting the dying. Denied medicine and provisions, they and their patients were left to starve and perish. The grief and anger born of this final tragedy has transformed them into banshees, cursed souls whose spiteful cries ring out into the night.",
+        "fr": "Les sœurs de ce couvent avaient consacré leur vie à soigner les malades et à réconforter les mourants. Privées de remèdes et de vivres, elles et leurs patients ont été abandonnés à la faim et à la mort. Le chagrin et la colère nés de cette ultime tragédie les ont transformées en banshees, des âmes maudites dont les cris haineux résonnent dans la nuit."
+      },
+      "requiredLeaderId": "banshee-matriarch",
+      "strongholdId": "house-of-mercy",
+      "specialRules": [],
+      "profileLimits": [{ "fighterId": "banshee-witch", "limit": 2 }],
+      "uncappedFighterIds": [],
+      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Couvent abandonné" }
+    }
+  ],
+
+  "strongholds": [
+    {
+      "id": "old-village-hall",
+      "name": { "en": "Old Village Hall", "fr": "Vieille salle communale" },
+      "flavour": {
+        "en": "On nights when the pale moon wanes, the glow of firelight pours from the windows of the old village hall, beckoning spirits from beyond the veil of death and drawing them into the realm of the living once more.",
+        "fr": "Les nuits où la lune pâle décroît, la lueur d'un feu se déverse par les fenêtres de la vieille salle communale. Elle appelle les esprits par-delà le voile de la mort et les attire de nouveau dans le royaume des vivants."
+      },
+      "rules": [
+        {
+          "id": "place-of-gathering",
+          "name": { "en": "Place of Gathering", "fr": "Lieu de rassemblement" },
+          "tag": null,
+          "text": {
+            "en": "In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Shade to your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver.",
+            "fr": "À l'étape 6 de la séquence d'après-bataille, lancez 2 dés. Si l'un des résultats est un 6, vous pouvez recruter une Ombre dans votre bande pour 0 pièce d'argent. Si les deux résultats sont des 6, vous pouvez recruter un Spectre dans votre bande pour 0 pièce d'argent."
+          }
+        },
+        {
+          "id": "horde-of-wraiths",
+          "name": { "en": "Horde of Wraiths", "fr": "Horde de spectres" },
+          "tag": null,
+          "text": {
+            "en": "When determining if your warband must make a flee test, you can ignore up to 3 Grave Wretches that are bloodied or taken down.",
+            "fr": "Quand vous déterminez si votre bande doit effectuer un test de déroute, vous pouvez ignorer jusqu'à 3 Misérables des tombes ensanglantés ou mis hors de combat."
+          }
+        }
+      ],
+      "trackers": [],
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Vieille salle communale" }
+    },
+    {
+      "id": "astronomers-tower",
+      "name": { "en": "Astronomer's Tower", "fr": "Tour de l'astronome" },
+      "flavour": {
+        "en": "As they did in life, the spectral denizens of this tower continue to study the night sky, seeking to understand how the moon governs the tides of necromantic magic.",
+        "fr": "Comme de leur vivant, les habitants spectraux de cette tour continuent d'étudier le ciel nocturne, cherchant à comprendre comment la lune gouverne les marées de la magie nécromantique."
+      },
+      "rules": [
+        {
+          "id": "scry-the-firmament",
+          "name": { "en": "Scry the Firmament", "fr": "Scruter le firmament" },
+          "tag": null,
+          "text": {
+            "en": "At the start of each battle, roll 4 dice. If you roll a double, a triple, a pair of doubles or a quadruple, resolve the following special rule:\n- [Double] Clear Moon: You can ignore the first miscast by a friendly Wizard this battle.\n- [Triple] Veiled Moon: In step 3 of the aftermath sequence, each friendly Wizard earns 10 bonus experience for each spell they critically cast this battle.\n- [Pair of Doubles] Blood Moon: Increase the Willpower value of each friendly Wizard by 1 for the rest of the campaign.\n- [Quadruple] Lunar Eclipse: Each friendly Wizard immediately learns a new signature spell.",
+            "fr": "Au début de chaque bataille, lancez 4 dés. Si vous obtenez un double, un triple, une paire de doubles ou un quadruple, résolvez la règle spéciale correspondante :\n- [Double] Lune claire : vous pouvez ignorer le premier fiasco d'un Magicien allié pendant cette bataille.\n- [Triple] Lune voilée : à l'étape 3 de la séquence d'après-bataille, chaque Magicien allié gagne 10 points d'expérience bonus pour chaque sort qu'il a lancé de façon critique pendant cette bataille.\n- [Paire de doubles] Lune de sang : augmentez de 1 la valeur de Volonté de chaque Magicien allié pour le reste de la campagne.\n- [Quadruple] Éclipse de lune : chaque Magicien allié apprend immédiatement un nouveau sort fétiche."
+          }
+        }
+      ],
+      "trackers": [],
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Tour de l'astronome" }
+    },
+    {
+      "id": "abandoned-gaol",
+      "name": { "en": "Abandoned Gaol", "fr": "Geôle abandonnée" },
+      "flavour": {
+        "en": "Scratched upon the stone walls of this old gaol are the names of every soul who has wronged the spirits that dwell within. Each name marks a sentence awaiting the judgement of the Executioner's axe.",
+        "fr": "Gravés sur les murs de pierre de cette vieille geôle figurent les noms de toutes les âmes qui ont fait du tort aux esprits qui y demeurent. Chaque nom est une sentence qui attend le jugement de la hache du Bourreau."
+      },
+      "rules": [
+        {
+          "id": "death-sentence",
+          "name": { "en": "Death Sentence", "fr": "Sentence de mort" },
+          "tag": null,
+          "text": {
+            "en": "In step 6 of the aftermath sequence, if you lost the battle, you can sentence 1 fighter in the enemy warband. Record their name on your warband roster, you can have any number of sentenced enemy fighters recorded on your warband roster.\nAdd 1 to hit rolls for melee attacks made by friendly fighters that target a sentenced enemy fighter. When a sentenced enemy fighter is taken down, they are no longer sentenced. Remove their record from your warband roster.",
+            "fr": "À l'étape 6 de la séquence d'après-bataille, si vous avez perdu la bataille, vous pouvez condamner 1 combattant de la bande ennemie. Notez son nom sur votre feuille de bande ; vous pouvez y noter n'importe quel nombre de combattants ennemis condamnés.\nAjoutez 1 aux jets pour toucher des attaques au corps à corps effectuées par des combattants alliés qui ciblent un combattant ennemi condamné. Quand un combattant ennemi condamné est mis hors de combat, il n'est plus condamné. Effacez son nom de votre feuille de bande."
+          }
+        }
+      ],
+      "trackers": [],
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Geôle abandonnée" }
+    },
+    {
+      "id": "house-of-mercy",
+      "name": { "en": "House of Mercy", "fr": "Maison de la miséricorde" },
+      "flavour": {
+        "en": "Set beneath the eastern hills on the City's outskirts, these ancient barrows have long stood silent. Now, rumours spread of the restless dead and an undead lord gathering his forgotten host, preparing to march upon the City once more.",
+        "fr": "Nichés sous les collines de l'est, aux abords de la Cité, ces tumulus anciens sont longtemps restés silencieux. Aujourd'hui, des rumeurs parlent de morts sans repos et d'un seigneur mort-vivant qui rassemble son armée oubliée et se prépare à marcher une fois encore sur la Cité."
+      },
+      "rules": [
+        {
+          "id": "wailing-lamentations",
+          "name": { "en": "Wailing Lamentations", "fr": "Lamentations plaintives" },
+          "tag": null,
+          "text": {
+            "en": "Each time a fighter in this warband is killed, every Banshee in this warband earns 10 additional bonus experience in step 3 of the aftermath sequence.",
+            "fr": "Chaque fois qu'un combattant de cette bande est tué, chaque Banshee de cette bande gagne 10 points d'expérience bonus supplémentaires à l'étape 3 de la séquence d'après-bataille."
+          }
+        }
+      ],
+      "trackers": [],
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Maison de la miséricorde" }
+    }
+  ],
+
+  "strongholdUpgrades": [
+    {
+      "id": "oubliette",
+      "name": { "en": "Oubliette", "fr": "Oubliette" },
+      "flavour": {
+        "en": "Something dwells within the darkness of the oubliette below your stronghold. It begs for release so it can torment the living. Will you grant it this mercy?",
+        "fr": "Quelque chose demeure dans les ténèbres de l'oubliette, sous votre repaire. Cette chose supplie qu'on la libère pour pouvoir tourmenter les vivants. Lui accorderez-vous cette grâce ?"
+      },
+      "rules": [
+        {
+          "id": "the-oubliettes-prisoner",
+          "name": { "en": "The Oubliette's Prisoner", "fr": "Le prisonnier de l'oubliette" },
+          "tag": null,
+          "text": {
+            "en": "In step 6 of the aftermath sequence, if your warband has fewer than 2 Brutes, roll a dice and add the result to an ongoing tally recorded on your warband roster. When the tally reaches 10 or more, the Oubliette's Prisoner clambers free, and you can recruit a Revenant Host to your warband for 0 silver. Once the prisoner clambers free, stop recording the tally.",
+            "fr": "À l'étape 6 de la séquence d'après-bataille, si votre bande compte moins de 2 Brutes, lancez un dé et ajoutez le résultat à un décompte tenu sur votre feuille de bande. Quand le décompte atteint 10 ou plus, le prisonnier de l'oubliette se hisse hors de sa geôle, et vous pouvez recruter une Légion de revenants dans votre bande pour 0 pièce d'argent. Une fois le prisonnier libre, cessez de tenir le décompte."
+          }
+        }
+      ],
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Oubliette" }
+    },
+    {
+      "id": "chandlery",
+      "name": { "en": "Chandlery", "fr": "Ciergerie" },
+      "flavour": {
+        "en": "The spirit of an old candlemaker works tirelessly, fashioning candles imbued with necromantic energy that wraiths can draw upon in battle.",
+        "fr": "L'esprit d'un vieux cirier travaille sans relâche à façonner des cierges imprégnés d'énergie nécromantique, dans laquelle les spectres peuvent puiser au combat."
+      },
+      "rules": [
+        {
+          "id": "the-candlemakers-work",
+          "name": { "en": "The Candlemaker's Work", "fr": "L'ouvrage du cirier" },
+          "tag": null,
+          "text": {
+            "en": "In step 6 of the aftermath sequence, you receive 1 Mortuary Candle (see below). Leaders and Champions can be equipped with it. It is a consumable item (see pg xx).",
+            "fr": "À l'étape 6 de la séquence d'après-bataille, vous recevez 1 Cierge mortuaire, voir ci-dessous. Les Chefs et les Champions peuvent en être équipés. C'est un objet consommable (voir p. xx)."
+          }
+        },
+        {
+          "id": "mortuary-candle",
+          "name": { "en": "Mortuary Candle", "fr": "Cierge mortuaire" },
+          "tag": null,
+          "text": {
+            "en": "Item, Consumable. Once per battle, you can re-roll an attack roll made for this fighter. This item cannot be sold.",
+            "fr": "Objet, consommable. Une fois par bataille, vous pouvez relancer un jet d'attaque effectué pour ce combattant. Cet objet ne peut pas être vendu."
+          }
+        }
+      ],
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Ciergerie" }
+    },
+    {
+      "id": "warden-chambers",
+      "name": { "en": "Warden Chambers", "fr": "Chambres des gardiens" },
+      "flavour": {
+        "en": "You seek out the skeletal remains of your Grave Wretches to house them within your stronghold and strengthen their necromantic bindings.",
+        "fr": "Vous recherchez les restes squelettiques de vos Misérables des tombes pour les abriter dans votre repaire et renforcer leurs liens nécromantiques."
+      },
+      "rules": [
+        {
+          "id": "wardens",
+          "name": { "en": "Wardens", "fr": "Gardiens" },
+          "tag": null,
+          "text": {
+            "en": "In step 6 of the aftermath sequence, you can pick 1 friendly Grave Wretch to become a warden. Your warband can have up to 3 wardens at any time. Wardens have the following profile: Move 5\", Blade 4+, Bow 6+, Armour 5+, Initiative 3, Willpower 3, Life 4.",
+            "fr": "À l'étape 6 de la séquence d'après-bataille, vous pouvez choisir 1 Misérable des tombes allié, qui devient un gardien. Votre bande peut compter jusqu'à 3 gardiens à la fois. Les gardiens ont le profil suivant : Mouvement 5\", Lame 4+, Arc 6+, Armure 5+, Initiative 3, Volonté 3, Vie 4."
+          }
+        }
+      ],
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Chambres des gardiens" }
+    },
+    {
+      "id": "ferryman",
+      "name": { "en": "Ferryman", "fr": "Passeur" },
+      "flavour": {
+        "en": "On moonlit nights, a phantom ferryman plies the City's canals, carrying any soul willing to pay his toll.",
+        "fr": "Les nuits de clair de lune, un passeur fantôme sillonne les canaux de la Cité et emporte toute âme prête à payer son obole."
+      },
+      "rules": [
+        {
+          "id": "waterway-passage",
+          "name": { "en": "Waterway Passage", "fr": "Passage par les canaux" },
+          "tag": null,
+          "text": {
+            "en": "Each aftermath sequence, you gain 1 exploration re-roll.",
+            "fr": "À chaque séquence d'après-bataille, vous gagnez 1 relance d'exploration."
+          }
+        }
+      ],
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Passeur" }
+    },
+    {
+      "id": "amethyst-lodestone",
+      "name": { "en": "Amethyst Lodestone", "fr": "Pierre d'ancrage d'améthyste" },
+      "flavour": {
+        "en": "Set upon the steeple of your stronghold, this rock of dark crystal acts as a powerful tether to banished souls.",
+        "fr": "Dressée sur le clocher de votre repaire, cette roche de cristal sombre retient puissamment les âmes bannies."
+      },
+      "rules": [
+        {
+          "id": "anchored-spirit",
+          "name": { "en": "Anchored Spirit", "fr": "Esprit ancré" },
+          "tag": null,
+          "text": {
+            "en": "In step 2 of the aftermath sequence you can re-roll 1 injury roll made for a friendly fighter.",
+            "fr": "À l'étape 2 de la séquence d'après-bataille, vous pouvez relancer 1 jet de blessure effectué pour un combattant allié."
+          }
+        }
+      ],
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Pierre d'ancrage d'améthyste" }
+    },
+    {
+      "id": "disenchantment-hall",
+      "name": { "en": "Disenchantment Hall", "fr": "Salle de désenchantement" },
+      "flavour": {
+        "en": "Your wretches are put to work, dismantling the trinkets of the living to fashion something of use.",
+        "fr": "Vos misérables sont mis au travail : ils démontent les babioles des vivants pour en tirer quelque chose d'utile."
+      },
+      "rules": [
+        {
+          "id": "arcane-extraction",
+          "name": { "en": "Arcane Extraction", "fr": "Extraction arcanique" },
+          "tag": null,
+          "text": {
+            "en": "Keep a tally on your warband roster of how many Curiosities you sell. In step 6 of the aftermath sequence, if the tally is 5 or more, you can pick 1 of the following items, then reset the tally to 0:\n- 3 Vials of Poison (pg xx)\n- Book of Funeral Rites (pg xx)\n- Writ of Sorcery (pg xx)\n- Ivory Memento Mori (pg xx)",
+            "fr": "Tenez sur votre feuille de bande le décompte des Curiosités que vous vendez. À l'étape 6 de la séquence d'après-bataille, si le décompte est de 5 ou plus, vous pouvez choisir 1 des lots d'objets suivants, puis remettre le décompte à 0 :\n- 3 Fioles de poison (p. xx)\n- Livre des rites funéraires (p. xx)\n- Parchemin de sorcellerie (p. xx)\n- Memento mori d'ivoire (p. xx)"
+          }
+        }
+      ],
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Salle de désenchantement" }
+    }
+  ],
+  "nameTable": null,
+
+  "fighters": [
+    {
+      "id": "wraith-lord",
+      "name": { "en": "Wraith Lord", "fr": "Seigneur spectre" },
+      "category": "leader",
+      "keywords": ["leader", "wraith", "undead", "fly"],
+      "cost": 145,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 4, "wl": 4, "lf": 6 },
+      "allowedWargearLists": ["wraith", "champion"],
+      "fixedWargearIds": [],
+      "startingExperience": { "base": 60, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 2, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "immortal-lord",
+          "name": { "en": "Immortal Lord", "fr": "Seigneur immortel" },
+          "tag": null,
+          "text": {
+            "en": "When this fighter is recruited, pick 2 skills for them.",
+            "fr": "Quand ce combattant est recruté, choisissez 2 compétences pour lui."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Wraith List and Champion List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Spectres et de la Liste des Champions de l'Armurerie spectrale."
+      },
+      "quote": {
+        "en": "Follow my lantern's light, and let the living know thy wrath.",
+        "fr": "Suivez la lumière de ma lanterne, et que les vivants connaissent votre courroux."
+      },
+      "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Seigneur spectre" }
+    },
+    {
+      "id": "executioner",
+      "name": { "en": "Executioner", "fr": "Bourreau" },
+      "category": "leader",
+      "keywords": ["leader", "mercenary", "human", "witch-hunter"],
+      "cost": 165,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 6 },
+      "allowedWargearLists": ["wraith", "champion"],
+      "fixedWargearIds": ["executioners-axe"],
+      "startingExperience": { "base": 60, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 1, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "immortal-champion",
+          "name": { "en": "Immortal Champion", "fr": "Champion immortel" },
+          "tag": null,
+          "text": {
+            "en": "When this fighter is recruited, pick 1 skill for them.",
+            "fr": "Quand ce combattant est recruté, choisissez 1 compétence pour lui."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter is equipped with an Executioner's Axe, (included in their recruit cost). This fighter can be equipped with wargear from the Wraith List and Champion List from the Spectral Armoury.",
+        "fr": "Ce combattant est équipé d'une Hache du bourreau, comprise dans son coût de recrutement. Il peut être équipé de l'équipement de la Liste des Spectres et de la Liste des Champions de l'Armurerie spectrale."
+      },
+      "quote": {
+        "en": "Thy judgement has come. Kneel before me.",
+        "fr": "Ton jugement est venu. Agenouille-toi devant moi."
+      },
+      "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Bourreau" }
+    },
+    {
+      "id": "amethyst-high-mage",
+      "name": { "en": "Amethyst High Mage", "fr": "Haut mage d'améthyste" },
+      "category": "leader",
+      "keywords": ["leader", "wraith", "undead", "wizard", "fly"],
+      "cost": 165,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 5, "lf": 5 },
+      "allowedWargearLists": ["champion", "practitioner"],
+      "fixedWargearIds": [],
+      "startingExperience": { "base": 60, "dice": "d6" },
+      "knownSpellLoreIds": ["lore-of-the-dark-moon"],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 2, "spellLoreId": "lore-of-the-dark-moon" },
+      "specialRules": [
+        {
+          "id": "master-of-dark-magic",
+          "name": { "en": "Master of Dark Magic", "fr": "Maître de la magie sombre" },
+          "tag": null,
+          "text": {
+            "en": "This fighter knows the Lore of the Dark Moon. When they are recruited, pick 2 spells from it to be their signature spells. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "fr": "Ce combattant connaît le Domaine de la Lune sombre. Quand il est recruté, choisissez 2 sorts de ce domaine : ils deviennent ses sorts fétiches. De plus, au début de chaque bataille, il prépare 1 sort aléatoire de ce domaine."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Champion List and the Practitioner List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Champions et de la Liste des Praticiens de l'Armurerie spectrale."
+      },
+      "quote": {
+        "en": "The body is merely a vessel for the soul.",
+        "fr": "Le corps n'est qu'un réceptacle pour l'âme."
+      },
+      "sourceRef": { "page": 156, "md": "13_nachtwraiths.md > Haut mage d'améthyste" }
+    },
+    {
+      "id": "banshee-matriarch",
+      "name": { "en": "Banshee Matriarch", "fr": "Matriarche banshee" },
+      "category": "leader",
+      "keywords": ["leader", "wraith", "undead", "wizard", "fly"],
+      "cost": 185,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 5, "lf": 6 },
+      "allowedWargearLists": ["champion", "practitioner"],
+      "fixedWargearIds": ["spectral-touch"],
+      "startingExperience": { "base": 60, "dice": "d6" },
+      "knownSpellLoreIds": ["lore-of-the-pale-moon"],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 2, "spellLoreId": "lore-of-the-pale-moon" },
+      "specialRules": [
+        {
+          "id": "master-of-pale-magic",
+          "name": { "en": "Master of Pale Magic", "fr": "Maître de la magie pâle" },
+          "tag": null,
+          "text": {
+            "en": "This fighter knows the Lore of the Pale Moon. When they are recruited, pick 2 spells from it to be their signature spells. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "fr": "Ce combattant connaît le Domaine de la Lune pâle. Quand il est recruté, choisissez 2 sorts de ce domaine : ils deviennent ses sorts fétiches. De plus, au début de chaque bataille, il prépare 1 sort aléatoire de ce domaine."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        },
+        {
+          "id": "banshee-scream",
+          "name": { "en": "Banshee Scream", "fr": "Cri de banshee" },
+          "tag": "action",
+          "text": {
+            "en": "The closest visible enemy fighter within 9\" is the target. Roll a dice for this fighter and add its Willpower value to the result. The commanding player of the target does the same for their fighter. If the result for this fighter is equal or higher than the result for the target, the target suffers 1D3 damage.",
+            "fr": "Le combattant ennemi visible le plus proche à 9\" ou moins est la cible. Lancez un dé pour ce combattant et ajoutez sa valeur de Volonté au résultat. Le joueur qui contrôle le combattant ciblé fait de même pour son combattant. Si le résultat de ce combattant est égal ou supérieur à celui de la cible, la cible subit 1D3 dégâts."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter is equipped with a Spectral Touch, (included in their recruit cost). They can be equipped with wargear from the Champion List and the Practitioner List from the Spectral Armoury.",
+        "fr": "Ce combattant est équipé d'un Toucher spectral, compris dans son coût de recrutement. Il peut être équipé de l'équipement de la Liste des Champions et de la Liste des Praticiens de l'Armurerie spectrale."
+      },
+      "quote": { "en": "Gather unto me, wayward spirits.", "fr": "Rassemblez-vous auprès de moi, esprits égarés." },
+      "sourceRef": { "page": 156, "md": "13_nachtwraiths.md > Matriarche banshee" }
+    },
+    {
+      "id": "amethyst-mage",
+      "name": { "en": "Amethyst Mage", "fr": "Mage d'améthyste" },
+      "category": "champion",
+      "keywords": ["champion", "wraith", "undead", "wizard", "fly"],
+      "cost": 120,
+      "limit": 1,
+      "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 4, "lf": 4 },
+      "allowedWargearLists": ["champion", "practitioner"],
+      "fixedWargearIds": [],
+      "startingExperience": { "base": 40, "dice": "d6" },
+      "knownSpellLoreIds": ["lore-of-the-dark-moon"],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 1, "spellLoreId": "lore-of-the-dark-moon" },
+      "specialRules": [
+        {
+          "id": "dark-magic",
+          "name": { "en": "Dark Magic", "fr": "Magie sombre" },
+          "tag": null,
+          "text": {
+            "en": "This fighter knows the Lore of the Dark Moon. When they are recruited, pick 1 spell from it to be their signature spell. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "fr": "Ce combattant connaît le Domaine de la Lune sombre. Quand il est recruté, choisissez 1 sort de ce domaine : il devient son sort fétiche. De plus, au début de chaque bataille, il prépare 1 sort aléatoire de ce domaine."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Champion List and the Practitioner List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Champions et de la Liste des Praticiens de l'Armurerie spectrale."
+      },
+      "quote": {
+        "en": "The veil between life and death thins below the waxing moon.",
+        "fr": "Le voile entre la vie et la mort s'amincit sous la lune croissante."
+      },
+      "sourceRef": { "page": 157, "md": "13_nachtwraiths.md > Mage d'améthyste" }
+    },
+    {
+      "id": "banshee-witch",
+      "name": { "en": "Banshee Witch", "fr": "Sorcière banshee" },
+      "category": "champion",
+      "keywords": ["champion", "wraith", "undead", "wizard", "fly"],
+      "cost": 145,
+      "limit": 1,
+      "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 3, "wl": 4, "lf": 5 },
+      "allowedWargearLists": ["champion", "practitioner"],
+      "fixedWargearIds": ["spectral-touch"],
+      "startingExperience": { "base": 40, "dice": "d6" },
+      "knownSpellLoreIds": ["lore-of-the-pale-moon"],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 1, "spellLoreId": "lore-of-the-pale-moon" },
+      "specialRules": [
+        {
+          "id": "pale-magic",
+          "name": { "en": "Pale Magic", "fr": "Magie pâle" },
+          "tag": null,
+          "text": {
+            "en": "This fighter knows the Lore of the Pale Moon. When they are recruited, pick 1 spell from it to be their signature spell. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "fr": "Ce combattant connaît le Domaine de la Lune pâle. Quand il est recruté, choisissez 1 sort de ce domaine : il devient son sort fétiche. De plus, au début de chaque bataille, il prépare 1 sort aléatoire de ce domaine."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        },
+        {
+          "id": "banshee-scream",
+          "name": { "en": "Banshee Scream", "fr": "Cri de banshee" },
+          "tag": "action",
+          "text": {
+            "en": "The closest visible enemy fighter within 9\" is the target. Roll a dice for this fighter and add its Willpower value to the result. The commanding player of the target does the same for their fighter. If the result for this fighter is equal or higher than the result for the target, the target suffers 1D3 damage.",
+            "fr": "Le combattant ennemi visible le plus proche à 9\" ou moins est la cible. Lancez un dé pour ce combattant et ajoutez sa valeur de Volonté au résultat. Le joueur qui contrôle le combattant ciblé fait de même pour son combattant. Si le résultat de ce combattant est égal ou supérieur à celui de la cible, la cible subit 1D3 dégâts."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter is equipped with a Spectral Touch, (included in their recruit cost). They can be equipped with wargear from the Champion List and the Practitioner List from the Spectral Armoury.",
+        "fr": "Ce combattant est équipé d'un Toucher spectral, compris dans son coût de recrutement. Il peut être équipé de l'équipement de la Liste des Champions et de la Liste des Praticiens de l'Armurerie spectrale."
+      },
+      "quote": { "en": "In pale moonlight, hear my song.", "fr": "Dans la pâle clarté de la lune, entends mon chant." },
+      "sourceRef": { "page": 157, "md": "13_nachtwraiths.md > Sorcière banshee" }
+    },
+    {
+      "id": "wraith-champion",
+      "name": { "en": "Wraith Champion", "fr": "Champion spectre" },
+      "category": "champion",
+      "keywords": ["champion", "mercenary", "human"],
+      "cost": 110,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 5 },
+      "allowedWargearLists": ["wraith", "champion"],
+      "fixedWargearIds": [],
+      "startingExperience": { "base": 40, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 1, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "immortal-champion",
+          "name": { "en": "Immortal Champion", "fr": "Champion immortel" },
+          "tag": null,
+          "text": {
+            "en": "When this fighter is recruited, pick 1 skill for them.",
+            "fr": "Quand ce combattant est recruté, choisissez 1 compétence pour lui."
+          }
+        },
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Wraith List and Champion List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Spectres et de la Liste des Champions de l'Armurerie spectrale."
+      },
+      "quote": { "en": "The harvest of souls has come.", "fr": "La moisson des âmes est venue." },
+      "sourceRef": { "page": 158, "md": "13_nachtwraiths.md > Champion spectre" }
+    },
+    {
+      "id": "wraith",
+      "name": { "en": "Wraith", "fr": "Spectre" },
+      "category": "henchman",
+      "keywords": ["henchman", "wraith", "undead", "fly"],
+      "cost": 70,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 4, "bw": 4, "ar": 5, "in": 3, "wl": 3, "lf": 4 },
+      "allowedWargearLists": ["wraith"],
+      "fixedWargearIds": [],
+      "startingExperience": { "base": 20, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Wraith List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Spectres de l'Armurerie spectrale."
+      },
+      "quote": { "en": "Let the living suffer.", "fr": "Que les vivants souffrent." },
+      "sourceRef": { "page": 158, "md": "13_nachtwraiths.md > Spectre" }
+    },
+    {
+      "id": "banshee",
+      "name": { "en": "Banshee", "fr": "Banshee" },
+      "category": "henchman",
+      "keywords": ["henchman", "wraith", "banshee", "undead", "fly"],
+      "cost": 90,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 4 },
+      "allowedWargearLists": [],
+      "fixedWargearIds": ["spectral-touch"],
+      "startingExperience": { "base": 20, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        },
+        {
+          "id": "banshee-scream",
+          "name": { "en": "Banshee Scream", "fr": "Cri de banshee" },
+          "tag": "action",
+          "text": {
+            "en": "The closest visible enemy fighter within 9\" is the target. Roll a dice for this fighter and add its Willpower value to the result. The commanding player of the target does the same for their fighter. If the result for this fighter is equal or higher than the result for the target, the target suffers 1D3 damage.",
+            "fr": "Le combattant ennemi visible le plus proche à 9\" ou moins est la cible. Lancez un dé pour ce combattant et ajoutez sa valeur de Volonté au résultat. Le joueur qui contrôle le combattant ciblé fait de même pour son combattant. Si le résultat de ce combattant est égal ou supérieur à celui de la cible, la cible subit 1D3 dégâts."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter is equipped with a Spectral Touch, (included in their recruit cost). They cannot be equipped with any other wargear.",
+        "fr": "Ce combattant est équipé d'un Toucher spectral, compris dans son coût de recrutement. Il ne peut être équipé d'aucun autre équipement."
+      },
+      "quote": { "en": "You shall know my sorrow...", "fr": "Tu connaîtras mon chagrin..." },
+      "sourceRef": { "page": 159, "md": "13_nachtwraiths.md > Banshee" }
+    },
+    {
+      "id": "grave-wretch",
+      "name": { "en": "Grave Wretch", "fr": "Misérable des tombes" },
+      "category": "henchman",
+      "keywords": ["henchman", "wraith", "undead", "fly"],
+      "cost": 30,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 5, "bw": 6, "ar": 6, "in": 2, "wl": 2, "lf": 3 },
+      "allowedWargearLists": ["wretch"],
+      "fixedWargearIds": [],
+      "startingExperience": { "base": 0, "dice": null },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        },
+        {
+          "id": "hollow-existence",
+          "name": { "en": "Hollow Existence", "fr": "Existence creuse" },
+          "tag": null,
+          "text": {
+            "en": "This fighter cannot:\n- Earn experience.\n- Make off-hand attacks.",
+            "fr": "Ce combattant ne peut pas :\n- Gagner d'expérience.\n- Effectuer d'attaques de main secondaire."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Wretch List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Misérables de l'Armurerie spectrale."
+      },
+      "quote": null,
+      "sourceRef": { "page": 159, "md": "13_nachtwraiths.md > Misérable des tombes" }
+    },
+    {
+      "id": "revenant-host",
+      "name": { "en": "Revenant Host", "fr": "Légion de revenants" },
+      "category": "brute",
+      "keywords": ["brute", "wraith", "undead", "fly"],
+      "cost": 145,
+      "limit": null,
+      "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 8 },
+      "allowedWargearLists": [],
+      "fixedWargearIds": ["spectral-claws"],
+      "startingExperience": { "base": 20, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter is equipped with Spectral Claws, (included in their recruit cost). They cannot be equipped with any other wargear.",
+        "fr": "Ce combattant est équipé de Griffes spectrales, comprises dans son coût de recrutement. Il ne peut être équipé d'aucun autre équipement."
+      },
+      "quote": { "en": "We rise as one.", "fr": "Nous nous levons comme un seul." },
+      "sourceRef": { "page": 160, "md": "13_nachtwraiths.md > Légion de revenants" }
+    },
+    {
+      "id": "spectral-horseman",
+      "name": { "en": "Spectral Horseman", "fr": "Cavalier spectral" },
+      "category": "brute",
+      "keywords": ["brute", "wraith", "undead", "fly"],
+      "cost": 130,
+      "limit": null,
+      "stats": { "mv": 8, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 6 },
+      "allowedWargearLists": ["horseman"],
+      "fixedWargearIds": ["trampling-hooves"],
+      "startingExperience": { "base": 20, "dice": "d6" },
+      "knownSpellLoreIds": [],
+      "recruitmentGrants": { "skills": 0, "fixedSkillIds": [], "spells": 0, "spellLoreId": null },
+      "specialRules": [
+        {
+          "id": "ethereal",
+          "name": { "en": "Ethereal", "fr": "Éthéré" },
+          "tag": null,
+          "text": {
+            "en": "Ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait.",
+            "fr": "Ignorez la valeur de Perforation des attaques qui ciblent ce combattant, sauf si l'arme a le trait d'arme Arcanique."
+          }
+        },
+        {
+          "id": "ride-them-down",
+          "name": { "en": "Ride Them Down", "fr": "Piétinez-les !" },
+          "tag": null,
+          "text": {
+            "en": "When this fighter makes a melee attack action, if it charged this activation, it attacks with its Trampling Hooves (see below), in addition to any other weapons.",
+            "fr": "Quand ce combattant effectue une action d'Attaque au corps à corps, s'il a chargé pendant cette activation, il attaque avec ses Sabots piétinants, voir ci-dessous, en plus de ses autres armes."
+          }
+        }
+      ],
+      "options": null,
+      "formOf": null,
+      "wargearText": {
+        "en": "This fighter can be equipped with wargear from the Horseman List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Cavaliers de l'Armurerie spectrale."
+      },
+      "quote": { "en": "Death rides this night.", "fr": "La mort chevauche cette nuit." },
+      "sourceRef": { "page": 160, "md": "13_nachtwraiths.md > Cavalier spectral" }
+    }
+  ],
+
+  "wargear": [
+    {
+      "id": "arcane-staff",
+      "name": { "en": "Arcane Staff", "fr": "Bâton arcanique" },
+      "kind": "melee",
+      "cost": 10,
+      "purchasable": true,
+      "profile": { "attacks": 2, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "arcane" }, { "key": "off-hand" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "axe",
+      "name": { "en": "Axe", "fr": "Hache" },
+      "kind": "melee",
+      "cost": 16,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -1, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "off-hand" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "club-mace-hammer",
+      "name": { "en": "Club/Mace/Hammer", "fr": "Gourdin/Masse/Marteau" },
+      "kind": "melee",
+      "cost": 14,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "bludgeon" }, { "key": "off-hand" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "dagger",
+      "name": { "en": "Dagger", "fr": "Dague" },
+      "kind": "melee",
+      "cost": 10,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "off-hand" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "ensorcelled-weapon",
+      "name": { "en": "Ensorcelled Weapon", "fr": "Arme ensorcelée" },
+      "kind": "melee",
+      "cost": 26,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -1, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "arcane" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": {
+        "en": "You can use any weapon to represent the Ensorcelled Weapon.",
+        "fr": "Vous pouvez utiliser n'importe quelle arme pour représenter l'Arme ensorcelée."
+      },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "executioners-axe",
+      "name": { "en": "Executioner's Axe", "fr": "Hache du bourreau" },
+      "kind": "melee",
+      "cost": 0,
+      "purchasable": false,
+      "profile": { "attacks": 3, "rend": -2, "damage": 2, "critDamage": "d3+2" },
+      "traits": [{ "key": "two-handed" }, { "key": "unwieldy" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "flail",
+      "name": { "en": "Flail", "fr": "Fléau" },
+      "kind": "melee",
+      "cost": 14,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "off-hand" }, { "key": "wrap" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "great-club-warhammer",
+      "name": { "en": "Great Club/Warhammer", "fr": "Grand gourdin/Marteau de guerre" },
+      "kind": "melee",
+      "cost": 38,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -1, "damage": 2, "critDamage": "d3+1" },
+      "traits": [{ "key": "bludgeon" }, { "key": "two-handed" }, { "key": "unwieldy" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "halberd",
+      "name": { "en": "Halberd", "fr": "Hallebarde" },
+      "kind": "melee",
+      "cost": 34,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -1, "damage": 1, "critDamage": "d3+1" },
+      "traits": [{ "key": "brace" }, { "key": "polearm" }, { "key": "two-handed" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "heavy-axe",
+      "name": { "en": "Heavy Axe", "fr": "Hache lourde" },
+      "kind": "melee",
+      "cost": 42,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -2, "damage": 2, "critDamage": "d3+1" },
+      "traits": [{ "key": "two-handed" }, { "key": "unwieldy" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "heavy-flail",
+      "name": { "en": "Heavy-Flail", "fr": "Fléau lourd" },
+      "kind": "melee",
+      "cost": 38,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -1, "damage": 2, "critDamage": "d3+1" },
+      "traits": [{ "key": "two-handed" }, { "key": "unwieldy" }, { "key": "wrap" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "scythe",
+      "name": { "en": "Scythe", "fr": "Faux" },
+      "kind": "melee",
+      "cost": 22,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3+1" },
+      "traits": [{ "key": "sweep" }, { "key": "two-handed" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "spear",
+      "name": { "en": "Spear", "fr": "Lance" },
+      "kind": "melee",
+      "cost": 16,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "brace" }, { "key": "polearm" }, { "key": "two-handed" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "spectral-claws",
+      "name": { "en": "Spectral Claws", "fr": "Griffes spectrales" },
+      "kind": "melee",
+      "cost": 0,
+      "purchasable": false,
+      "profile": { "attacks": 5, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "arcane" }, { "key": "natural-weapon" }, { "key": "poison" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "spectral-touch",
+      "name": { "en": "Spectral Touch", "fr": "Toucher spectral" },
+      "kind": "melee",
+      "cost": 0,
+      "purchasable": false,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "arcane" }, { "key": "natural-weapon" }, { "key": "poison" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "sword",
+      "name": { "en": "Sword", "fr": "Épée" },
+      "kind": "melee",
+      "cost": 18,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "guard" }, { "key": "off-hand" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "trampling-hooves",
+      "name": { "en": "Trampling Hooves", "fr": "Sabots piétinants" },
+      "kind": "melee",
+      "cost": 0,
+      "purchasable": false,
+      "profile": { "attacks": 2, "rend": 0, "damage": 1, "critDamage": "d3" },
+      "traits": [{ "key": "natural-weapon" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "zweihander",
+      "name": { "en": "Zweihander", "fr": "Espadon" },
+      "kind": "melee",
+      "cost": 42,
+      "purchasable": true,
+      "profile": { "attacks": 3, "rend": -1, "damage": 2, "critDamage": "d3+1" },
+      "traits": [{ "key": "guard" }, { "key": "two-handed" }, { "key": "unwieldy" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+    },
+    {
+      "id": "cursed-crossbow",
+      "name": { "en": "Cursed Crossbow", "fr": "Arbalète maudite" },
+      "kind": "ranged",
+      "cost": 30,
+      "purchasable": true,
+      "profile": { "range": 20, "attacks": 1, "rend": -1, "damage": 1, "critDamage": "d6" },
+      "traits": [{ "key": "arcane" }, { "key": "rare" }, { "key": "reload" }, { "key": "two-handed" }],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": 5,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": null,
+      "designerNote": null,
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes à distance" }
+    },
+    {
+      "id": "cursed-candelabra",
+      "name": { "en": "Cursed Candelabra", "fr": "Candélabre maudit" },
+      "kind": "item",
+      "cost": 15,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": ["held-item"],
+      "rarity": 1,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "Human and Demi-human fighters cannot heal while they are within 6\" of any fighters equipped with this item.",
+        "fr": "Les combattants Humains et Demi-humains ne peuvent pas être soignés tant qu'ils sont à 6\" ou moins d'un combattant équipé de cet objet."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Candélabre maudit" }
+    },
+    {
+      "id": "dark-hourglass",
+      "name": { "en": "Dark Hourglass", "fr": "Sablier sombre" },
+      "kind": "item",
+      "cost": 30,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": 1,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "Once per battle, this fighter can use this item during their activation. If they do so, they can make 1 additional move.",
+        "fr": "Une fois par bataille, ce combattant peut utiliser cet objet pendant son activation. Dans ce cas, il peut effectuer 1 Mouvement supplémentaire."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Sablier sombre" }
+    },
+    {
+      "id": "ensorcelled-bell",
+      "name": { "en": "Ensorcelled Bell", "fr": "Cloche ensorcelée" },
+      "kind": "item",
+      "cost": 10,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": 1,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "Once per battle, you can re-roll a miscast roll made for this fighter.",
+        "fr": "Une fois par bataille, vous pouvez relancer un jet de fiasco effectué pour ce combattant."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Cloche ensorcelée" }
+    },
+    {
+      "id": "grimoire",
+      "name": { "en": "Grimoire", "fr": "Grimoire" },
+      "kind": "item",
+      "cost": 15,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": 1,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "Once per battle, after this fighter has made a casting roll, you can re-roll the casting roll.",
+        "fr": "Une fois par bataille, après que ce combattant a effectué un jet de lancement, vous pouvez relancer le jet de lancement."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Grimoire" }
+    },
+    {
+      "id": "spectral-banner",
+      "name": { "en": "Spectral Banner", "fr": "Bannière spectrale" },
+      "kind": "item",
+      "cost": 25,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": ["held-item"],
+      "rarity": 1,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "While this fighter is on the battlefield, you can re-roll flee tests.\nYou can re-roll Willpower tests made by friendly fighters while they are within 12\" of this fighter and this fighter is visible to them.",
+        "fr": "Tant que ce combattant est sur le champ de bataille, vous pouvez relancer les tests de déroute.\nVous pouvez relancer les tests de Volonté effectués par les combattants alliés tant qu'ils sont à 12\" ou moins de ce combattant et que ce combattant est visible pour eux."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Bannière spectrale" }
+    },
+    {
+      "id": "twilight-lantern",
+      "name": { "en": "Twilight Lantern", "fr": "Lanterne crépusculaire" },
+      "kind": "item",
+      "cost": 4,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": ["held-item"],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "Worsen the Armour value of enemy Human and Demi-human fighters by 1 while they are engaged with any fighters equipped with this item.",
+        "fr": "Dégradez de 1 la valeur d'Armure des combattants ennemis Humains et Demi-humains tant qu'ils sont engagés avec un combattant équipé de cet objet."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Lanterne crépusculaire" }
+    },
+    {
+      "id": "warding-wisps",
+      "name": { "en": "Warding Wisps", "fr": "Feux follets protecteurs" },
+      "kind": "item",
+      "cost": 10,
+      "purchasable": true,
+      "profile": null,
+      "traits": [],
+      "armourValue": null,
+      "armourImprovement": 0,
+      "itemKeywords": [],
+      "rarity": null,
+      "requires": null,
+      "restrictions": [],
+      "grantsAttack": null,
+      "statModifiers": {},
+      "weaponImprovements": [],
+      "text": {
+        "en": "Once per battle, you can re-roll an armour roll made for this fighter.",
+        "fr": "Une fois par bataille, vous pouvez relancer un jet d'armure effectué pour ce combattant."
+      },
+      "designerNote": null,
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Feux follets protecteurs" }
+    }
+  ],
+
+  "armouryLists": [
+    {
+      "id": "wraith",
+      "name": { "en": "Wraith List", "fr": "Liste des Spectres" },
+      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Spectres" },
+      "entries": [
+        { "wargearId": "axe", "cost": 16 },
+        { "wargearId": "club-mace-hammer", "cost": 14 },
+        { "wargearId": "dagger", "cost": 10 },
+        { "wargearId": "flail", "cost": 14 },
+        { "wargearId": "great-club-warhammer", "cost": 38 },
+        { "wargearId": "heavy-axe", "cost": 42 },
+        { "wargearId": "heavy-flail", "cost": 38 },
+        { "wargearId": "scythe", "cost": 22 },
+        { "wargearId": "spear", "cost": 16 },
+        { "wargearId": "sword", "cost": 18 },
+        { "wargearId": "zweihander", "cost": 42 },
+        { "wargearId": "cursed-crossbow", "cost": 30 },
+        { "wargearId": "spectral-banner", "cost": 25 }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": { "en": "Champion List", "fr": "Liste des Champions" },
+      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Champions" },
+      "entries": [
+        { "wargearId": "cursed-candelabra", "cost": 15 },
+        { "wargearId": "dark-hourglass", "cost": 30 },
+        { "wargearId": "ensorcelled-bell", "cost": 10 },
+        { "wargearId": "grimoire", "cost": 15 },
+        { "wargearId": "twilight-lantern", "cost": 4 },
+        { "wargearId": "warding-wisps", "cost": 10 }
+      ]
+    },
+    {
+      "id": "practitioner",
+      "name": { "en": "Practitioner List", "fr": "Liste des Praticiens" },
+      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Praticiens" },
+      "entries": [
+        { "wargearId": "arcane-staff", "cost": 10 },
+        { "wargearId": "ensorcelled-weapon", "cost": 26 }
+      ]
+    },
+    {
+      "id": "wretch",
+      "name": { "en": "Wretch List", "fr": "Liste des Misérables" },
+      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Misérables" },
+      "entries": [
+        { "wargearId": "axe", "cost": 16 },
+        { "wargearId": "club-mace-hammer", "cost": 14 },
+        { "wargearId": "sword", "cost": 18 },
+        { "wargearId": "dagger", "cost": 10 },
+        { "wargearId": "flail", "cost": 18 },
+        { "wargearId": "cursed-candelabra", "cost": 25 }
+      ]
+    },
+    {
+      "id": "horseman",
+      "name": { "en": "Horseman List", "fr": "Liste des Cavaliers" },
+      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Cavaliers" },
+      "entries": [
+        { "wargearId": "scythe", "cost": 22 },
+        { "wargearId": "zweihander", "cost": 42 }
+      ]
+    }
+  ],
+
+  "skillTables": [
+    {
+      "id": "mighty-apparitions",
+      "name": { "en": "Mighty Apparitions", "fr": "Puissantes apparitions" },
+      "eligibility": {
+        "kind": "keywords",
+        "anyOf": [
+          ["wraith", "leader"],
+          ["wraith", "champion"]
+        ]
+      },
+      "eligibilityLabel": { "en": "Wraith Leaders and Champions only", "fr": "Chefs et Champions Spectres uniquement" },
+      "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Puissantes apparitions" },
+      "skills": [
+        {
+          "id": "phantom-strike",
+          "name": { "en": "Phantom Strike", "fr": "Frappe fantôme" },
+          "text": {
+            "en": "Once per battle, while this fighter is making melee attacks, after making the attack rolls, you can pick 1 of their critical hits. That critical hit cannot be parried.",
+            "fr": "Une fois par bataille, pendant que ce combattant effectue des attaques au corps à corps, après les jets d'attaque, vous pouvez choisir 1 de ses touches critiques. Cette touche critique ne peut pas être parée."
+          },
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Frappe fantôme" }
+        },
+        {
+          "id": "ghastly-visage",
+          "name": { "en": "Ghastly Visage", "fr": "Visage effroyable" },
+          "text": {
+            "en": "This fighter causes fear. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a Willpower test. If they fail, their activation immediately ends.\nEnemy fighters that also cause fear can ignore this rule.",
+            "fr": "Ce combattant cause la peur. Les combattants ennemis qui commencent leur activation engagés au corps à corps avec un combattant qui cause la peur doivent réussir un test de Volonté. S'ils le ratent, leur activation prend fin immédiatement.\nUn combattant ennemi qui cause la peur lui aussi peut ignorer cette règle."
+          },
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Visage effroyable" }
+        },
+        {
+          "id": "shepherd-the-lost",
+          "name": { "en": "Shepherd the Lost", "fr": "Guider les égarés" },
+          "text": {
+            "en": "Once per battle, if this fighter is not engaged, this fighter can use the following bonus action:\nShepherd the Lost [Bonus Action]: Make a Willpower test for this fighter. If passed, pick a friendly Henchman fighter that is taken down. Set up that friendly fighter within 1\" of this fighter, not engaged in melee. That fighter is healed 1D3 life.",
+            "fr": "Une fois par bataille, si ce combattant n'est pas engagé, il peut utiliser l'action bonus suivante :\nGuider les égarés [Action bonus] : effectuez un test de Volonté pour ce combattant. S'il est réussi, choisissez un combattant Homme de main allié mis hors de combat. Placez ce combattant allié à 1\" ou moins de ce combattant, non engagé au corps à corps. Il est soigné de 1D3 points de vie."
+          },
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Guider les égarés" }
+        },
+        {
+          "id": "impervious-to-steel",
+          "name": { "en": "Impervious to Steel", "fr": "Insensible à l'acier" },
+          "text": {
+            "en": "This fighter has an Armour value of 4+.",
+            "fr": "Ce combattant a une valeur d'Armure de 4+."
+          },
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Insensible à l'acier" }
+        },
+        {
+          "id": "lead-the-procession",
+          "name": { "en": "Lead the Procession", "fr": "Mener la procession" },
+          "text": {
+            "en": "You can re-roll run rolls made for this fighter and for friendly Henchmen while they are within 12\" of this fighter.",
+            "fr": "Vous pouvez relancer les jets de course effectués pour ce combattant et pour les Hommes de main alliés tant qu'ils sont à 12\" ou moins de ce combattant."
+          },
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Mener la procession" }
+        },
+        {
+          "id": "feed-on-pain",
+          "name": { "en": "Feed on Pain", "fr": "Se nourrir de la douleur" },
+          "text": {
+            "en": "Each time another fighter is taken down within 6\" of this fighter, this fighter can heal 1 life point.",
+            "fr": "Chaque fois qu'un autre combattant est mis hors de combat à 6\" ou moins de ce combattant, ce combattant peut être soigné de 1 point de vie."
+          },
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Se nourrir de la douleur" }
+        }
+      ]
+    },
+    {
+      "id": "gifts-beyond-the-grave",
+      "name": { "en": "Gifts Beyond the Grave", "fr": "Dons d'outre-tombe" },
+      "eligibility": { "kind": "keywords", "anyOf": [["wraith"]] },
+      "eligibilityLabel": { "en": "Any Wraith fighter", "fr": "N'importe quel combattant Spectre" },
+      "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Dons d'outre-tombe" },
+      "skills": [
+        {
+          "id": "lingering-essence",
+          "name": { "en": "Lingering Essence", "fr": "Essence persistante" },
+          "text": {
+            "en": "Each time this fighter activates, if it has suffered any damage, roll a dice. On a 4+, they heal 1 life point.",
+            "fr": "Chaque fois que ce combattant est activé, s'il a subi des dégâts, lancez un dé. Sur 4+, il est soigné de 1 point de vie."
+          },
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Essence persistante" }
+        },
+        {
+          "id": "fade-from-existence",
+          "name": { "en": "Fade from Existence", "fr": "S'effacer de l'existence" },
+          "text": {
+            "en": "Once per battle, this fighter can use the following bonus action:\nFade from Existence [Bonus Action]: This fighter's activation ends. Mark their location with a token and remove them from the battlefield. At the start of the next round, set them up on the battlefield, in their previous location or as close to it as possible.",
+            "fr": "Une fois par bataille, ce combattant peut utiliser l'action bonus suivante :\nS'effacer de l'existence [Action bonus] : l'activation de ce combattant prend fin. Marquez son emplacement avec un pion et retirez-le du champ de bataille. Au début du round suivant, placez-le sur le champ de bataille, à son emplacement précédent ou aussi près que possible de celui-ci."
+          },
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > S'effacer de l'existence" }
+        },
+        {
+          "id": "rise-from-below",
+          "name": { "en": "Rise from Below", "fr": "Surgir d'en bas" },
+          "text": {
+            "en": "When making a reinforcement roll for this fighter, they automatically Outflank (do not roll a dice). In addition, you can set them up anywhere on the battlefield floor, more than 6\" away from all enemy fighters.",
+            "fr": "Quand vous effectuez un jet de renforts pour ce combattant, il obtient automatiquement Débordement (ne lancez pas de dé). De plus, vous pouvez le placer n'importe où sur le sol du champ de bataille, à plus de 6\" de tout combattant ennemi."
+          },
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Surgir d'en bas" }
+        },
+        {
+          "id": "spectral-guardian",
+          "name": { "en": "Spectral Guardian", "fr": "Gardien spectral" },
+          "onlyCategories": ["champion", "henchman", "brute", "beast"],
+          "text": {
+            "en": "This skill cannot be picked for a Leader.\nAdd 1 to the Attacks value of this fighter's melee weapons while they are within 3\" of your warband's Leader.",
+            "fr": "Cette compétence ne peut pas être choisie pour un Chef.\nAjoutez 1 à la valeur d'Attaques des armes de corps à corps de ce combattant tant qu'il est à 3\" ou moins du Chef de votre bande."
+          },
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Gardien spectral" }
+        },
+        {
+          "id": "reaper",
+          "name": { "en": "Reaper", "fr": "Faucheur" },
+          "text": {
+            "en": "If this fighter is equipped with a Scythe or an Ensorcelled Scythe, add 1 to its Attacks value.",
+            "fr": "Si ce combattant est équipé d'une Faux ou d'une Faux ensorcelée, ajoutez 1 à sa valeur d'Attaques."
+          },
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Faucheur" }
+        },
+        {
+          "id": "incorporeal",
+          "name": { "en": "Incorporeal", "fr": "Incorporel" },
+          "text": {
+            "en": "This fighter can move through terrain features as if they were not there. It cannot end its move in a terrain feature.",
+            "fr": "Ce combattant peut se déplacer à travers les éléments de décor comme s'ils n'étaient pas là. Il ne peut pas terminer son Mouvement dans un élément de décor."
+          },
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Incorporel" }
+        }
+      ]
+    }
+  ],
+
+  "spellLores": [
+    {
+      "id": "lore-of-the-dark-moon",
+      "name": { "en": "Lore of the Dark Moon", "fr": "Domaine de la Lune sombre" },
+      "die": "d6",
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Domaine de la Lune sombre" },
+      "spells": [
+        {
+          "id": "spectral-summons",
+          "roll": 1,
+          "name": { "en": "Spectral Summons", "fr": "Convocation spectrale" },
+          "spellType": "cantrip",
+          "castingValue": 7,
+          "criticalCastValue": 9,
+          "text": {
+            "en": "You can pick up to 1D3 friendly henchman fighters in Reserve. Set up each fighter on the battlefield, within 3\" of the caster and more than 3\" from all enemy fighters.",
+            "fr": "Vous pouvez choisir jusqu'à 1D3 combattants Hommes de main alliés en réserve. Placez chacun d'eux sur le champ de bataille, à 3\" ou moins du lanceur et à plus de 3\" de tout combattant ennemi."
+          },
+          "criticalText": {
+            "en": "You can pick up to 3 friendly henchman fighters instead of 1D3.",
+            "fr": "Vous pouvez choisir jusqu'à 3 combattants Hommes de main alliés à la place de 1D3."
+          },
+          "attack": null,
+          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 1 - Convocation spectrale" }
+        },
+        {
+          "id": "phantom-blade",
+          "roll": 2,
+          "name": { "en": "Phantom Blade", "fr": "Lame fantôme" },
+          "spellType": "enchant",
+          "castingValue": 7,
+          "criticalCastValue": 10,
+          "text": {
+            "en": "Pick a visible friendly fighter within 6\" of the caster to be the target, then pick 1 of the target's melee weapons to be a phantom blade until the end of the round. While a weapon is a phantom blade:\n- It gains the Arcane weapon trait.\n- Subtract 1 from parry rolls made against its attacks.",
+            "fr": "Choisissez comme cible un combattant allié visible à 6\" ou moins du lanceur, puis choisissez 1 des armes de corps à corps de la cible : elle devient une lame fantôme jusqu'à la fin du round. Tant qu'une arme est une lame fantôme :\n- Elle gagne le trait d'arme Arcanique.\n- Soustrayez 1 aux jets de parade effectués contre ses attaques."
+          },
+          "criticalText": {
+            "en": "Increase the range of the spell from 6\" to 12\".",
+            "fr": "Augmentez la portée du sort de 6\" à 12\"."
+          },
+          "attack": null,
+          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 2 - Lame fantôme" }
+        },
+        {
+          "id": "will-o-wisps",
+          "roll": 3,
+          "name": { "en": "Will o' Wisps", "fr": "Feux follets" },
+          "spellType": "enchant",
+          "castingValue": 6,
+          "criticalCastValue": 9,
+          "text": {
+            "en": "Pick a visible friendly fighter within 12\" of the caster to be the target. The target gains 1D3 Will o' Wisps. A fighter cannot have more than 3 Will o' Wisps at any time.\nEach time a fighter with Will o' Wisps activates, remove 1 Will o' Wisp.\nEach time a fighter with Will o' Wisps is hit by an attack, remove 1 Will o' Wisp and improve their Armour value by 1 for that attack.",
+            "fr": "Choisissez comme cible un combattant allié visible à 12\" ou moins du lanceur. La cible gagne 1D3 Feux follets. Un combattant ne peut pas avoir plus de 3 Feux follets à la fois.\nChaque fois qu'un combattant doté de Feux follets est activé, retirez 1 Feu follet.\nChaque fois qu'un combattant doté de Feux follets est touché par une attaque, retirez 1 Feu follet et améliorez de 1 sa valeur d'Armure pour cette attaque."
+          },
+          "criticalText": {
+            "en": "The target gains 3 Will o' Wisps instead of 1D3.",
+            "fr": "La cible gagne 3 Feux follets à la place de 1D3."
+          },
+          "attack": null,
+          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 3 - Feux follets" }
+        },
+        {
+          "id": "fell-wind",
+          "roll": 4,
+          "name": { "en": "Fell Wind", "fr": "Vent funeste" },
+          "spellType": "aura",
+          "castingValue": 6,
+          "criticalCastValue": 10,
+          "text": {
+            "en": "Until the end of the round, the caster has a 9\" aura of fell wind. Friendly fighters who begin a move while they are within the aura add 1\" to the maximum distance they can move.",
+            "fr": "Jusqu'à la fin du round, le lanceur a une aura de vent funeste de 9\". Les combattants alliés qui commencent un Mouvement alors qu'ils sont dans l'aura ajoutent 1\" à la distance maximale dont ils peuvent se déplacer."
+          },
+          "criticalText": {
+            "en": "Increase the range of the aura from 9\" to 12\".",
+            "fr": "Augmentez la portée de l'aura de 9\" à 12\"."
+          },
+          "attack": null,
+          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 4 - Vent funeste" }
+        },
+        {
+          "id": "transference-of-essence",
+          "roll": 5,
+          "name": { "en": "Transference of Essence", "fr": "Transfert d'essence" },
+          "spellType": "attack",
+          "castingValue": 9,
+          "criticalCastValue": 12,
+          "text": {
+            "en": "Place the blast template centred on a point within 12\" of the caster.\nEach enemy fighter in the template is targeted and suffers 1 damage. Record the total amount of damage suffered, this is the transference amount.\nThen, you can place a second blast template centred on a point within 12\" of the caster. You can heal friendly fighters in the template. Each time you do so, the fighter heals 1 life point and the transference amount is reduced by 1. The same friendly fighter can be healed multiple times. You can keep healing friendly fighters in the template until the transference amount is 0.",
+            "fr": "Placez le gabarit d'explosion centré sur un point à 12\" ou moins du lanceur.\nChaque combattant ennemi dans le gabarit est ciblé et subit 1 dégât. Notez le total des dégâts subis : c'est le montant de transfert.\nVous pouvez ensuite placer un second gabarit d'explosion centré sur un point à 12\" ou moins du lanceur. Vous pouvez soigner les combattants alliés dans le gabarit. Chaque fois que vous le faites, le combattant est soigné de 1 point de vie et le montant de transfert est réduit de 1. Le même combattant allié peut être soigné plusieurs fois. Vous pouvez continuer à soigner des combattants alliés dans le gabarit jusqu'à ce que le montant de transfert soit de 0."
+          },
+          "criticalText": {
+            "en": "Increase the range of both templates from 12\" to 18\".",
+            "fr": "Augmentez la portée des deux gabarits de 12\" à 18\"."
+          },
+          "attack": null,
+          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 5 - Transfert d'essence" }
+        },
+        {
+          "id": "infernal-flames",
+          "roll": 6,
+          "name": { "en": "Infernal Flames", "fr": "Flammes infernales" },
+          "spellType": "attack",
+          "castingValue": 9,
+          "criticalCastValue": 13,
+          "text": {
+            "en": "Place the flame template from the caster. Each fighter in the template is targeted and hit with the following attack:",
+            "fr": "Placez le gabarit de flamme à partir du lanceur. Chaque combattant dans le gabarit est ciblé et touché par l'attaque suivante :"
+          },
+          "criticalText": { "en": "Add 1 to the Damage value.", "fr": "Ajoutez 1 à la valeur de Dégâts." },
+          "attack": { "rend": -2, "damage": "d3" },
+          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 6 - Flammes infernales" }
+        }
+      ]
+    },
+    {
+      "id": "lore-of-the-pale-moon",
+      "name": { "en": "Lore of the Pale Moon", "fr": "Domaine de la Lune pâle" },
+      "die": "d6",
+      "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > Domaine de la Lune pâle" },
+      "spells": [
+        {
+          "id": "pale-light-blessing",
+          "roll": 1,
+          "name": { "en": "Pale Light Blessing", "fr": "Bénédiction de la lumière pâle" },
+          "spellType": "healing",
+          "castingValue": 6,
+          "criticalCastValue": 9,
+          "text": {
+            "en": "Pick a visible friendly fighter within 15\" of the caster to be the target. Heal 1D3 life points to the target.",
+            "fr": "Choisissez comme cible un combattant allié visible à 15\" ou moins du lanceur. La cible est soignée de 1D3 points de vie."
+          },
+          "criticalText": {
+            "en": "Heal 3 life points instead of 1D3.",
+            "fr": "La cible est soignée de 3 points de vie à la place de 1D3."
+          },
+          "attack": null,
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 1 - Bénédiction de la lumière pâle" }
+        },
+        {
+          "id": "chill-to-the-bone",
+          "roll": 2,
+          "name": { "en": "Chill To The Bone", "fr": "Glacé jusqu'aux os" },
+          "spellType": "hex",
+          "castingValue": 6,
+          "criticalCastValue": 10,
+          "text": {
+            "en": "The closest visible enemy fighter within 3\" is targeted and is chilled to the bone until the end of the round.\nWhile a fighter is chilled to the bone, subtract 1 from their Attack and Parry rolls.",
+            "fr": "Le combattant ennemi visible le plus proche à 3\" ou moins est ciblé et est glacé jusqu'aux os jusqu'à la fin du round.\nTant qu'un combattant est glacé jusqu'aux os, soustrayez 1 à ses jets d'attaque et de parade."
+          },
+          "criticalText": {
+            "en": "The target fighter is chilled to the bone for the rest of the battle.",
+            "fr": "Le combattant ciblé est glacé jusqu'aux os pour le reste de la bataille."
+          },
+          "attack": null,
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 2 - Glacé jusqu'aux os" }
+        },
+        {
+          "id": "piercing-shard",
+          "roll": 3,
+          "name": { "en": "Piercing Shard", "fr": "Éclat perforant" },
+          "spellType": "attack",
+          "castingValue": 8,
+          "criticalCastValue": 10,
+          "text": {
+            "en": "Pick the closest visible enemy fighter within 12\" of the caster to be the target. That fighter is hit with the following attack:",
+            "fr": "Choisissez comme cible le combattant ennemi visible le plus proche à 12\" ou moins du lanceur. Ce combattant est touché par l'attaque suivante :"
+          },
+          "criticalText": { "en": "Add 1 to the Damage value.", "fr": "Ajoutez 1 à la valeur de Dégâts." },
+          "attack": { "rend": -2, "damage": "d3" },
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 3 - Éclat perforant" }
+        },
+        {
+          "id": "phantasmal-mist",
+          "roll": 4,
+          "name": { "en": "Phantasmal Mist", "fr": "Brume fantasmagorique" },
+          "spellType": "aura",
+          "castingValue": 8,
+          "criticalCastValue": 10,
+          "text": {
+            "en": "Until the end of the round, the caster has a 3\" aura of phantasmal mist. Improve the Armour value of friendly fighters by 1 while they are within the aura.",
+            "fr": "Jusqu'à la fin du round, le lanceur a une aura de brume fantasmagorique de 3\". Améliorez de 1 la valeur d'Armure des combattants alliés tant qu'ils sont dans l'aura."
+          },
+          "criticalText": {
+            "en": "Increase the range of the aura from 3\" to 6\".",
+            "fr": "Augmentez la portée de l'aura de 3\" à 6\"."
+          },
+          "attack": null,
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 4 - Brume fantasmagorique" }
+        },
+        {
+          "id": "petrify",
+          "roll": 5,
+          "name": { "en": "Petrify", "fr": "Pétrification" },
+          "spellType": "hex",
+          "castingValue": 8,
+          "criticalCastValue": 10,
+          "text": {
+            "en": "The closest enemy fighter within 12\" is targeted and is petrified until the end of the round.\nA fighter cannot make moves during their activation while they are petrified.",
+            "fr": "Le combattant ennemi le plus proche à 12\" ou moins est ciblé et est pétrifié jusqu'à la fin du round.\nUn combattant ne peut pas effectuer de Mouvement pendant son activation tant qu'il est pétrifié."
+          },
+          "criticalText": {
+            "en": "Increase the range from 12\" to 15\".",
+            "fr": "Augmentez la portée de 12\" à 15\"."
+          },
+          "attack": null,
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 5 - Pétrification" }
+        },
+        {
+          "id": "eldritch-moonlight",
+          "roll": 6,
+          "name": { "en": "Eldritch Moonlight", "fr": "Clair de lune occulte" },
+          "spellType": "aura",
+          "castingValue": 8,
+          "criticalCastValue": 12,
+          "text": {
+            "en": "Pick a visible point on the battlefield floor within 12\" of the caster. While a friendly fighter is within 3\" of that point, add 1 to the Critical Damage value of their melee weapons.\nThe spell remains in play. While this spell is in play, the caster must pass a Willpower test at the start of their activation, else the spell ends. If they attempt to cast this spell again while it is still in play, the first instance of it ends (even if they fail to cast it again).\nIf the caster is taken down, the spell ends.",
+            "fr": "Choisissez un point visible sur le sol du champ de bataille à 12\" ou moins du lanceur. Tant qu'un combattant allié est à 3\" ou moins de ce point, ajoutez 1 à la valeur de Dégâts critiques de ses armes de corps à corps.\nLe sort reste en jeu. Tant que ce sort est en jeu, le lanceur doit réussir un test de Volonté au début de son activation, sans quoi le sort prend fin. S'il tente de lancer de nouveau ce sort alors qu'il est encore en jeu, la première occurrence prend fin, même s'il ne réussit pas à le lancer de nouveau.\nSi le lanceur est mis hors de combat, le sort prend fin."
+          },
+          "criticalText": {
+            "en": "While the spell is in play, friendly fighters are affected while they are within 6\" of that point, instead of 3\".",
+            "fr": "Tant que le sort est en jeu, les combattants alliés sont affectés tant qu'ils sont à 6\" ou moins de ce point, à la place de 3\"."
+          },
+          "attack": null,
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 6 - Clair de lune occulte" }
+        }
+      ]
+    }
+  ]
+}

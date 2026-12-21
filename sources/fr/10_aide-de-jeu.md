@@ -29,7 +29,7 @@ Ce chapitre réunit des pages de référence et des feuilles à imprimer. Vous y
 
 | Résultat | Effet |
 |---|---|
-| 1-2 | **Ni vu ni entendu (*No Sight, No Sound*) :** le combattant (*fighter*) n'arrive pas pendant ce round. Effectuez un autre jet de renforts (*reinforcement roll*) pour lui au round suivant. |
+| 1-2 | **Retardé (*Delayed*) :** le combattant (*fighter*) n'arrive pas pendant ce round. Il arrive automatiquement au round suivant, avec le résultat "Arrivée (*Arrival*)" ci-dessous. |
 | 3-5 | **Arrivée (*Arrival*) :** placez le combattant (*fighter*) à 3" ou moins horizontalement d'un bord du champ de bataille (*battlefield edge*) relié à son point d'entrée (*entry point*), à plus de 6" de tous les combattants ennemis (*enemy fighter*). |
 | 6 | **Débordement (*Outflank*) :** placez le combattant (*fighter*) n'importe où sur le champ de bataille (*battlefield*), entièrement à 3" ou moins d'un bord du champ de bataille (*battlefield edge*), à plus de 6" de tous les combattants ennemis (*enemy fighter*). |
 
@@ -55,6 +55,7 @@ Voir les règles complètes aux pages xx-xx.
 | Rare | Limité au nombre indiqué |
 | Rechargement (*Reload*) | Renoncer à un Mouvement ou une Action pour recharger |
 | Effroi (*Scare*) | Les combattants non engagés réussissent un test de Volonté ou dévient de 1D6" |
+| Fauchage (*Sweep*) | Les touches critiques infligent aussi 1 dégât à un autre combattant ennemi à 2" ou moins de l'attaquant |
 | À deux mains (*Two-handed*) | 1 par combattant. Pas d'attaque de main secondaire |
 | Encombrant (*Unwieldy*) | -1 aux jets d'attaque |
 | Salve (*Volley*) | Plusieurs cibles à 3" ou moins |
@@ -233,3 +234,4 @@ Seule la p. 133 porte un numéro imprimé dans ce lot ; les autres numéros sont
 - p. 136 à 140 : les abréviations des profils sont celles de ton glossaire (Mvt, Lam, Arc, Arm, Ini, Vlt, Vie, Por, Att, Perf, Dég) ; "Crit" et "Exp" sont identiques en VO et en VF.
 - p. 168 (v1.10) : ajout du rappel du trait Arme d'hast (*Polearm*). L'aide de jeu, la feuille de bande et les cartes forment désormais le chapitre 6, Références (p. 167 à 174).
 - p. 172 (v1.11) : le chapitre est décalé de 4 pages (p. 171 à 178). Table des renforts : la coquille "more and than 6"" est corrigée ("and more than 6""). L'aide de jeu n'est pas mise à jour par l'auteur pour les règles de la v1.11 (jet de course, jet de charge, Mouvement de consolidation, infériorité numérique) : rien n'est ajouté.
+- p. 196 (v1.20) : la page d'aide de jeu suit la table des renforts ("Delayed", arrivée automatique au round suivant) et ajoute le rappel du trait Fauchage (*Sweep*). Elle n'est toujours pas mise à jour pour le jet de course, le jet de charge, le Mouvement de consolidation ni l'infériorité numérique.

@@ -448,7 +448,7 @@
       "addInjury": "Add an injury",
       "advancements": "Advancements",
       "history": "History ({{count}})",
-      "noExperience": "Does not gain experience (Thrall)."
+      "noExperience": "Does not gain experience (Hollow Existence)."
     },
     "battle": {
       "title": "Battle log",
@@ -546,7 +546,7 @@
   },
   "reminder": {
     "title": "Reminder sheet (French)",
-    "intro": "The official reminder sheet translated into French: set-up, round sequence, weapon traits, actions, dice tables. Page numbers refer to the playtest v1.11 rules. The print button lays it out on one A4 sheet.",
+    "intro": "The official reminder sheet translated into French: set-up, round sequence, weapon traits, actions, dice tables. Page numbers refer to the playtest v1.20 rules. The print button lays it out on one A4 sheet.",
     "print": "Print the A4 sheet"
   },
   "compendium": {
@@ -617,7 +617,7 @@
   },
   "reader": {
     "title": "French rules",
-    "notice": "Unofficial French translation of the playtest v1.11 rules. The text below is in French.",
+    "notice": "Unofficial French translation of the playtest v1.20 rules. The text below is in French.",
     "chapter": "Chapter",
     "chapters": "Chapters",
     "contents": "Contents",
@@ -648,7 +648,7 @@
       "loading": "Preparing the chapters...",
       "coverTitle": "Black Death City",
       "coverLabel": "Title page",
-      "coverRules": "Playtest rules v1.11",
+      "coverRules": "Playtest rules v1.20",
       "coverAuthor": "By Sam Pearson",
       "coverSource": "Printed from BDC Warband Manager, an unofficial fan tool: https://ad-duc.github.io/bdc-warband-manager/"
     },
@@ -682,7 +682,7 @@
     },
     "map": "Battlefield map",
     "twists": "Twists ({{die}})",
-    "roll": "1D6 roll"
+    "roll": "2D6 roll"
   },
   "battle": {
     "title": "Battle set-up",
@@ -718,7 +718,7 @@
     "rollOff": "Roll-off",
     "rollOffResult": "Roll-off: {{a}} against {{b}}.",
     "underdog": "Underdog: {{name}}",
-    "rollScenario": "Roll 1D6 on the scenario table",
+    "rollScenario": "Roll 2D6 on the scenario table",
     "orChoose": "Or choose",
     "fullScenario": "Read the whole scenario",
     "rollTwist": "Roll {{die}} on the twist table",

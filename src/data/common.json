@@ -7,7 +7,7 @@
     "license": "MIT for the file structure. Game content belongs to Sam Pearson (Black Death City)."
   },
   "schemaVersion": 1,
-  "sourceVersion": "playtest-1.11",
+  "sourceVersion": "playtest-1.20",
   "recruitment": {
     "startingSilver": 1000,
     "maxFighters": 15,
@@ -18,7 +18,7 @@
       "brute": { "min": 0, "max": 2 },
       "beast": { "min": 0, "max": 3 }
     },
-    "sourceRef": { "page": 52, "md": "05_bandes-regles-generales.md > Étape 3 - Recruter des combattants" }
+    "sourceRef": { "page": 56, "md": "05_bandes-regles-generales.md > Étape 3 - Recruter des combattants" }
   },
   "carryingLimit": {
     "melee": 2,
@@ -35,7 +35,7 @@
   "rosterLimits": {
     "holdings": 5,
     "blackRotBoxes": 3,
-    "sourceRef": { "page": 173, "md": "10_aide-de-jeu.md > Feuille de bande" }
+    "sourceRef": { "page": 197, "md": "10_aide-de-jeu.md > Feuille de bande" }
   },
 
   "keywords": [
@@ -63,13 +63,15 @@
     { "key": "werwulf", "kind": "fighter", "name": { "en": "Werwulf", "fr": "Loup-garou" } },
     { "key": "skeleton", "kind": "fighter", "name": { "en": "Skeleton", "fr": "Squelette" } },
     { "key": "zombie", "kind": "fighter", "name": { "en": "Zombie", "fr": "Zombie" } },
-    { "key": "thrall", "kind": "fighter", "name": { "en": "Thrall", "fr": "Asservi" }, "gainsNoExperience": true },
+    { "key": "thrall", "kind": "fighter", "name": { "en": "Thrall", "fr": "Asservi" } },
     { "key": "gargoyle", "kind": "fighter", "name": { "en": "Gargoyle", "fr": "Gargouille" } },
     { "key": "bat", "kind": "fighter", "name": { "en": "Bat", "fr": "Chauve-souris" } },
     { "key": "fly", "kind": "fighter", "name": { "en": "Fly", "fr": "Vol" } },
     { "key": "cloister", "kind": "fighter", "name": { "en": "Cloister", "fr": "Cloître" } },
     { "key": "knight", "kind": "fighter", "name": { "en": "Knight", "fr": "Chevalier" } },
     { "key": "beastman", "kind": "fighter", "name": { "en": "Beastman", "fr": "Homme-bête" } },
+    { "key": "wraith", "kind": "fighter", "name": { "en": "Wraith", "fr": "Spectre" } },
+    { "key": "banshee", "kind": "fighter", "name": { "en": "Banshee", "fr": "Banshee" } },
     { "key": "held-item", "kind": "item", "name": { "en": "Held Item", "fr": "Objet tenu" } }
   ],
 
@@ -189,6 +191,15 @@
       "fullRuleRef": { "page": 30, "md": "03_batailles.md > Effroi" }
     },
     {
+      "key": "sweep",
+      "name": { "en": "Sweep", "fr": "Fauchage" },
+      "reminder": {
+        "en": "Critical hits also deal 1 damage to another enemy fighter within 2\" of the attacker",
+        "fr": "Les touches critiques infligent aussi 1 dégât à un autre combattant ennemi à 2\" ou moins de l'attaquant"
+      },
+      "fullRuleRef": { "page": 30, "md": "03_batailles.md > Fauchage" }
+    },
+    {
       "key": "two-handed",
       "name": { "en": "Two-handed", "fr": "À deux mains" },
       "reminder": {
@@ -234,7 +245,7 @@
         "en": "Not visible to enemies they are in cover from. Remains hidden until: next activation, or no longer touching terrain, or are within 3\" of an enemy fighter.",
         "fr": "Non visible pour les ennemis par rapport auxquels il est à couvert. Reste caché jusqu'à : sa prochaine activation, ou jusqu'à ce qu'il ne soit plus au contact d'un décor, ou qu'il soit à 3\" ou moins d'un combattant ennemi."
       },
-      "sourceRef": { "page": 172, "md": "10_aide-de-jeu.md > Black Death City - Aide de jeu" }
+      "sourceRef": { "page": 196, "md": "10_aide-de-jeu.md > Black Death City - Aide de jeu" }
     },
     {
       "key": "poisoned",
@@ -253,7 +264,7 @@
       "name": { "en": "Veteran Skills", "fr": "Compétences de vétéran" },
       "eligibility": { "kind": "any" },
       "eligibilityLabel": { "en": "Any fighter", "fr": "N'importe quel combattant" },
-      "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Compétences de vétéran" },
+      "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Compétences de vétéran" },
       "skills": [
         {
           "id": "dual-weapon-wielder",
@@ -262,7 +273,7 @@
             "en": "Each time this fighter attacks with an off-hand weapon, they can make 2 attacks with that weapon instead of 1.",
             "fr": "Chaque fois que ce combattant attaque avec une arme de main secondaire, il peut effectuer 2 attaques avec cette arme à la place de 1."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Combattant à deux armes" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Combattant à deux armes" }
         },
         {
           "id": "shooting-drills",
@@ -271,7 +282,7 @@
             "en": "Each time this fighter reloads a weapon, they can make a Willpower test. If they pass, they do not need to forgo a Move or Action, (see Reload weapon trait).",
             "fr": "Chaque fois que ce combattant recharge une arme, il peut effectuer un test de Volonté. S'il le réussit, il n'a pas besoin de renoncer à un Mouvement ou à une Action, voir le trait d'arme Rechargement."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Exercices de tir" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Exercices de tir" }
         },
         {
           "id": "great-weapon-master",
@@ -280,7 +291,7 @@
             "en": "This fighter ignores the 'Unwieldy' weapon trait on Melee Weapons.",
             "fr": "Ce combattant ignore le trait d'arme \"Encombrant\" des armes de corps à corps."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Maître des grandes armes" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Maître des grandes armes" }
         },
         {
           "id": "unshakeable",
@@ -289,7 +300,7 @@
             "en": "This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the Scare weapon trait).",
             "fr": "Ce combattant ignore la règle spéciale Peur et toutes les règles qui le feraient dévier, par exemple le trait d'arme Effroi."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Inébranlable" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Inébranlable" }
         },
         {
           "id": "tough-bastard",
@@ -298,7 +309,7 @@
             "en": "Each time this fighter activates while they are bloodied, they can take a Willpower test. If they pass, they heal 1 life point and are no longer bloodied.",
             "fr": "Chaque fois que ce combattant est activé alors qu'il est ensanglanté, il peut effectuer un test de Volonté. S'il le réussit, il est soigné de 1 point de vie et n'est plus ensanglanté."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Dur à cuire" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Dur à cuire" }
         },
         {
           "id": "fast-learner",
@@ -307,7 +318,7 @@
             "en": "In the Aftermath sequence of each battle, this fighter earns 1D6 bonus experience.",
             "fr": "Lors de la séquence d'après-bataille de chaque bataille, ce combattant gagne 1D6 d'expérience bonus."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Apprend vite" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Apprend vite" }
         },
         {
           "id": "duellist",
@@ -316,7 +327,7 @@
             "en": "This fighter can parry critical hits with any successful attack.",
             "fr": "Ce combattant peut parer les touches critiques avec n'importe quelle attaque réussie."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Duelliste" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Duelliste" }
         },
         {
           "id": "steady-aim",
@@ -325,7 +336,7 @@
             "en": "Add 1 to attack rolls for ranged attacks made by this fighter, while this fighter has not moved in the same activation.",
             "fr": "Ajoutez 1 aux jets d'attaque des attaques à distance effectuées par ce combattant, tant que ce combattant ne s'est pas déplacé pendant la même activation."
           },
-          "sourceRef": { "page": 53, "md": "05_bandes-regles-generales.md > Visée stable" }
+          "sourceRef": { "page": 57, "md": "05_bandes-regles-generales.md > Visée stable" }
         }
       ]
     }
@@ -341,7 +352,7 @@
       { "level": 2, "fromBattles": 3, "income": "4d6x5", "upgrades": 1 },
       { "level": 3, "fromBattles": 8, "income": "5d6x5", "upgrades": 2 }
     ],
-    "sourceRef": { "page": 141, "md": "12_campagne.md > Repaires" },
+    "sourceRef": { "page": 165, "md": "12_campagne.md > Repaires" },
     "tables": [
       {
         "id": "lasting-injuries",

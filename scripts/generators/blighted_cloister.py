@@ -2,7 +2,7 @@
 File:     scripts/generators/blighted_cloister.py
 Role:     Builds The Blighted Cloister faction data from
           09_the-blighted-cloister.md (French texts extracted and cleaned) and
-          the English playtest v1.11 texts typed below (typos fixed, see
+          the English playtest v1.20 texts typed below (typos fixed, see
           RULES_ASSUMPTIONS.md D03).
 Author:   Adrien Duclaud
 Created:  2026-10-12
@@ -29,7 +29,8 @@ FILE = "09_the-blighted-cloister.md"
 
 def build(md_path):
     """Returns the faction data built from the translation file."""
-    src = Source(md_path, FILE)
+    # Since v1.20 the faction starts 10 pages later than in v1.10 (6 pages later than in v1.11).
+    src = Source(md_path, FILE, shift=10)
     md = src.md
 
     # ----------------------------------------------------------------------------
@@ -207,8 +208,9 @@ def build(md_path):
          "You bring a Flykeeper into your employ who begins to nurture a hive of Bloat Flies. Before long the air "
          "around the Cloister fills with an onerous buzzing.",
          [("hive-spawn", "Hive-spawn", "Engeance de l'essaim",
-           "In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Bloat Fly to your "
-           "warband for 0 silver.")]),
+           "Keep a hive tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to "
+           "the tally. Then, if the tally is 7 or more, you can recruit 1 Bloat Fly to your warband for 0 silver and "
+           "reset the tally to zero.")]),
         ("alms-box", "Alms Box", "Tronc des aumônes",
          "An alms box of blackened oak is fitted beneath the pulpit. In times of peril for the Cloister, it fills with "
          "the weight of silver, offered freely by the congregation as they pray for the City's salvation.",
@@ -263,11 +265,11 @@ def build(md_path):
           "d3+2", ["arcane", "bludgeon", "poison", "two-handed", "unwieldy"]),
         m("great-club", "Great Club", "Grand gourdin", 38, 3, -1, 2, "d3+1", ["bludgeon", "two-handed", "unwieldy"]),
         m("halberd", "Halberd", "Hallebarde", 34, 3, -1, 1, "d3+1", ["brace", "polearm", "two-handed"]),
-        m("heavy-axe", "Heavy Axe", "Hache lourde", 40, 3, -2, 2, "d3+1", ["two-handed", "unwieldy"]),
+        m("heavy-axe", "Heavy Axe", "Hache lourde", 42, 3, -2, 2, "d3+1", ["two-handed", "unwieldy"]),
         m("proboscis", "Proboscis", "Trompe", 0, 3, 0, 1, 1, ["natural-weapon", "poison"], purchasable=False),
         m("spear", "Spear", "Lance", 16, 3, 0, 1, "d3", ["brace", "polearm", "two-handed"]),
         m("sword", "Sword", "Épée", 18, 3, 0, 1, "d3", ["guard", "off-hand"]),
-        ranged("sling", "Sling", "Fronde", 14, 16, 1, 0, 1, "d3", []),
+        ranged("sling", "Sling", "Fronde", 12, 16, 1, 0, 1, "d3", []),
         ranged("blowpipe", "Blowpipe", "Sarbacane", 16, 12, 1, 0, 1, "d3", ["poison"]),
     ]
 
@@ -281,7 +283,7 @@ def build(md_path):
         ("cauldron", "Cauldron", "Chaudron", "item", 40, None, 1, True,
          "[Action] This fighter can use this item as an action. The fighter takes a Willpower test. If they pass, pick "
          "a spell from a spell lore they know to be prepared.", {}),
-        ("cloister-icon", "Cloister Icon", "Icône du Cloître", "item", 25, None, 1, True,
+        ("cloister-icon", "Cloister Icon", "Icône du Cloître", "item", 15, None, 1, True,
          "While this fighter is on the battlefield, you can re-roll flee tests.\n"
          "You can re-roll Willpower tests made by friendly fighters while they are within 12\" of this fighter and this "
          "fighter is visible to them.", {}),
@@ -333,8 +335,9 @@ def build(md_path):
             "causes fear must pass a Willpower test. If they fail, their activation immediately ends.\n"
             "Enemy fighters that also cause fear can ignore this rule.")
     RAM = ("ram-horns", "Ram Horns", "Cornes de bélier",
-           "After this fighter finishes a Charge Move, pick 1 enemy fighter engaged in melee with them to be the "
-           "target. The target is hit by 2 attacks as follows: Rend -1, Damage 1.")
+           "When this fighter makes a melee attack action, if it charged this activation, it attacks with its Ram "
+           "Horns (see below), in addition to any other weapons: Attacks 1, Rend -1, Damage 1, Critical Damage d3, "
+           "Natural Weapon.")
 
 
     def caster(rid, en, fr, lore_en, n):
@@ -411,7 +414,7 @@ def build(md_path):
          (5, 4, 6, 5, 4, 4, 10), [], ["great-demonic-rot-blade"], (30, "d6"), [], (0, 0, None),
          [WARDS, FEAR,
           ("demonic-strength", "Demonic Strength", "Force démoniaque",
-           "This fighter ignore the Unwieldy weapon trait on its Demonic Rot Blade.")],
+           "This fighter ignores the Unwieldy weapon trait on its Great Demonic Rot Blade.")],
          "This fighter is equipped with a Great Demonic Rot Blade (included in their recruit cost). They cannot be "
          "equipped with any other wargear.", "Come hither, little mortal.", 130),
         ("bloat-fly", "Bloat Fly", "beast", ["beast", "cloister", "fly"], 50, None, (10, 5, None, 6, 4, 1, 2), [],
@@ -432,7 +435,8 @@ def build(md_path):
         for rid, ren, rfr, rtext in rules:
             fr_text = src.bullet_rule(lines, rfr)
             if rid == "ram-horns":
-                fr_text = fr_text.rstrip(":").rstrip() + " : Perforation -1, Dégâts 1."
+                # The weapon line printed under the scroll becomes a sentence, as in the English text (v1.20).
+                fr_text = fr_text.rstrip(".") + " : Attaques 1, Perforation -1, Dégâts 1, Dégâts critiques D3, Arme naturelle."
             special.append(rule(rid, ren, rfr, rtext, fr_text))
         q = src.quote_of(lines)
         data["fighters"].append(
@@ -486,15 +490,21 @@ def build(md_path):
             ("infested-with-maggots", "Infested with Maggots", "Infesté d'asticots",
              "Each time this fighter activates, if it has suffered any damage, roll a dice. On a 4+, they heal 1 life "
              "point."),
-            ("black-blood", "Black Blood", "Sang noir", "This fighter cannot be poisoned."),
+            ("black-blood", "Black Blood", "Sang noir",
+             "This fighter cannot be poisoned.\n"
+             "In addition, when this fighter is taken down, roll a dice for each enemy fighter within 6\". On a 4+, "
+             "they become poisoned (see Poison weapon trait)."),
             ("toxic-miasma", "Toxic Miasma", "Miasme toxique",
              "Each time an enemy fighter activates while they are engaged in melee with this fighter, they must pass a "
              "Willpower test or suffer 1 point of damage."),
             ("shroud-of-flies", "Shroud of Flies", "Linceul de mouches",
              "Subtract 1 from attack rolls that target this fighter."),
             ("vessel-of-black-rot", "Vessel of Black Rot", "Réceptacle de la Pourriture noire",
-             "When this fighter is taken down, roll a dice for each enemy fighter within 6\". On a 4+ they become "
-             "poisoned (see Poison weapon trait)."),
+             "This fighter cannot be killed by the black rot. After they have gained a 3rd level of Black Rot, they "
+             "cannot gain any more levels of Black Rot.\n"
+             "In addition, each battle, you can re-roll one attack roll for a melee attack made by this fighter for "
+             "each level of Black Rot they have. For example, if this fighter has 3 levels of Black Rot, you can "
+             "re-roll 3 such attack rolls over the course of the battle."),
             ("vector-of-entropy", "Vector of Entropy", "Vecteur d'entropie",
              "Worsen the Armour value of enemy fighters by 1 (to a minimum of '-') while they are engaged in melee with "
              "this fighter."),
@@ -533,7 +543,7 @@ def build(md_path):
              "they must pass a Willpower test, else scatter d6\".", "Increase the range to 12\".", None),
             (4, "rain-of-filth", "Rain of Filth", "Pluie d'immondices", "healing", 7, 12,
              "Place the blast template centred on a point within 12\" of the caster, it then scatters d6\".\n"
-             "Each fighter in the template is targeted and heals d3 life.", "It does not scatter.", None),
+             "Each friendly fighter in the template is targeted and heals d3 life.", "It does not scatter.", None),
             (5, "putrid-blessing", "Putrid Blessing", "Bénédiction putride", "enchant", 8, 10,
              "Pick a friendly fighter within 6\" of the casting fighter to be the target. That fighter has a putrid "
              "blessing until the end of the round. While a fighter has a putrid blessing, their melee weapons gain the "
@@ -546,7 +556,8 @@ def build(md_path):
         ],
         "demonic-lore-of-rot": [
             (1, "summon-rotling", "Summon Rotling", "Invoquer un Pourrisson", "summon", 9, 14,
-             "A summoned Rotling fighter (pg xx) is added to the caster's warband until it is taken down. Set up the "
+             "A summoned Rotling fighter (pg xx) is added to the caster's warband until it is taken down, or until the "
+             "end of the battle. Set up the "
              "fighter within 3\" of the caster and not engaged in melee.\n"
              "A warband cannot have more than 3 summoned fighters at any time. If the caster's warband already has 3 "
              "summoned fighters, they cannot cast this spell.",
