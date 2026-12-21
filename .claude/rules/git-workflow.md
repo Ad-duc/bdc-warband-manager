@@ -73,7 +73,9 @@ failure to Adrien with a proposed fix.
   message). Body in French: what changes, why, how it was tested, linked issue
   (`Closes #12`).
 - Do not merge, do not enable auto-merge and do not approve a pull request
-  unless Adrien asks for that action by name.
+  unless Adrien asks for that action by name. Single exception: the rules
+  watcher merges its own pull request under the conditions of step 5.1 of
+  `docs/RULES_UPDATE.md`.
 - Report the pull request link and the CI result to Adrien, and leave the
   branch in place: GitHub deletes it after the merge.
 
