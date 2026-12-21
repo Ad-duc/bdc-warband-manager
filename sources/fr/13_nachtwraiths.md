@@ -71,7 +71,7 @@ Chaque bande (*warband*) des Spectres de la Nuit (*Nachtwraiths*) contrôle l'un
 
 **Règles spéciales (*Special Rules*)**
 
-**Lieu de rassemblement (*Place of Gathering*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez 2 dés. Si l'un des résultats est un 6, vous pouvez recruter une Ombre (*Shade*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*). Si les deux résultats sont des 6, vous pouvez recruter un Spectre (*Wraith*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*).
+**Lieu de rassemblement (*Place of Gathering*) :** à l'étape 6 de la séquence d'après-bataille (*aftermath sequence*), lancez 2 dés. Si l'un des résultats est un 6, vous pouvez recruter un Misérable des tombes (*Grave Wretch*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*). Si les deux résultats sont des 6, vous pouvez recruter un Spectre (*Wraith*) dans votre bande (*warband*) pour 0 pièce d'argent (*silver*).
 
 **Horde de spectres (*Horde of Wraiths*) :** quand vous déterminez si votre bande (*warband*) doit effectuer un test de déroute (*flee test*), vous pouvez ignorer jusqu'à 3 Misérables des tombes (*Grave Wretch*) ensanglantés (*bloodied*) ou mis hors de combat (*taken down*).
 
@@ -100,7 +100,7 @@ Ajoutez 1 aux jets pour toucher (*hit roll*) des attaques au corps à corps (*me
 
 ### Maison de la miséricorde (*House of Mercy*)
 
-> Nichés sous les collines de l'est, aux abords de la Cité (*the City*), ces tumulus anciens sont longtemps restés silencieux. Aujourd'hui, des rumeurs parlent de morts sans repos et d'un seigneur mort-vivant qui rassemble son armée oubliée et se prépare à marcher une fois encore sur la Cité (*the City*).
+> Les nuits où des âmes s'en vont, un chœur de lamentations s'élève de la Maison de la miséricorde (*House of Mercy*). Un son effroyable, qui se répand dans les rues et glace le cœur de tous ceux qui l'entendent.
 
 **Règles spéciales (*Special Rules*)**
 
@@ -173,7 +173,7 @@ Pendant la campagne, les bandes (*warband*) des Spectres de la Nuit (*Nachtwrait
 | Combattant | Coût |
 |---|---|
 | 0-1 Mage d'améthyste (*Amethyst Mage*) | 120 pa |
-| 0-1 Sorcière banshee (*Banshee Witch*) | 145 pa |
+| 0-1 Sorcière banshee (*Banshee Witch*) | 135 pa |
 | Champion spectre (*Wraith Champion*) | 110 pa |
 
 **Hommes de main (*Henchmen*) (5+)**
@@ -204,6 +204,7 @@ Pendant la campagne, les bandes (*warband*) des Spectres de la Nuit (*Nachtwrait
 | Dague (*Dagger*) | 10 pa |
 | Fléau (*Flail*) | 14 pa |
 | Grand gourdin/Marteau de guerre (*Great Club/Warhammer*) | 38 pa |
+| Hallebarde (*Halberd*) | 34 pa |
 | Hache lourde (*Heavy Axe*) | 42 pa |
 | Fléau lourd (*Heavy Flail*) | 38 pa |
 | Faux (*Scythe*) | 22 pa |
@@ -211,17 +212,19 @@ Pendant la campagne, les bandes (*warband*) des Spectres de la Nuit (*Nachtwrait
 | Épée (*Sword*) | 18 pa |
 | Espadon (*Zweihander*) | 42 pa |
 
-**Armes à distance (*Ranged Weapons*)**
-
-| Nom | Pièces d'argent |
-|---|---|
-| Arbalète maudite (*Cursed Crossbow*) | 30 pa |
-
 **Objets (*Items*)**
 
 | Nom | Pièces d'argent |
 |---|---|
 | Bannière spectrale (*Spectral Banner*) | 25 pa |
+
+### Liste des armes à distance des Spectres (*Wraith Ranged Weapon List*)
+
+**Armes à distance (*Ranged Weapons*)**
+
+| Nom | Pièces d'argent |
+|---|---|
+| Arbalète maudite (*Cursed Crossbow*) | 30 pa |
 
 ### Liste des Champions (*Champion List*)
 
@@ -255,15 +258,15 @@ Pendant la campagne, les bandes (*warband*) des Spectres de la Nuit (*Nachtwrait
 |---|---|
 | Hache (*Axe*) | 16 pa |
 | Gourdin/Masse/Marteau (*Club/Mace/Hammer*) | 14 pa |
-| Épée (*Sword*) | 18 pa |
 | Dague (*Dagger*) | 10 pa |
-| Fléau (*Flail*) | 18 pa |
+| Fléau (*Flail*) | 14 pa |
+| Épée (*Sword*) | 18 pa |
 
 **Objets (*Items*)**
 
 | Nom | Pièces d'argent |
 |---|---|
-| Candélabre maudit (*Cursed Candelabra*) | 25 pa |
+| Candélabre maudit (*Cursed Candelabra*) | 15 pa |
 
 ### Liste des Cavaliers (*Horseman List*)
 
@@ -589,7 +592,7 @@ Ajoutez 1 à la valeur d'Attaques (*Attacks*) des armes de corps à corps (*mele
 
 ### Faucheur (*Reaper*)
 
-Si ce combattant (*fighter*) est équipé d'une Faux (*Scythe*) ou d'une Faux ensorcelée (*Ensorcelled Scythe*), ajoutez 1 à sa valeur d'Attaques (*Attacks*).
+Si ce combattant (*fighter*) est équipé d'une Faux (*Scythe*), ajoutez 1 à sa valeur d'Attaques (*Attacks*).
 
 ### Incorporel (*Incorporeal*)
 
@@ -620,7 +623,7 @@ Ce combattant (*fighter*) peut se déplacer à travers les éléments de décor 
 
 ### Bourreau (*Executioner*)
 
-*Chef, Mercenaire, Humain, Chasseur de sorcières* (*Leader, Mercenary, Human, Witch Hunter*) - 165 pa
+*Chef, Spectre, Mort-vivant, Vol* (*Leader, Wraith, Undead, Fly*) - 165 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
@@ -658,7 +661,7 @@ Ce combattant (*fighter*) peut se déplacer à travers les éléments de décor 
 
 ### Matriarche banshee (*Banshee Matriarch*)
 
-*Chef, Spectre, Mort-vivant, Magicien, Vol* (*Leader, Wraith, Undead, Wizard, Fly*) - 185 pa
+*Chef, Spectre, Banshee, Mort-vivant, Magicien, Vol* (*Leader, Wraith, Banshee, Undead, Wizard, Fly*) - 185 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
@@ -703,11 +706,11 @@ Ce combattant (*fighter*) peut se déplacer à travers les éléments de décor 
 
 ### 0-1 Sorcière banshee (*Banshee Witch*)
 
-*Champion, Spectre, Mort-vivant, Magicien, Vol* (*Champion, Wraith, Undead, Wizard, Fly*) - 135 pa
+*Champion, Spectre, Banshee, Mort-vivant, Magicien, Vol* (*Champion, Wraith, Banshee, Undead, Wizard, Fly*) - 135 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
-| 5" | 3+ | 6+ | 5+ | 3 | 4 | 5 |
+| 5" | 4+ | 6+ | 5+ | 3 | 4 | 5 |
 
 **Équipement :** ce combattant (*fighter*) est équipé d'un Toucher spectral (*Spectral Touch*), compris dans son coût de recrutement. Il peut être équipé de l'équipement (*wargear*) de la Liste des Champions (*Champion List*) et de la Liste des Praticiens (*Practitioner List*) de l'Armurerie spectrale (*Spectral Armoury*).
 
@@ -727,7 +730,7 @@ Ce combattant (*fighter*) peut se déplacer à travers les éléments de décor 
 
 ### Champion spectre (*Wraith Champion*)
 
-*Champion, Mercenaire, Humain* (*Champion, Mercenary, Human*) - 110 pa
+*Champion, Spectre, Mort-vivant, Vol* (*Champion, Wraith, Undead, Fly*) - 110 pa
 
 | Mouvement | Lame | Arc | Armure | Initiative | Volonté | Vie |
 |---|---|---|---|---|---|---|
@@ -754,7 +757,7 @@ Ce combattant (*fighter*) peut se déplacer à travers les éléments de décor 
 |---|---|---|---|---|---|---|
 | 5" | 4+ | 4+ | 5+ | 3 | 3 | 4 |
 
-**Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste des Spectres (*Wraith List*) de l'Armurerie spectrale (*Spectral Armoury*).
+**Équipement :** ce combattant (*fighter*) peut être équipé de l'équipement (*wargear*) de la Liste des Spectres (*Wraith List*) et de la Liste des armes à distance des Spectres (*Wraith Ranged Weapon List*) de l'Armurerie spectrale (*Spectral Armoury*).
 
 **Expérience de départ :** 20+1D6.
 
@@ -878,3 +881,13 @@ Les numéros de page sont ceux imprimés dans la VO v1.20 (page du PDF moins 1).
 - p. 155 et 158 : le Bourreau porte les mots-clés "Leader, Mercenary, Human, Witch Hunter" et le Champion spectre "Champion, Mercenary, Human", sans "Wraith" ni "Undead" : mots-clés reproduits tels quels (voir RULES_ASSUMPTIONS.md).
 - p. 156 : la citation du Haut mage d'améthyste commence par deux guillemets : un seul en VF.
 - p. 159 : le Misérable des tombes, les Brutes et la Banshee suivent l'ordre des parchemins de la VO. "a Spectral Claws" (accord fautif).
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20. Les notes ci-dessous citent les pages de la v1.21.
+- p. 144 (v1.21) : "never before seen" (coquille corrigée).
+- p. 146 (v1.21) : Lieu de rassemblement permet de recruter un Misérable des tombes (*Grave Wretch*), à la place de la "Shade" de la v1.20. La Maison de la miséricorde reçoit son propre texte d'ambiance. "must make a flee test" et "Grave Wretches" (coquilles corrigées).
+- p. 148 (v1.21) : "Banshee Matriarch" (coquille corrigée) ; la Sorcière banshee coûte 135 pa dans la liste, comme sur son parchemin.
+- p. 149 (v1.21) : la Hallebarde entre dans la Liste des Spectres (34 pa). L'Arbalète maudite quitte la Liste des Spectres pour une nouvelle "Wraith Ranged Weapon List", rendue par "Liste des armes à distance des Spectres" ; seul le Spectre (*Wraith*) y a accès. Liste des Misérables : Fléau à 14 pa (ex 18 pa) et Candélabre maudit à 15 pa (ex 25 pa), comme dans les autres listes ; la liste suit désormais l'ordre alphabétique de la VO. "Cursed Candelabra" (coquille corrigée).
+- p. 151 (v1.21) : la page s'intitule "Spectral Armoury - Items" (titre corrigé).
+- p. 154 et 155 (v1.21) : "Mighty Apparitions" et "friendly Henchmen" (coquilles corrigées). Faucheur ne cite plus que la Faux (*Scythe*) : la "Ensorcelled Scythe" disparaît.
+- p. 156 et 159 (v1.21) : le Bourreau et le Champion spectre portent les mots-clés "Wraith, Undead, Fly", à la place de "Mercenary, Human" (et "Witch Hunter").
+- p. 157 et 158 (v1.21) : la Matriarche banshee et la Sorcière banshee gagnent le mot-clé Banshee. La valeur de Lame de la Sorcière banshee passe de 3+ à 4+.
+- p. 159 (v1.21) : le Spectre (*Wraith*) accède à la Liste des armes à distance des Spectres en plus de la Liste des Spectres.

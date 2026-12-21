@@ -1,10 +1,10 @@
 """
 File:     scripts/generators/nachtwraiths.py
 Role:     Builds the Nachtwraiths faction data from 13_nachtwraiths.md (French
-          texts extracted and cleaned) and the English playtest v1.20 texts
+          texts extracted and cleaned) and the English playtest v1.21 texts
           typed below (typos fixed, see RULES_ASSUMPTIONS.md D03). The page
-          numbers typed here are the printed pages of v1.20: the faction did
-          not exist before.
+          numbers typed here are the printed pages of v1.20, where the
+          faction first appeared; v1.21 prints every page 1 later (shift).
 Author:   Adrien Duclaud
 Created:  2026-12-06
 License:  MIT
@@ -17,7 +17,7 @@ FILE = "13_nachtwraiths.md"
 
 def build(md_path):
     """Returns the faction data built from the translation file."""
-    src = Source(md_path, FILE, shift=0)
+    src = Source(md_path, FILE, shift=1)
     md = src.md
 
     # ----------------------------------------------------------------------------
@@ -96,10 +96,9 @@ def build(md_path):
         ("old-village-hall", "Old Village Hall", "Vieille salle communale",
          "On nights when the pale moon wanes, the glow of firelight pours from the windows of the old village hall, "
          "beckoning spirits from beyond the veil of death and drawing them into the realm of the living once more.",
-         # The book names a "Shade", a profile that does not exist (RULES_ASSUMPTIONS.md, A63).
          [("place-of-gathering", "Place of Gathering", "Lieu de rassemblement",
-           "In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Shade to your "
-           "warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver."),
+           "In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Grave Wretch to "
+           "your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver."),
           ("horde-of-wraiths", "Horde of Wraiths", "Horde de spectres",
            "When determining if your warband must make a flee test, you can ignore up to 3 Grave Wretches that are "
            "bloodied or taken down.")]),
@@ -125,11 +124,9 @@ def build(md_path):
            "Add 1 to hit rolls for melee attacks made by friendly fighters that target a sentenced enemy fighter. "
            "When a sentenced enemy fighter is taken down, they are no longer sentenced. Remove their record from your "
            "warband roster.")]),
-        # The flavour text printed for the House of Mercy is the one of the Ancient Barrows of the Death Covens.
         ("house-of-mercy", "House of Mercy", "Maison de la miséricorde",
-         "Set beneath the eastern hills on the City's outskirts, these ancient barrows have long stood silent. Now, "
-         "rumours spread of the restless dead and an undead lord gathering his forgotten host, preparing to march upon "
-         "the City once more.",
+         "On nights when souls depart, a chorus of lamentations can be heard from the House of Mercy. A frightful "
+         "sound that carries down the streets and chills the hearts of all who hear it.",
          [("wailing-lamentations", "Wailing Lamentations", "Lamentations plaintives",
            "Each time a fighter in this warband is killed, every Banshee in this warband earns 10 additional bonus "
            "experience in step 3 of the aftermath sequence.")]),
@@ -222,7 +219,6 @@ def build(md_path):
         m("flail", "Flail", "Fléau", 14, 3, 0, 1, "d3", ["off-hand", "wrap"]),
         m("great-club-warhammer", "Great Club/Warhammer", "Grand gourdin/Marteau de guerre", 38, 3, -1, 2, "d3+1",
           ["bludgeon", "two-handed", "unwieldy"]),
-        # Printed in the weapon table, in no armoury list (RULES_ASSUMPTIONS.md, A65).
         m("halberd", "Halberd", "Hallebarde", 34, 3, -1, 1, "d3+1", ["brace", "polearm", "two-handed"]),
         m("heavy-axe", "Heavy Axe", "Hache lourde", 42, 3, -2, 2, "d3+1", ["two-handed", "unwieldy"]),
         m("heavy-flail", "Heavy-Flail", "Fléau lourd", 38, 3, -1, 2, "d3+1", ["two-handed", "unwieldy", "wrap"]),
@@ -274,6 +270,7 @@ def build(md_path):
     by_fr = {w["name"]["fr"]: w for w in wargear}
     LISTS = [
         ("wraith", "Wraith List", "Liste des Spectres"),
+        ("wraith-ranged", "Wraith Ranged Weapon List", "Liste des armes à distance des Spectres"),
         ("champion", "Champion List", "Liste des Champions"),
         ("practitioner", "Practitioner List", "Liste des Praticiens"),
         ("wretch", "Wretch List", "Liste des Misérables"),
@@ -320,8 +317,7 @@ def build(md_path):
          [("immortal-lord", "Immortal Lord", "Seigneur immortel", "When this fighter is recruited, pick 2 skills for them."),
           ETHEREAL],
          WRAITH_CHAMP, "Follow my lantern's light, and let the living know thy wrath.", 155),
-        # Keywords as printed: no Wraith, Undead or Fly keyword (RULES_ASSUMPTIONS.md, A61).
-        ("executioner", "Executioner", "leader", ["leader", "mercenary", "human", "witch-hunter"], 165, None,
+        ("executioner", "Executioner", "leader", ["leader", "wraith", "undead", "fly"], 165, None,
          (5, 3, 6, 5, 3, 3, 6), ["wraith", "champion"], ["executioners-axe"], (60, "d6"), [], (1, 0, None),
          [IMMORTAL_CHAMPION, ETHEREAL],
          "This fighter is equipped with an Executioner's Axe, (included in their recruit cost). This fighter can be "
@@ -332,7 +328,8 @@ def build(md_path):
          [caster("master-of-dark-magic", "Master of Dark Magic", "Maître de la magie sombre", "Lore of the Dark Moon", 2),
           ETHEREAL],
          CHAMP_PRACT, "The body is merely a vessel for the soul.", 156),
-        ("banshee-matriarch", "Banshee Matriarch", "leader", ["leader", "wraith", "undead", "wizard", "fly"], 185, None,
+        ("banshee-matriarch", "Banshee Matriarch", "leader", ["leader", "wraith", "banshee", "undead", "wizard", "fly"], 185,
+         None,
          (5, 4, 6, 5, 3, 5, 6), ["champion", "practitioner"], ["spectral-touch"], (60, "d6"), [PALE], (0, 2, PALE),
          [caster("master-of-pale-magic", "Master of Pale Magic", "Maître de la magie pâle", "Lore of the Pale Moon", 2),
           ETHEREAL, SCREAM],
@@ -341,19 +338,18 @@ def build(md_path):
          (5, 4, 6, 5, 3, 4, 4), ["champion", "practitioner"], [], (40, "d6"), [DARK], (0, 1, DARK),
          [caster("dark-magic", "Dark Magic", "Magie sombre", "Lore of the Dark Moon", 1), ETHEREAL],
          CHAMP_PRACT, "The veil between life and death thins below the waxing moon.", 157),
-        # 145 silver in the fighters list, 135 on the scroll: the list cost is kept (RULES_ASSUMPTIONS.md, A62).
-        ("banshee-witch", "Banshee Witch", "champion", ["champion", "wraith", "undead", "wizard", "fly"], 145, 1,
-         (5, 3, 6, 5, 3, 4, 5), ["champion", "practitioner"], ["spectral-touch"], (40, "d6"), [PALE], (0, 1, PALE),
+        ("banshee-witch", "Banshee Witch", "champion", ["champion", "wraith", "banshee", "undead", "wizard", "fly"], 135,
+         1, (5, 4, 6, 5, 3, 4, 5), ["champion", "practitioner"], ["spectral-touch"], (40, "d6"), [PALE], (0, 1, PALE),
          [caster("pale-magic", "Pale Magic", "Magie pâle", "Lore of the Pale Moon", 1), ETHEREAL, SCREAM],
          TOUCH, "In pale moonlight, hear my song.", 157),
-        # Keywords as printed: no Wraith, Undead or Fly keyword (RULES_ASSUMPTIONS.md, A61).
-        ("wraith-champion", "Wraith Champion", "champion", ["champion", "mercenary", "human"], 110, None,
+        ("wraith-champion", "Wraith Champion", "champion", ["champion", "wraith", "undead", "fly"], 110, None,
          (5, 3, 6, 5, 3, 3, 5), ["wraith", "champion"], [], (40, "d6"), [], (1, 0, None),
          [IMMORTAL_CHAMPION, ETHEREAL],
          WRAITH_CHAMP, "The harvest of souls has come.", 158),
         ("wraith", "Wraith", "henchman", ["henchman", "wraith", "undead", "fly"], 70, None,
-         (5, 4, 4, 5, 3, 3, 4), ["wraith"], [], (20, "d6"), [], (0, 0, None), [ETHEREAL],
-         "This fighter can be equipped with wargear from the Wraith List from the Spectral Armoury.",
+         (5, 4, 4, 5, 3, 3, 4), ["wraith", "wraith-ranged"], [], (20, "d6"), [], (0, 0, None), [ETHEREAL],
+         "This fighter can be equipped with wargear from the Wraith List and the Wraith Ranged Weapon List from the "
+         "Spectral Armoury.",
          "Let the living suffer.", 158),
         ("banshee", "Banshee", "henchman", ["henchman", "wraith", "banshee", "undead", "fly"], 90, None,
          (5, 4, 6, 5, 3, 3, 4), [], ["spectral-touch"], (20, "d6"), [], (0, 0, None), [ETHEREAL, SCREAM],
@@ -459,9 +455,8 @@ def build(md_path):
              "This skill cannot be picked for a Leader.\n"
              "Add 1 to the Attacks value of this fighter's melee weapons while they are within 3\" of your warband's "
              "Leader."),
-            # The book names an "Ensorcelled Scythe" that is not in the Spectral Armoury (RULES_ASSUMPTIONS.md, A65).
             ("reaper", "Reaper", "Faucheur",
-             "If this fighter is equipped with a Scythe or an Ensorcelled Scythe, add 1 to its Attacks value."),
+             "If this fighter is equipped with a Scythe, add 1 to its Attacks value."),
             ("incorporeal", "Incorporeal", "Incorporel",
              "This fighter can move through terrain features as if they were not there. It cannot end its move in a "
              "terrain feature."),

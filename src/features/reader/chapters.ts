@@ -32,6 +32,7 @@ export const CHAPTERS: readonly Chapter[] = [
   { id: "nachtwraiths", file: "13_nachtwraiths.md", title: "Spectres de la Nuit" },
   { id: "campagnes", file: "12_campagne.md", title: "Campagnes" },
   { id: "reference", file: "10_aide-de-jeu.md", title: "Référence" },
+  { id: "journal-1-21", file: "11_journal-modifications-1.21.md", title: "Modifications de la v1.21" },
   { id: "journal-1-20", file: "11_journal-modifications-1.20.md", title: "Modifications de la v1.20" },
   { id: "journal-1-11", file: "11_journal-modifications-1.11.md", title: "Modifications de la v1.11" },
   { id: "journal-1-10", file: "11_journal-modifications-1.10.md", title: "Modifications de la v1.10" },

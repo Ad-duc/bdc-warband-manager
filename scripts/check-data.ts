@@ -380,7 +380,7 @@ const LAYOUTS: Record<string, FactionLayout> = {
   verminkin: {
     file: "07_verminkin.md",
     names: "Noms des Vermineux",
-    armouryStart: "## Armurerie des Vermineux (*Vermin Armoury*)",
+    armouryStart: "## Armurerie des Vermineux (*Verminkin Armoury*)",
     melee: "Armurerie des Vermineux - Armes de corps à corps",
     ranged: "Armurerie des Vermineux - Armes à distance",
     armourItems: "Armurerie des Vermineux - Armures et objets",

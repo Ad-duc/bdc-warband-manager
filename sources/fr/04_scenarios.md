@@ -364,19 +364,19 @@ Ignorez les règles "Groupes de combat (*Battle Groups*)" et "Arrivée des renfo
 
 #### 3 - Le Quartier abandonné (*The Forsaken Quarter*)
 
-À partir du **3e round**, au début du round, si 1 joueur a moins de marques de domination (*domination mark*) que son adversaire, il peut choisir l'un des quartiers (*quarter*) du champ de bataille (*battlefield*), qui devient le quartier abandonné (*forsaken quarter*) pour ce round.
+À partir du **3e round**, au début du round, si 1 joueur a moins de marques de victoire (*victory mark*) que son adversaire, il peut choisir l'un des quartiers (*quarter*) du champ de bataille (*battlefield*), qui devient le quartier abandonné (*forsaken quarter*) pour ce round.
 
 Le quartier abandonné (*forsaken quarter*) ne peut pas être contrôlé (*control*).
 
 #### 4 - Guerre de territoire (*Turf War*)
 
-Le quartier (*quarter*) du champ de bataille (*battlefield*) où se trouve le point d'entrée (*entry point*) d'une bande (*warband*) est son quartier de départ (*home quarter*). Les joueurs obtiennent 3 marques de domination (*domination mark*) à la place de 1 quand ils contrôlent (*control*) le quartier de départ (*home quarter*) de la bande (*warband*) adverse.
+Le quartier (*quarter*) du champ de bataille (*battlefield*) où se trouve le point d'entrée (*entry point*) d'une bande (*warband*) est son quartier de départ (*home quarter*). Les joueurs obtiennent 3 marques de victoire (*victory mark*) à la place de 1 quand ils contrôlent (*control*) le quartier de départ (*home quarter*) de la bande (*warband*) adverse.
 
 #### 5 - Le Quartier critique (*The Critical Quarter*)
 
 À partir du **2e round**, au début du round, les joueurs déterminent au hasard 1 des quartiers (*quarter*), qui devient le quartier critique (*critical quarter*) pour ce round.
 
-Un joueur obtient 1 marque de domination (*domination mark*) supplémentaire quand il contrôle (*control*) le quartier critique (*critical quarter*).
+Un joueur obtient 1 marque de victoire (*victory mark*) supplémentaire quand il contrôle (*control*) le quartier critique (*critical quarter*).
 
 #### 6 - La Statue du Saint (*Saint's Statue*)
 
@@ -1049,7 +1049,7 @@ Des clés sont nécessaires pour ouvrir chaque chambre forte (*vault*). En comme
 
 #### 4 - Premiers arrivés (*First to Arrive*)
 
-Pendant le déploiement, l'outsider (*underdog*) peut placer les combattants (*fighter*) de son groupe de combat (*battle group*) entièrement à 12" ou moins horizontalement de son point d'entrée (*entry point*), à la place de 6".
+Au premier round, l'outsider (*underdog*) peut ajouter 1 aux jets de course (*run roll*) effectués pour les combattants alliés (*friendly fighter*).
 
 #### 5 - Tempête occulte (*Eldritch Storm*)
 
@@ -1203,3 +1203,7 @@ Points relevés page par page :
 - p. 45 et 46 (v1.20) : scénario V : "holding" devient "ruined holding" ("possession en ruine") et "Outside" devient "Beyond". Le rebondissement 4 est renommé "Stragglers" ("Retardataires") et cite le résultat "Delayed".
 - p. 51 et 52 (v1.20) : nouveau scénario VIII. "town square" est rendu par "place publique", "burn score" par "score de combustion", "pyre roll" par "jet de bûcher". Les récompenses de campagne sont imprimées sur deux colonnes, sous "The Disruptor" et "The Ritualist" : rendues par deux listes. Seaux d'eau : le score est réduit "to a minimum of 1", alors qu'il commence à 0 : traduit tel quel. La VO écrit "Random Direction dice" : "dé de direction".
 - p. 53 et 54 (v1.20) : nouveau scénario IX. "vault" est rendu par "chambre forte", comme la Chambre forte cachée du scénario VII, et "claim" par "revendiquer". La VO écrit "Relic table" (ailleurs "Relics table"), "only 2 entry point", "1 of rumours", "subract" et "enemy non-Beast fighter" au singulier : sans effet en VF. Premiers arrivés parle de 12" "instead of 6"", alors que le déploiement du scénario se fait déjà à 12" : traduit tel quel (voir RULES_ASSUMPTIONS.md).
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20.
+- p. 43 (v1.21) : les rebondissements 3, 4 et 5 du scénario III parlent enfin de "victory marks" : "marques de victoire". Le terme "domination mark" disparaît du livre.
+- p. 49 (v1.21) : Pluie battante : ponctuation corrigée par la VO, sans effet en VF.
+- p. 54 et 55 (v1.21) : scénario IX : "one" et "two" en toutes lettres, "consists of", "subtract" (coquilles corrigées). Premiers arrivés est réécrit : l'outsider ajoute 1 aux jets de course au premier round, au lieu d'un déploiement à 12". "friendly fighters" est rendu par "combattants alliés", comme au scénario I.

@@ -1,7 +1,7 @@
 """
 File:     scripts/generators/death_covens.py
 Role:     Builds the Death Covens faction data from 08_death-covens.md (French
-          texts extracted and cleaned) and the English playtest v1.20 texts
+          texts extracted and cleaned) and the English playtest v1.21 texts
           typed below (typos fixed, see RULES_ASSUMPTIONS.md D03).
 Author:   Adrien Duclaud
 Created:  2026-10-12

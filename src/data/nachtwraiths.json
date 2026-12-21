@@ -14,7 +14,7 @@
     "fr": "La Pourriture noire a déchaîné sur la Cité une vague de mort d'une ampleur jamais vue. Les cadavres ont été laissés en tas dans les rues, à pourrir, et, privées des rites funéraires qui leur étaient dus, certaines de ces âmes tourmentées se sont attardées, enchaînées à la Cité par la souffrance de leurs derniers instants.\nDepuis l'effondrement de la Cité, ses habitants survivants ont appris à avancer avec prudence les nuits où la lune brille d'un éclat clair, car des bandes de spectres sans repos rôdent désormais dans les rues, en quête de vengeance et de sang.\nLes Spectres de la Nuit, comme on les nomme, peuvent prendre bien des formes, des esprits de villageois massacrés et de prisonniers exécutés aux âmes d'érudits qui se sont aventurés trop loin dans les magies interdites. Ces fantômes sont liés à la Cité. Incapables de trouver la paix et le sommeil, ils se rassemblent en bandes pour tourmenter les vivants."
   },
   "armouryName": { "en": "Spectral Armoury", "fr": "Armurerie spectrale" },
-  "sourceRef": { "page": 143, "md": "13_nachtwraiths.md > Spectres de la Nuit" },
+  "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Spectres de la Nuit" },
   "assets": { "shield": "bouclier_nachtwraiths.webp", "accentColor": null },
 
   "origins": [
@@ -30,7 +30,7 @@
       "specialRules": [],
       "profileLimits": [],
       "uncappedFighterIds": [],
-      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Hameau massacré" }
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Hameau massacré" }
     },
     {
       "id": "amethyst-scholars",
@@ -44,7 +44,7 @@
       "specialRules": [],
       "profileLimits": [{ "fighterId": "amethyst-mage", "limit": 2 }],
       "uncappedFighterIds": [],
-      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Érudits d'améthyste" }
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Érudits d'améthyste" }
     },
     {
       "id": "condemned-souls",
@@ -58,7 +58,7 @@
       "specialRules": [],
       "profileLimits": [],
       "uncappedFighterIds": [],
-      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Âmes condamnées" }
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Âmes condamnées" }
     },
     {
       "id": "forsaken-convent",
@@ -72,7 +72,7 @@
       "specialRules": [],
       "profileLimits": [{ "fighterId": "banshee-witch", "limit": 2 }],
       "uncappedFighterIds": [],
-      "sourceRef": { "page": 144, "md": "13_nachtwraiths.md > Couvent abandonné" }
+      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Couvent abandonné" }
     }
   ],
 
@@ -90,8 +90,8 @@
           "name": { "en": "Place of Gathering", "fr": "Lieu de rassemblement" },
           "tag": null,
           "text": {
-            "en": "In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Shade to your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver.",
-            "fr": "À l'étape 6 de la séquence d'après-bataille, lancez 2 dés. Si l'un des résultats est un 6, vous pouvez recruter une Ombre dans votre bande pour 0 pièce d'argent. Si les deux résultats sont des 6, vous pouvez recruter un Spectre dans votre bande pour 0 pièce d'argent."
+            "en": "In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Grave Wretch to your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver.",
+            "fr": "À l'étape 6 de la séquence d'après-bataille, lancez 2 dés. Si l'un des résultats est un 6, vous pouvez recruter un Misérable des tombes dans votre bande pour 0 pièce d'argent. Si les deux résultats sont des 6, vous pouvez recruter un Spectre dans votre bande pour 0 pièce d'argent."
           }
         },
         {
@@ -105,7 +105,7 @@
         }
       ],
       "trackers": [],
-      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Vieille salle communale" }
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Vieille salle communale" }
     },
     {
       "id": "astronomers-tower",
@@ -126,7 +126,7 @@
         }
       ],
       "trackers": [],
-      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Tour de l'astronome" }
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Tour de l'astronome" }
     },
     {
       "id": "abandoned-gaol",
@@ -147,14 +147,14 @@
         }
       ],
       "trackers": [],
-      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Geôle abandonnée" }
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Geôle abandonnée" }
     },
     {
       "id": "house-of-mercy",
       "name": { "en": "House of Mercy", "fr": "Maison de la miséricorde" },
       "flavour": {
-        "en": "Set beneath the eastern hills on the City's outskirts, these ancient barrows have long stood silent. Now, rumours spread of the restless dead and an undead lord gathering his forgotten host, preparing to march upon the City once more.",
-        "fr": "Nichés sous les collines de l'est, aux abords de la Cité, ces tumulus anciens sont longtemps restés silencieux. Aujourd'hui, des rumeurs parlent de morts sans repos et d'un seigneur mort-vivant qui rassemble son armée oubliée et se prépare à marcher une fois encore sur la Cité."
+        "en": "On nights when souls depart, a chorus of lamentations can be heard from the House of Mercy. A frightful sound that carries down the streets and chills the hearts of all who hear it.",
+        "fr": "Les nuits où des âmes s'en vont, un chœur de lamentations s'élève de la Maison de la miséricorde. Un son effroyable, qui se répand dans les rues et glace le cœur de tous ceux qui l'entendent."
       },
       "rules": [
         {
@@ -168,7 +168,7 @@
         }
       ],
       "trackers": [],
-      "sourceRef": { "page": 145, "md": "13_nachtwraiths.md > Maison de la miséricorde" }
+      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Maison de la miséricorde" }
     }
   ],
 
@@ -191,7 +191,7 @@
           }
         }
       ],
-      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Oubliette" }
+      "sourceRef": { "page": 147, "md": "13_nachtwraiths.md > Oubliette" }
     },
     {
       "id": "chandlery",
@@ -220,7 +220,7 @@
           }
         }
       ],
-      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Ciergerie" }
+      "sourceRef": { "page": 147, "md": "13_nachtwraiths.md > Ciergerie" }
     },
     {
       "id": "warden-chambers",
@@ -240,7 +240,7 @@
           }
         }
       ],
-      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Chambres des gardiens" }
+      "sourceRef": { "page": 147, "md": "13_nachtwraiths.md > Chambres des gardiens" }
     },
     {
       "id": "ferryman",
@@ -260,7 +260,7 @@
           }
         }
       ],
-      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Passeur" }
+      "sourceRef": { "page": 147, "md": "13_nachtwraiths.md > Passeur" }
     },
     {
       "id": "amethyst-lodestone",
@@ -280,7 +280,7 @@
           }
         }
       ],
-      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Pierre d'ancrage d'améthyste" }
+      "sourceRef": { "page": 147, "md": "13_nachtwraiths.md > Pierre d'ancrage d'améthyste" }
     },
     {
       "id": "disenchantment-hall",
@@ -300,7 +300,7 @@
           }
         }
       ],
-      "sourceRef": { "page": 146, "md": "13_nachtwraiths.md > Salle de désenchantement" }
+      "sourceRef": { "page": 147, "md": "13_nachtwraiths.md > Salle de désenchantement" }
     }
   ],
   "nameTable": null,
@@ -349,13 +349,13 @@
         "en": "Follow my lantern's light, and let the living know thy wrath.",
         "fr": "Suivez la lumière de ma lanterne, et que les vivants connaissent votre courroux."
       },
-      "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Seigneur spectre" }
+      "sourceRef": { "page": 156, "md": "13_nachtwraiths.md > Seigneur spectre" }
     },
     {
       "id": "executioner",
       "name": { "en": "Executioner", "fr": "Bourreau" },
       "category": "leader",
-      "keywords": ["leader", "mercenary", "human", "witch-hunter"],
+      "keywords": ["leader", "wraith", "undead", "fly"],
       "cost": 165,
       "limit": null,
       "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 6 },
@@ -394,7 +394,7 @@
         "en": "Thy judgement has come. Kneel before me.",
         "fr": "Ton jugement est venu. Agenouille-toi devant moi."
       },
-      "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Bourreau" }
+      "sourceRef": { "page": 156, "md": "13_nachtwraiths.md > Bourreau" }
     },
     {
       "id": "amethyst-high-mage",
@@ -439,13 +439,13 @@
         "en": "The body is merely a vessel for the soul.",
         "fr": "Le corps n'est qu'un réceptacle pour l'âme."
       },
-      "sourceRef": { "page": 156, "md": "13_nachtwraiths.md > Haut mage d'améthyste" }
+      "sourceRef": { "page": 157, "md": "13_nachtwraiths.md > Haut mage d'améthyste" }
     },
     {
       "id": "banshee-matriarch",
       "name": { "en": "Banshee Matriarch", "fr": "Matriarche banshee" },
       "category": "leader",
-      "keywords": ["leader", "wraith", "undead", "wizard", "fly"],
+      "keywords": ["leader", "wraith", "banshee", "undead", "wizard", "fly"],
       "cost": 185,
       "limit": null,
       "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 5, "lf": 6 },
@@ -490,7 +490,7 @@
         "fr": "Ce combattant est équipé d'un Toucher spectral, compris dans son coût de recrutement. Il peut être équipé de l'équipement de la Liste des Champions et de la Liste des Praticiens de l'Armurerie spectrale."
       },
       "quote": { "en": "Gather unto me, wayward spirits.", "fr": "Rassemblez-vous auprès de moi, esprits égarés." },
-      "sourceRef": { "page": 156, "md": "13_nachtwraiths.md > Matriarche banshee" }
+      "sourceRef": { "page": 157, "md": "13_nachtwraiths.md > Matriarche banshee" }
     },
     {
       "id": "amethyst-mage",
@@ -535,16 +535,16 @@
         "en": "The veil between life and death thins below the waxing moon.",
         "fr": "Le voile entre la vie et la mort s'amincit sous la lune croissante."
       },
-      "sourceRef": { "page": 157, "md": "13_nachtwraiths.md > Mage d'améthyste" }
+      "sourceRef": { "page": 158, "md": "13_nachtwraiths.md > Mage d'améthyste" }
     },
     {
       "id": "banshee-witch",
       "name": { "en": "Banshee Witch", "fr": "Sorcière banshee" },
       "category": "champion",
-      "keywords": ["champion", "wraith", "undead", "wizard", "fly"],
-      "cost": 145,
+      "keywords": ["champion", "wraith", "banshee", "undead", "wizard", "fly"],
+      "cost": 135,
       "limit": 1,
-      "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 3, "wl": 4, "lf": 5 },
+      "stats": { "mv": 5, "bl": 4, "bw": 6, "ar": 5, "in": 3, "wl": 4, "lf": 5 },
       "allowedWargearLists": ["champion", "practitioner"],
       "fixedWargearIds": ["spectral-touch"],
       "startingExperience": { "base": 40, "dice": "d6" },
@@ -586,13 +586,13 @@
         "fr": "Ce combattant est équipé d'un Toucher spectral, compris dans son coût de recrutement. Il peut être équipé de l'équipement de la Liste des Champions et de la Liste des Praticiens de l'Armurerie spectrale."
       },
       "quote": { "en": "In pale moonlight, hear my song.", "fr": "Dans la pâle clarté de la lune, entends mon chant." },
-      "sourceRef": { "page": 157, "md": "13_nachtwraiths.md > Sorcière banshee" }
+      "sourceRef": { "page": 158, "md": "13_nachtwraiths.md > Sorcière banshee" }
     },
     {
       "id": "wraith-champion",
       "name": { "en": "Wraith Champion", "fr": "Champion spectre" },
       "category": "champion",
-      "keywords": ["champion", "mercenary", "human"],
+      "keywords": ["champion", "wraith", "undead", "fly"],
       "cost": 110,
       "limit": null,
       "stats": { "mv": 5, "bl": 3, "bw": 6, "ar": 5, "in": 3, "wl": 3, "lf": 5 },
@@ -628,7 +628,7 @@
         "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Spectres et de la Liste des Champions de l'Armurerie spectrale."
       },
       "quote": { "en": "The harvest of souls has come.", "fr": "La moisson des âmes est venue." },
-      "sourceRef": { "page": 158, "md": "13_nachtwraiths.md > Champion spectre" }
+      "sourceRef": { "page": 159, "md": "13_nachtwraiths.md > Champion spectre" }
     },
     {
       "id": "wraith",
@@ -638,7 +638,7 @@
       "cost": 70,
       "limit": null,
       "stats": { "mv": 5, "bl": 4, "bw": 4, "ar": 5, "in": 3, "wl": 3, "lf": 4 },
-      "allowedWargearLists": ["wraith"],
+      "allowedWargearLists": ["wraith", "wraith-ranged"],
       "fixedWargearIds": [],
       "startingExperience": { "base": 20, "dice": "d6" },
       "knownSpellLoreIds": [],
@@ -657,11 +657,11 @@
       "options": null,
       "formOf": null,
       "wargearText": {
-        "en": "This fighter can be equipped with wargear from the Wraith List from the Spectral Armoury.",
-        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Spectres de l'Armurerie spectrale."
+        "en": "This fighter can be equipped with wargear from the Wraith List and the Wraith Ranged Weapon List from the Spectral Armoury.",
+        "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Spectres et de la Liste des armes à distance des Spectres de l'Armurerie spectrale."
       },
       "quote": { "en": "Let the living suffer.", "fr": "Que les vivants souffrent." },
-      "sourceRef": { "page": 158, "md": "13_nachtwraiths.md > Spectre" }
+      "sourceRef": { "page": 159, "md": "13_nachtwraiths.md > Spectre" }
     },
     {
       "id": "banshee",
@@ -703,7 +703,7 @@
         "fr": "Ce combattant est équipé d'un Toucher spectral, compris dans son coût de recrutement. Il ne peut être équipé d'aucun autre équipement."
       },
       "quote": { "en": "You shall know my sorrow...", "fr": "Tu connaîtras mon chagrin..." },
-      "sourceRef": { "page": 159, "md": "13_nachtwraiths.md > Banshee" }
+      "sourceRef": { "page": 160, "md": "13_nachtwraiths.md > Banshee" }
     },
     {
       "id": "grave-wretch",
@@ -745,7 +745,7 @@
         "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Misérables de l'Armurerie spectrale."
       },
       "quote": null,
-      "sourceRef": { "page": 159, "md": "13_nachtwraiths.md > Misérable des tombes" }
+      "sourceRef": { "page": 160, "md": "13_nachtwraiths.md > Misérable des tombes" }
     },
     {
       "id": "revenant-host",
@@ -778,7 +778,7 @@
         "fr": "Ce combattant est équipé de Griffes spectrales, comprises dans son coût de recrutement. Il ne peut être équipé d'aucun autre équipement."
       },
       "quote": { "en": "We rise as one.", "fr": "Nous nous levons comme un seul." },
-      "sourceRef": { "page": 160, "md": "13_nachtwraiths.md > Légion de revenants" }
+      "sourceRef": { "page": 161, "md": "13_nachtwraiths.md > Légion de revenants" }
     },
     {
       "id": "spectral-horseman",
@@ -820,7 +820,7 @@
         "fr": "Ce combattant peut être équipé de l'équipement de la Liste des Cavaliers de l'Armurerie spectrale."
       },
       "quote": { "en": "Death rides this night.", "fr": "La mort chevauche cette nuit." },
-      "sourceRef": { "page": 160, "md": "13_nachtwraiths.md > Cavalier spectral" }
+      "sourceRef": { "page": 161, "md": "13_nachtwraiths.md > Cavalier spectral" }
     }
   ],
 
@@ -844,7 +844,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "axe",
@@ -865,7 +865,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "club-mace-hammer",
@@ -886,7 +886,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "dagger",
@@ -907,7 +907,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "ensorcelled-weapon",
@@ -931,7 +931,7 @@
         "en": "You can use any weapon to represent the Ensorcelled Weapon.",
         "fr": "Vous pouvez utiliser n'importe quelle arme pour représenter l'Arme ensorcelée."
       },
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "executioners-axe",
@@ -952,7 +952,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "flail",
@@ -973,7 +973,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "great-club-warhammer",
@@ -994,7 +994,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "halberd",
@@ -1015,7 +1015,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "heavy-axe",
@@ -1036,7 +1036,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "heavy-flail",
@@ -1057,7 +1057,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "scythe",
@@ -1078,7 +1078,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "spear",
@@ -1099,7 +1099,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "spectral-claws",
@@ -1120,7 +1120,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "spectral-touch",
@@ -1141,7 +1141,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "sword",
@@ -1162,7 +1162,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "trampling-hooves",
@@ -1183,7 +1183,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "zweihander",
@@ -1204,7 +1204,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes de corps à corps" }
     },
     {
       "id": "cursed-crossbow",
@@ -1225,7 +1225,7 @@
       "weaponImprovements": [],
       "text": null,
       "designerNote": null,
-      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes à distance" }
+      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Armurerie spectrale - Armes à distance" }
     },
     {
       "id": "cursed-candelabra",
@@ -1249,7 +1249,7 @@
         "fr": "Les combattants Humains et Demi-humains ne peuvent pas être soignés tant qu'ils sont à 6\" ou moins d'un combattant équipé de cet objet."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Candélabre maudit" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Candélabre maudit" }
     },
     {
       "id": "dark-hourglass",
@@ -1273,7 +1273,7 @@
         "fr": "Une fois par bataille, ce combattant peut utiliser cet objet pendant son activation. Dans ce cas, il peut effectuer 1 Mouvement supplémentaire."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Sablier sombre" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Sablier sombre" }
     },
     {
       "id": "ensorcelled-bell",
@@ -1297,7 +1297,7 @@
         "fr": "Une fois par bataille, vous pouvez relancer un jet de fiasco effectué pour ce combattant."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Cloche ensorcelée" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Cloche ensorcelée" }
     },
     {
       "id": "grimoire",
@@ -1321,7 +1321,7 @@
         "fr": "Une fois par bataille, après que ce combattant a effectué un jet de lancement, vous pouvez relancer le jet de lancement."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Grimoire" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Grimoire" }
     },
     {
       "id": "spectral-banner",
@@ -1345,7 +1345,7 @@
         "fr": "Tant que ce combattant est sur le champ de bataille, vous pouvez relancer les tests de déroute.\nVous pouvez relancer les tests de Volonté effectués par les combattants alliés tant qu'ils sont à 12\" ou moins de ce combattant et que ce combattant est visible pour eux."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Bannière spectrale" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Bannière spectrale" }
     },
     {
       "id": "twilight-lantern",
@@ -1369,7 +1369,7 @@
         "fr": "Dégradez de 1 la valeur d'Armure des combattants ennemis Humains et Demi-humains tant qu'ils sont engagés avec un combattant équipé de cet objet."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Lanterne crépusculaire" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Lanterne crépusculaire" }
     },
     {
       "id": "warding-wisps",
@@ -1393,7 +1393,7 @@
         "fr": "Une fois par bataille, vous pouvez relancer un jet d'armure effectué pour ce combattant."
       },
       "designerNote": null,
-      "sourceRef": { "page": 150, "md": "13_nachtwraiths.md > Feux follets protecteurs" }
+      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Feux follets protecteurs" }
     }
   ],
 
@@ -1401,27 +1401,33 @@
     {
       "id": "wraith",
       "name": { "en": "Wraith List", "fr": "Liste des Spectres" },
-      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Spectres" },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Liste des Spectres" },
       "entries": [
         { "wargearId": "axe", "cost": 16 },
         { "wargearId": "club-mace-hammer", "cost": 14 },
         { "wargearId": "dagger", "cost": 10 },
         { "wargearId": "flail", "cost": 14 },
         { "wargearId": "great-club-warhammer", "cost": 38 },
+        { "wargearId": "halberd", "cost": 34 },
         { "wargearId": "heavy-axe", "cost": 42 },
         { "wargearId": "heavy-flail", "cost": 38 },
         { "wargearId": "scythe", "cost": 22 },
         { "wargearId": "spear", "cost": 16 },
         { "wargearId": "sword", "cost": 18 },
         { "wargearId": "zweihander", "cost": 42 },
-        { "wargearId": "cursed-crossbow", "cost": 30 },
         { "wargearId": "spectral-banner", "cost": 25 }
       ]
     },
     {
+      "id": "wraith-ranged",
+      "name": { "en": "Wraith Ranged Weapon List", "fr": "Liste des armes à distance des Spectres" },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Liste des armes à distance des Spectres" },
+      "entries": [{ "wargearId": "cursed-crossbow", "cost": 30 }]
+    },
+    {
       "id": "champion",
       "name": { "en": "Champion List", "fr": "Liste des Champions" },
-      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Champions" },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Liste des Champions" },
       "entries": [
         { "wargearId": "cursed-candelabra", "cost": 15 },
         { "wargearId": "dark-hourglass", "cost": 30 },
@@ -1434,7 +1440,7 @@
     {
       "id": "practitioner",
       "name": { "en": "Practitioner List", "fr": "Liste des Praticiens" },
-      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Praticiens" },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Liste des Praticiens" },
       "entries": [
         { "wargearId": "arcane-staff", "cost": 10 },
         { "wargearId": "ensorcelled-weapon", "cost": 26 }
@@ -1443,20 +1449,20 @@
     {
       "id": "wretch",
       "name": { "en": "Wretch List", "fr": "Liste des Misérables" },
-      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Misérables" },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Liste des Misérables" },
       "entries": [
         { "wargearId": "axe", "cost": 16 },
         { "wargearId": "club-mace-hammer", "cost": 14 },
-        { "wargearId": "sword", "cost": 18 },
         { "wargearId": "dagger", "cost": 10 },
-        { "wargearId": "flail", "cost": 18 },
-        { "wargearId": "cursed-candelabra", "cost": 25 }
+        { "wargearId": "flail", "cost": 14 },
+        { "wargearId": "sword", "cost": 18 },
+        { "wargearId": "cursed-candelabra", "cost": 15 }
       ]
     },
     {
       "id": "horseman",
       "name": { "en": "Horseman List", "fr": "Liste des Cavaliers" },
-      "sourceRef": { "page": 148, "md": "13_nachtwraiths.md > Liste des Cavaliers" },
+      "sourceRef": { "page": 149, "md": "13_nachtwraiths.md > Liste des Cavaliers" },
       "entries": [
         { "wargearId": "scythe", "cost": 22 },
         { "wargearId": "zweihander", "cost": 42 }
@@ -1476,7 +1482,7 @@
         ]
       },
       "eligibilityLabel": { "en": "Wraith Leaders and Champions only", "fr": "Chefs et Champions Spectres uniquement" },
-      "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Puissantes apparitions" },
+      "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Puissantes apparitions" },
       "skills": [
         {
           "id": "phantom-strike",
@@ -1485,7 +1491,7 @@
             "en": "Once per battle, while this fighter is making melee attacks, after making the attack rolls, you can pick 1 of their critical hits. That critical hit cannot be parried.",
             "fr": "Une fois par bataille, pendant que ce combattant effectue des attaques au corps à corps, après les jets d'attaque, vous pouvez choisir 1 de ses touches critiques. Cette touche critique ne peut pas être parée."
           },
-          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Frappe fantôme" }
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Frappe fantôme" }
         },
         {
           "id": "ghastly-visage",
@@ -1494,7 +1500,7 @@
             "en": "This fighter causes fear. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a Willpower test. If they fail, their activation immediately ends.\nEnemy fighters that also cause fear can ignore this rule.",
             "fr": "Ce combattant cause la peur. Les combattants ennemis qui commencent leur activation engagés au corps à corps avec un combattant qui cause la peur doivent réussir un test de Volonté. S'ils le ratent, leur activation prend fin immédiatement.\nUn combattant ennemi qui cause la peur lui aussi peut ignorer cette règle."
           },
-          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Visage effroyable" }
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Visage effroyable" }
         },
         {
           "id": "shepherd-the-lost",
@@ -1503,7 +1509,7 @@
             "en": "Once per battle, if this fighter is not engaged, this fighter can use the following bonus action:\nShepherd the Lost [Bonus Action]: Make a Willpower test for this fighter. If passed, pick a friendly Henchman fighter that is taken down. Set up that friendly fighter within 1\" of this fighter, not engaged in melee. That fighter is healed 1D3 life.",
             "fr": "Une fois par bataille, si ce combattant n'est pas engagé, il peut utiliser l'action bonus suivante :\nGuider les égarés [Action bonus] : effectuez un test de Volonté pour ce combattant. S'il est réussi, choisissez un combattant Homme de main allié mis hors de combat. Placez ce combattant allié à 1\" ou moins de ce combattant, non engagé au corps à corps. Il est soigné de 1D3 points de vie."
           },
-          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Guider les égarés" }
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Guider les égarés" }
         },
         {
           "id": "impervious-to-steel",
@@ -1512,7 +1518,7 @@
             "en": "This fighter has an Armour value of 4+.",
             "fr": "Ce combattant a une valeur d'Armure de 4+."
           },
-          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Insensible à l'acier" }
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Insensible à l'acier" }
         },
         {
           "id": "lead-the-procession",
@@ -1521,7 +1527,7 @@
             "en": "You can re-roll run rolls made for this fighter and for friendly Henchmen while they are within 12\" of this fighter.",
             "fr": "Vous pouvez relancer les jets de course effectués pour ce combattant et pour les Hommes de main alliés tant qu'ils sont à 12\" ou moins de ce combattant."
           },
-          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Mener la procession" }
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Mener la procession" }
         },
         {
           "id": "feed-on-pain",
@@ -1530,7 +1536,7 @@
             "en": "Each time another fighter is taken down within 6\" of this fighter, this fighter can heal 1 life point.",
             "fr": "Chaque fois qu'un autre combattant est mis hors de combat à 6\" ou moins de ce combattant, ce combattant peut être soigné de 1 point de vie."
           },
-          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Se nourrir de la douleur" }
+          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Se nourrir de la douleur" }
         }
       ]
     },
@@ -1539,7 +1545,7 @@
       "name": { "en": "Gifts Beyond the Grave", "fr": "Dons d'outre-tombe" },
       "eligibility": { "kind": "keywords", "anyOf": [["wraith"]] },
       "eligibilityLabel": { "en": "Any Wraith fighter", "fr": "N'importe quel combattant Spectre" },
-      "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Dons d'outre-tombe" },
+      "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Dons d'outre-tombe" },
       "skills": [
         {
           "id": "lingering-essence",
@@ -1548,7 +1554,7 @@
             "en": "Each time this fighter activates, if it has suffered any damage, roll a dice. On a 4+, they heal 1 life point.",
             "fr": "Chaque fois que ce combattant est activé, s'il a subi des dégâts, lancez un dé. Sur 4+, il est soigné de 1 point de vie."
           },
-          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Essence persistante" }
+          "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Essence persistante" }
         },
         {
           "id": "fade-from-existence",
@@ -1557,7 +1563,7 @@
             "en": "Once per battle, this fighter can use the following bonus action:\nFade from Existence [Bonus Action]: This fighter's activation ends. Mark their location with a token and remove them from the battlefield. At the start of the next round, set them up on the battlefield, in their previous location or as close to it as possible.",
             "fr": "Une fois par bataille, ce combattant peut utiliser l'action bonus suivante :\nS'effacer de l'existence [Action bonus] : l'activation de ce combattant prend fin. Marquez son emplacement avec un pion et retirez-le du champ de bataille. Au début du round suivant, placez-le sur le champ de bataille, à son emplacement précédent ou aussi près que possible de celui-ci."
           },
-          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > S'effacer de l'existence" }
+          "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > S'effacer de l'existence" }
         },
         {
           "id": "rise-from-below",
@@ -1566,7 +1572,7 @@
             "en": "When making a reinforcement roll for this fighter, they automatically Outflank (do not roll a dice). In addition, you can set them up anywhere on the battlefield floor, more than 6\" away from all enemy fighters.",
             "fr": "Quand vous effectuez un jet de renforts pour ce combattant, il obtient automatiquement Débordement (ne lancez pas de dé). De plus, vous pouvez le placer n'importe où sur le sol du champ de bataille, à plus de 6\" de tout combattant ennemi."
           },
-          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Surgir d'en bas" }
+          "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Surgir d'en bas" }
         },
         {
           "id": "spectral-guardian",
@@ -1576,16 +1582,16 @@
             "en": "This skill cannot be picked for a Leader.\nAdd 1 to the Attacks value of this fighter's melee weapons while they are within 3\" of your warband's Leader.",
             "fr": "Cette compétence ne peut pas être choisie pour un Chef.\nAjoutez 1 à la valeur d'Attaques des armes de corps à corps de ce combattant tant qu'il est à 3\" ou moins du Chef de votre bande."
           },
-          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Gardien spectral" }
+          "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Gardien spectral" }
         },
         {
           "id": "reaper",
           "name": { "en": "Reaper", "fr": "Faucheur" },
           "text": {
-            "en": "If this fighter is equipped with a Scythe or an Ensorcelled Scythe, add 1 to its Attacks value.",
-            "fr": "Si ce combattant est équipé d'une Faux ou d'une Faux ensorcelée, ajoutez 1 à sa valeur d'Attaques."
+            "en": "If this fighter is equipped with a Scythe, add 1 to its Attacks value.",
+            "fr": "Si ce combattant est équipé d'une Faux, ajoutez 1 à sa valeur d'Attaques."
           },
-          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Faucheur" }
+          "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Faucheur" }
         },
         {
           "id": "incorporeal",
@@ -1594,7 +1600,7 @@
             "en": "This fighter can move through terrain features as if they were not there. It cannot end its move in a terrain feature.",
             "fr": "Ce combattant peut se déplacer à travers les éléments de décor comme s'ils n'étaient pas là. Il ne peut pas terminer son Mouvement dans un élément de décor."
           },
-          "sourceRef": { "page": 154, "md": "13_nachtwraiths.md > Incorporel" }
+          "sourceRef": { "page": 155, "md": "13_nachtwraiths.md > Incorporel" }
         }
       ]
     }
@@ -1605,7 +1611,7 @@
       "id": "lore-of-the-dark-moon",
       "name": { "en": "Lore of the Dark Moon", "fr": "Domaine de la Lune sombre" },
       "die": "d6",
-      "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > Domaine de la Lune sombre" },
+      "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > Domaine de la Lune sombre" },
       "spells": [
         {
           "id": "spectral-summons",
@@ -1623,7 +1629,7 @@
             "fr": "Vous pouvez choisir jusqu'à 3 combattants Hommes de main alliés à la place de 1D3."
           },
           "attack": null,
-          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 1 - Convocation spectrale" }
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 1 - Convocation spectrale" }
         },
         {
           "id": "phantom-blade",
@@ -1641,7 +1647,7 @@
             "fr": "Augmentez la portée du sort de 6\" à 12\"."
           },
           "attack": null,
-          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 2 - Lame fantôme" }
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 2 - Lame fantôme" }
         },
         {
           "id": "will-o-wisps",
@@ -1659,7 +1665,7 @@
             "fr": "La cible gagne 3 Feux follets à la place de 1D3."
           },
           "attack": null,
-          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 3 - Feux follets" }
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 3 - Feux follets" }
         },
         {
           "id": "fell-wind",
@@ -1677,7 +1683,7 @@
             "fr": "Augmentez la portée de l'aura de 9\" à 12\"."
           },
           "attack": null,
-          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 4 - Vent funeste" }
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 4 - Vent funeste" }
         },
         {
           "id": "transference-of-essence",
@@ -1695,7 +1701,7 @@
             "fr": "Augmentez la portée des deux gabarits de 12\" à 18\"."
           },
           "attack": null,
-          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 5 - Transfert d'essence" }
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 5 - Transfert d'essence" }
         },
         {
           "id": "infernal-flames",
@@ -1710,7 +1716,7 @@
           },
           "criticalText": { "en": "Add 1 to the Damage value.", "fr": "Ajoutez 1 à la valeur de Dégâts." },
           "attack": { "rend": -2, "damage": "d3" },
-          "sourceRef": { "page": 151, "md": "13_nachtwraiths.md > 6 - Flammes infernales" }
+          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 6 - Flammes infernales" }
         }
       ]
     },
@@ -1718,7 +1724,7 @@
       "id": "lore-of-the-pale-moon",
       "name": { "en": "Lore of the Pale Moon", "fr": "Domaine de la Lune pâle" },
       "die": "d6",
-      "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > Domaine de la Lune pâle" },
+      "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > Domaine de la Lune pâle" },
       "spells": [
         {
           "id": "pale-light-blessing",
@@ -1736,7 +1742,7 @@
             "fr": "La cible est soignée de 3 points de vie à la place de 1D3."
           },
           "attack": null,
-          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 1 - Bénédiction de la lumière pâle" }
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > 1 - Bénédiction de la lumière pâle" }
         },
         {
           "id": "chill-to-the-bone",
@@ -1754,7 +1760,7 @@
             "fr": "Le combattant ciblé est glacé jusqu'aux os pour le reste de la bataille."
           },
           "attack": null,
-          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 2 - Glacé jusqu'aux os" }
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > 2 - Glacé jusqu'aux os" }
         },
         {
           "id": "piercing-shard",
@@ -1769,7 +1775,7 @@
           },
           "criticalText": { "en": "Add 1 to the Damage value.", "fr": "Ajoutez 1 à la valeur de Dégâts." },
           "attack": { "rend": -2, "damage": "d3" },
-          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 3 - Éclat perforant" }
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > 3 - Éclat perforant" }
         },
         {
           "id": "phantasmal-mist",
@@ -1787,7 +1793,7 @@
             "fr": "Augmentez la portée de l'aura de 3\" à 6\"."
           },
           "attack": null,
-          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 4 - Brume fantasmagorique" }
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > 4 - Brume fantasmagorique" }
         },
         {
           "id": "petrify",
@@ -1805,7 +1811,7 @@
             "fr": "Augmentez la portée de 12\" à 15\"."
           },
           "attack": null,
-          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 5 - Pétrification" }
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > 5 - Pétrification" }
         },
         {
           "id": "eldritch-moonlight",
@@ -1823,7 +1829,7 @@
             "fr": "Tant que le sort est en jeu, les combattants alliés sont affectés tant qu'ils sont à 6\" ou moins de ce point, à la place de 3\"."
           },
           "attack": null,
-          "sourceRef": { "page": 152, "md": "13_nachtwraiths.md > 6 - Clair de lune occulte" }
+          "sourceRef": { "page": 153, "md": "13_nachtwraiths.md > 6 - Clair de lune occulte" }
         }
       ]
     }

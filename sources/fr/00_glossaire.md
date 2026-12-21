@@ -1,6 +1,6 @@
 # Black Death City - Playtest v1.20 : glossaire VO > VF
 
-Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les ajouts des lots 01 à 10 (version 4), puis mis à jour le 12/10/2026 pour la v1.03 du livre (version 5, ajouts marqués "Ajout v1.03"). Aucun terme validé n'a été modifié : les ajouts sont les termes nouveaux et les variantes d'écriture de la VO rencontrés pendant la traduction. Chacun porte la mention "Ajout du lot NN" dans sa remarque et figure aussi à la fin du lot concerné. Mis à jour le 13/10/2026 (version 6) : noms de factions, mots-clés de faction et nom commun "coven" traduits (décision H17). Mis à jour le 14/10/2026 (version 7) : Wizard devient Magicien (décision H18). Mis à jour le 14/10/2026 (version 8) : noms de combattants traduits (décision H19). Mis à jour le 15/10/2026 (version 9) : Vermigènes devient Vermineux (décision H20), Prêtre Véroleux devient Prêtre Véroleux (décision H21). Mis à jour le 26/10/2026 (version 10) : 14 termes de l'avant-première du chapitre Campagne (Curiosités, Explorer la Cité), marqués "Ajout avant-première Campagne", à confirmer à la parution. Mis à jour le 10/11/2026 (version 11) : 176 termes du chapitre 5, Campagnes, de la v1.10 (possessions, séquence d'après-bataille, curiosités, reliques), marqués "Ajout v1.10". Mis à jour le 10/11/2026 (version 12) : 59 termes des chapitres 01 à 10 de la v1.10 (améliorations de repaire et leurs règles, mot-clé Demi-humain), marqués "Ajout v1.10". Mis à jour le 14/11/2026 (version 13) : 31 termes de la v1.11 (jets de course et de charge, Mouvement de consolidation, infériorité numérique, marques de victoire, scénario VII Les Salles en ruine, tables de noms de la Guilde), marqués "Ajout v1.11", à valider ; les scénarios V et VI échangent leur numéro. Mis à jour le 06/12/2026 (version 14) : 169 termes de la v1.20 (faction des Spectres de la Nuit, scénarios VIII Brûlez la sorcière et IX Rumeurs de reliques, trait Fauchage, décomptes des améliorations de repaire, nouveautés des factions existantes), marqués "Ajout v1.20", à valider ; le nom de la faction est arrêté (décision H22).
+Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les ajouts des lots 01 à 10 (version 4), puis mis à jour le 12/10/2026 pour la v1.03 du livre (version 5, ajouts marqués "Ajout v1.03"). Aucun terme validé n'a été modifié : les ajouts sont les termes nouveaux et les variantes d'écriture de la VO rencontrés pendant la traduction. Chacun porte la mention "Ajout du lot NN" dans sa remarque et figure aussi à la fin du lot concerné. Mis à jour le 13/10/2026 (version 6) : noms de factions, mots-clés de faction et nom commun "coven" traduits (décision H17). Mis à jour le 14/10/2026 (version 7) : Wizard devient Magicien (décision H18). Mis à jour le 14/10/2026 (version 8) : noms de combattants traduits (décision H19). Mis à jour le 15/10/2026 (version 9) : Vermigènes devient Vermineux (décision H20), Prêtre Véroleux devient Prêtre Véroleux (décision H21). Mis à jour le 26/10/2026 (version 10) : 14 termes de l'avant-première du chapitre Campagne (Curiosités, Explorer la Cité), marqués "Ajout avant-première Campagne", à confirmer à la parution. Mis à jour le 10/11/2026 (version 11) : 176 termes du chapitre 5, Campagnes, de la v1.10 (possessions, séquence d'après-bataille, curiosités, reliques), marqués "Ajout v1.10". Mis à jour le 10/11/2026 (version 12) : 59 termes des chapitres 01 à 10 de la v1.10 (améliorations de repaire et leurs règles, mot-clé Demi-humain), marqués "Ajout v1.10". Mis à jour le 14/11/2026 (version 13) : 31 termes de la v1.11 (jets de course et de charge, Mouvement de consolidation, infériorité numérique, marques de victoire, scénario VII Les Salles en ruine, tables de noms de la Guilde), marqués "Ajout v1.11", à valider ; les scénarios V et VI échangent leur numéro. Mis à jour le 06/12/2026 (version 14) : 169 termes de la v1.20 (faction des Spectres de la Nuit, scénarios VIII Brûlez la sorcière et IX Rumeurs de reliques, trait Fauchage, décomptes des améliorations de repaire, nouveautés des factions existantes), marqués "Ajout v1.20", à valider ; le nom de la faction est arrêté (décision H22). Mis à jour le 19/12/2026 (version 15) : 1 terme de la v1.21 (Liste des armes à distance des Spectres), marqué "Ajout v1.21", à valider ; remarques mises à jour pour les termes que la v1.21 retire du livre (domination mark, Shade, Ensorcelled Scythe, Vermin Armoury).
 
 ## Ligne directrice
 
@@ -18,11 +18,11 @@ Glossaire validé le 10/10/2026 (version 3), complété le 11/10/2026 par les aj
 
 ## Mode d'emploi
 
-- Le glossaire compte 1591 entrées réparties en 27 catégories. Il est trié par catégorie, puis par ordre alphabétique de la VO.
+- Le glossaire compte 1592 entrées réparties en 27 catégories. Il est trié par catégorie, puis par ordre alphabétique de la VO.
 - "Imposé" : terme repris tel quel de ton glossaire de départ.
 - "VO conservée" : terme laissé en anglais. Depuis les décisions H17 et H19, les noms de factions, leurs mots-clés et les noms de combattants sont traduits, avec le terme anglais entre parenthèses à chaque occurrence.
 - "Tranché (Hn)" : point que tu as arbitré. "Voir Hn" : entrée qui découle de cette décision.
-- Les numéros de page cités sont ceux imprimés dans la VO (page du PDF = page imprimée + 1).
+- Les numéros de page cités sont ceux imprimés dans la VO (page du PDF = page imprimée + 1 jusqu'en v1.20 ; depuis la v1.21, la couverture est numérotée et la page imprimée est celle du PDF).
 - Majuscules : la VF garde les majuscules de la VO sur les termes de jeu. Les titres d'entrées (sorts, compétences, objets, rebondissements) ne prennent la majuscule qu'au premier mot, et au premier nom quand ils commencent par un article défini (La Chapelle, Le Coffre).
 
 ## Décisions prises (H1 à H22)
@@ -690,7 +690,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Delayed | Retardé | Scénarios : termes généraux | Ajout v1.20. Résultat 1-2 de la table des renforts (ex "No Sight, No Sound"). |
 | Deployment | Déploiement | Scénarios : termes généraux | Rubrique de scénario. |
 | Disruptor | Perturbateur | Scénarios : termes généraux | Ajout v1.20. Scénario VIII. |
-| domination mark | marque de domination | Scénarios : termes généraux | En v1.11, ne subsiste que dans les rebondissements 3, 4 et 5 du scénario III. |
+| domination mark | marque de domination | Scénarios : termes généraux | En v1.11 et v1.20, ne subsiste que dans les rebondissements 3, 4 et 5 du scénario III. Absent du livre depuis la v1.21 (remplacé par victory mark). |
 | drop (treasure) | lâcher | Scénarios : termes généraux |  |
 | During the Battle | Pendant la bataille | Scénarios : termes généraux | Rubrique de scénario. |
 | entry point | point d'entrée | Scénarios : termes généraux | Imposé. |
@@ -1118,7 +1118,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Rolling-Contraption | Engin roulant | Factions et combattants | Tranché (H19). Combattant des Vermineux. La VO écrit aussi "Rolling Contraptions" (p. 74). |
 | Rot Demon | Démon de la Pourriture | Factions et combattants | Tranché (H19). Combattant du Cloître gangrené. |
 | Rotling | Pourrisson | Factions et combattants | Tranché (H19). Combattant du Cloître gangrené. |
-| Shade | Ombre | Factions et combattants | Ajout v1.20. Cité par la règle Lieu de rassemblement ; aucun profil de ce nom dans la v1.20. |
+| Shade | Ombre | Factions et combattants | Ajout v1.20. Cité par la règle Lieu de rassemblement ; aucun profil de ce nom dans la v1.20. Absent du livre depuis la v1.21 (remplacé par Grave Wretch). |
 | Skeleton Guard | Garde squelette | Factions et combattants | Ajout v1.20. Guerrier squelette amélioré par l'Ossuaire (Cabales de la Mort). |
 | Skeleton Warrior | Guerrier squelette | Factions et combattants | Tranché (H19). Combattant des Cabales de la Mort. |
 | Sparkseer | Maître artificier | Factions et combattants | Tranché (H19). Combattant des Vermineux. |
@@ -1335,12 +1335,13 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Rat-Mutant List | Liste des Rats-mutants | Armureries et listes d'équipement | Armurerie des Vermineux. Reprend le nom du combattant. |
 | Sparkseer List | Liste des Artificiers | Armureries et listes d'équipement | Armurerie des Vermineux. Reprend le nom du combattant. |
 | Spectral Armoury | Armurerie spectrale | Armureries et listes d'équipement | Ajout v1.20. Armurerie des Spectres de la Nuit. |
-| Vermin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement | Ajout du lot 07. Variante de "Verminkin Armoury" employée dans les titres des p. 78 à 80. Voir H17. |
-| Verminkin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement | Les titres des p. 78 à 80 écrivent "Vermin Armoury" : même VF. Voir H17. |
+| Vermin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement | Ajout du lot 07. Variante de "Verminkin Armoury" employée dans les titres des p. 78 à 80 jusqu'en v1.20. Absente du livre depuis la v1.21. Voir H17. |
+| Verminkin Armoury | Armurerie des Vermineux | Armureries et listes d'équipement | Jusqu'en v1.20, les titres des p. 78 à 80 écrivent "Vermin Armoury" : même VF. Voir H17. |
 | Witch Hunter List | Liste des Chasseurs de sorcières | Armureries et listes d'équipement | Ajout du lot 06. Variante de "Witch Hunters List" employée dans les parchemins (p. 68 et 70). |
 | Witch Hunters List | Liste des Chasseurs de sorcières | Armureries et listes d'équipement | Armurerie de la Guilde. Reprend le nom du combattant. La VO écrit aussi "Witch Hunter List". |
 | Wizard List | Liste des Magiciens | Armureries et listes d'équipement | Armurerie de la Guilde. Voir H18. |
 | Wraith List | Liste des Spectres | Armureries et listes d'équipement | Ajout v1.20. Armurerie spectrale. |
+| Wraith Ranged Weapon List | Liste des armes à distance des Spectres | Armureries et listes d'équipement | Ajout v1.21. Armurerie spectrale : l'Arbalète maudite, réservée au Spectre (*Wraith*). |
 | Wretch List | Liste des Misérables | Armureries et listes d'équipement | Ajout v1.20. Armurerie spectrale. |
 | Zombie Ogre List | Liste des Ogres zombies | Armureries et listes d'équipement | Armurerie de la Cabale. Reprend le nom du combattant. |
 
@@ -1366,7 +1367,7 @@ Entrées alignées sur la ligne directrice en dehors des points arbitrés, y com
 | Demonic Rot Strike | Frappe de pourriture démoniaque | Armes de corps à corps | Arme naturelle du Pourrisson. |
 | Dwarven Axe | Hache naine | Armes de corps à corps | Ajout v1.10. Relique 55. |
 | Ensorcelled Halberd | Hallebarde ensorcelée | Armes de corps à corps |  |
-| Ensorcelled Scythe | Faux ensorcelée | Armes de corps à corps | Ajout v1.20. Citée par la compétence Faucheur ; absente de l'Armurerie spectrale. |
+| Ensorcelled Scythe | Faux ensorcelée | Armes de corps à corps | Ajout v1.20. Citée par la compétence Faucheur ; absente de l'Armurerie spectrale. Absente du livre depuis la v1.21. |
 | Ensorcelled Weapon | Arme ensorcelée | Armes de corps à corps |  |
 | Executioner's Axe | Hache du bourreau | Armes de corps à corps | Ajout v1.20. Arme du Bourreau, non achetable. |
 | Flail | Fléau | Armes de corps à corps |  |

@@ -131,16 +131,36 @@ describe("origin profile limits", () => {
   });
 });
 
-describe("readings of the v1.20 text", () => {
-  it("the Banshee Witch costs 145, as in the fighters list (A62)", () => {
-    expect(profile("banshee-witch").cost).toBe(145);
+describe("readings of the v1.20 text, settled by v1.21", () => {
+  it("the Banshee Witch costs 135 and has a Blade value of 4+ (v1.21, A62)", () => {
+    expect(profile("banshee-witch").cost).toBe(135);
+    expect(profile("banshee-witch").stats.bl).toBe(4);
   });
 
-  it("the Flail and the Cursed Candelabra cost more in the Wretch List (A64)", () => {
+  it("the Flail and the Cursed Candelabra cost the same in every list (v1.21, A64)", () => {
     expect(wargearPrice(index, profile("wraith"), "flail")).toBe(14);
-    expect(wargearPrice(index, profile("grave-wretch"), "flail")).toBe(18);
+    expect(wargearPrice(index, profile("grave-wretch"), "flail")).toBe(14);
     expect(wargearPrice(index, profile("wraith-lord"), "cursed-candelabra")).toBe(15);
-    expect(wargearPrice(index, profile("grave-wretch"), "cursed-candelabra")).toBe(25);
+    expect(wargearPrice(index, profile("grave-wretch"), "cursed-candelabra")).toBe(15);
+  });
+
+  it("the Halberd is in the Wraith List (v1.21, A65)", () => {
+    expect(wargearPrice(index, profile("wraith"), "halberd")).toBe(34);
+    const w = withFighter(massacredHamlet(), "w1", { wargearIds: ["halberd"] });
+    expect(codes(w)).not.toContain("wargear.notAllowed");
+  });
+
+  it("only the Wraith reaches the Wraith Ranged Weapon List and its Cursed Crossbow (v1.21)", () => {
+    expect(profile("wraith").allowedWargearLists).toEqual(["wraith", "wraith-ranged"]);
+    const wraith = withFighter(massacredHamlet(), "w1", { wargearIds: ["cursed-crossbow"] });
+    expect(codes(wraith)).not.toContain("wargear.notAllowed");
+    const lord = withFighter(massacredHamlet(), "lord", { wargearIds: ["cursed-crossbow"] });
+    expect(codes(lord)).toContain("wargear.notAllowed");
+  });
+
+  it("the Banshee Matriarch and the Banshee Witch have the Banshee keyword (v1.21)", () => {
+    expect(profile("banshee-matriarch").keywords).toContain("banshee");
+    expect(profile("banshee-witch").keywords).toContain("banshee");
   });
 
   it("a Grave Wretch can carry the Cursed Candelabra of his own list, a Wraith cannot (A66)", () => {
@@ -151,15 +171,15 @@ describe("readings of the v1.20 text", () => {
     expect(codes(other)).toEqual(expect.arrayContaining(["wargear.notAllowed", "henchman.championItem"]));
   });
 
-  it("the Executioner and the Wraith Champion have no Wraith keyword (A61)", () => {
-    expect(profile("executioner").keywords).toEqual(["leader", "mercenary", "human", "witch-hunter"]);
-    expect(profile("wraith-champion").keywords).toEqual(["champion", "mercenary", "human"]);
+  it("the Executioner and the Wraith Champion are Wraiths and can pick Nachtwraith skills (v1.21, A61)", () => {
+    expect(profile("executioner").keywords).toEqual(["leader", "wraith", "undead", "fly"]);
+    expect(profile("wraith-champion").keywords).toEqual(["champion", "wraith", "undead", "fly"]);
     const w = withFighter(massacredHamlet(), "lord", {
       profileId: "executioner",
       wargearIds: ["executioners-axe"],
       skillIds: ["phantom-strike"],
     });
-    expect(codes(w)).toContain("skill.notEligible");
+    expect(codes(w)).not.toContain("skill.notEligible");
   });
 
   it("Spectral Guardian cannot be picked for a Leader (p. 154)", () => {
@@ -180,13 +200,14 @@ describe("Hollow Existence (v1.20, D14)", () => {
     expect(codes(w, "campaign")).toContain("experience.notGained");
   });
 
-  it("a keyword flagged in the common data still removes experience", () => {
+  it("a keyword flagged in the common data still removes experience (v1.21 keywords)", () => {
+    // Since v1.21 every Nachtwraith fighter is a Wraith: the Banshee keyword tells two profiles apart.
     const clone = cloneData();
-    const keyword = clone.common.keywords.find((k) => k.key === "wraith");
-    if (keyword === undefined) throw new Error("wraith keyword missing");
+    const keyword = clone.common.keywords.find((k) => k.key === "banshee");
+    if (keyword === undefined) throw new Error("banshee keyword missing");
     keyword.gainsNoExperience = true;
     const flagged = indexFaction(clone.common, faction);
-    expect(gainsNoExperience(flagged, profile("wraith"))).toBe(true);
+    expect(gainsNoExperience(flagged, profile("banshee"))).toBe(true);
     expect(gainsNoExperience(flagged, profile("executioner"))).toBe(false);
   });
 });

@@ -11,7 +11,7 @@
 All notable changes to this project are listed here. The format follows
 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project
 uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). The game rules
-version is given separately (playtest v1.20).
+version is given separately (playtest v1.21).
 
 ## [Unreleased]
 
@@ -20,6 +20,7 @@ version is given separately (playtest v1.20).
 - New faction: the Nachtwraiths ("Spectres de la Nuit"), with their 4 origins and strongholds, 12 fighters, Spectral Armoury, two spell lores and two skill tables (playtest v1.20). The book gives them no name table, so the random fighter name button is hidden for this faction.
 - Scenarios: new scenarios VIII, Burn the Witch, and IX, Rumours of Relics (playtest v1.20).
 - Rules reader: new "Spectres de la Nuit" and "Modifications de la v1.20" chapters.
+- Rules reader: new "Modifications de la v1.21" chapter.
 - Scenarios: new scenario VII, Ruined Halls, with its three twists and their search tables (playtest v1.11).
 - Rules reader: new "Modifications de la v1.11" chapter listing what playtest v1.11 changes.
 - Guild Mercenaries: random names now use the three tables of the book, male names, female names and surnames (a first name followed by a surname).
@@ -37,6 +38,10 @@ version is given separately (playtest v1.20).
 - The Blighted Cloister: Ram Horns become a weapon used after a charge, Black Blood and Vessel of Black Rot rewritten, Cloister Icon 15, Sling 12, Heavy Axe 42.
 - A Henchman can take an item of the Champion List when a list of his own scroll also holds it, without a warning.
 - Page numbers shown in the app follow the v1.20 book.
+- Move to the Black Death City playtest v1.21, a corrective release: French translation, glossary (1 new term) and data updated. The reader has the detail under "Modifications de la v1.21".
+- Nachtwraiths (v1.21): the Executioner and the Wraith Champion are Wraiths and can pick the faction skills; the Banshee Matriarch and the Banshee Witch have the Banshee keyword; the Banshee Witch costs 135 silver with a Blade value of 4+; the Halberd joins the Wraith List; the Cursed Crossbow moves to a new Wraith Ranged Weapon List that only the Wraith can use; Flail 14 silver and Cursed Candelabra 15 silver in the Wretch List; Place of Gathering recruits a Grave Wretch.
+- Scenario IX (v1.21): First to Arrive now adds 1 to the run rolls of the underdog in the first round. Scenario III: its twists score victory marks.
+- Page numbers shown in the app follow the v1.21 book, which numbers every page 1 later than v1.20.
 
 ### Fixed
 

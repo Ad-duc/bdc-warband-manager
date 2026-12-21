@@ -33,8 +33,9 @@ def clean(s):
 # the Guild name tables each add 2 pages before them. Since v1.20 scenarios
 # VIII and IX add 4 more pages; a faction that moved further (The Blighted
 # Cloister) or that is new (Nachtwraiths, typed with its v1.20 pages) gives
-# its own shift to Source.
-PAGE_SHIFT = 8
+# its own shift to Source. Since v1.21 the cover is numbered: every printed
+# page is 1 more than in v1.20, hence 9 here and 1 more in each faction shift.
+PAGE_SHIFT = 9
 
 
 def cap(s):

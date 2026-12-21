@@ -1125,3 +1125,5 @@ Les numéros de page sont ceux imprimés dans la VO v1.10, sauf pour les notes m
 - p. 111 et 112 (v1.20) : Regard hypnotique est remplacé (effet permanent en défense, sans jet opposé). Marche de la mort est remplacée (relance des jets de course des Squelettes à 12"). Toucher glacial passe avant Entraîner sous terre sur la page.
 - p. 118 à 120 (v1.20) : le Serviteur gagne Aux ordres du maître (*Master's Bidding*) ; la VO écrit "their leader" sans majuscule : "son Chef". Guerrier squelette, Zombie, Ogre zombie et Gargouille gagnent Existence creuse (*Hollow Existence*), imprimée après Inébranlable ; ils gardent le mot-clé Asservi (*Thrall*).
 - p. 121 (v1.20) : Loup sinistre, Pisteurs : la VO écrit désormais "includes a Dire Wolf" (coquille signalée en v1.10 corrigée).
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20.
+- p. 119 (v1.21) : Aux ordres du maître : "each time this fighter makes a melee attack" remplace "each time they make", sans effet en VF.

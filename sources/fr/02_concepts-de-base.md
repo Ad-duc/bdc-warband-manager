@@ -253,7 +253,7 @@ Chaque **arme** possède un profil qui détaille ses valeurs et ses traits d'arm
 |---|---|---|---|---|---|---|---|
 | Arbalète de poing (*Hand Crossbow*) | 12" | 1 | - | 1 | 1D6 | Rechargement (*Reload*) | 16 pa |
 | Arc long (*Longbow*) | 28" | 1 | -1 | 1D3 | 1D6 | Lourd (*Heavy*), À deux mains (*Two-handed*) | 26 pa |
-| Fusil long (*Long Rifle*) | 30" | 1 | -2 | 2 | 1D6+2 | Lourd (*Heavy*), Incident de tir (*Misfire*), À deux mains (*Two-handed*), Encombrant (*Unwieldy*) | 90 pa |
+| Fusil long (*Long Rifle*) | 30" | 1 | -2 | 2 | 1D6+2 | Lourd (*Heavy*), Incident de tir (*Misfire*), À deux mains (*Two-handed*) | 70 pa |
 
 ## Valeurs d'arme (*Weapon Values*)
 
@@ -522,3 +522,5 @@ Points relevés page par page :
 - p. 12 et 13 (v1.20) : "on their scroll" remplace "on their fighter profile", "Lore of Sanctioned Magic" remplace "Sanctioned Magic spell lore", "recruited" remplace "hired" et l'expérience de départ est celle du combattant "when recruited" : VF alignée. Les nombres écrits en toutes lettres ("one", "four", "seven") restent en chiffres en VF.
 - p. 14 (v1.20) : Portée : "from the attacking fighter" remplace "for a ranged attack".
 - p. 15 (v1.20) : les trois armures changent de place sur la page (Cuirasse, Armure de plates, Robe de protection), sans changement de texte ; l'ordre de la VF n'est pas modifié.
+- Ensemble du lot (v1.21) : depuis la v1.21, la VO numérote la couverture : chaque page imprimée porte le numéro de sa page du PDF, soit 1 de plus qu'en v1.20.
+- p. 15 (v1.21) : dans le tableau d'exemple, le Fusil long perd Encombrant et passe à 70 pa (ex 90 pa), comme dans l'Armurerie de la Guilde ; le coût de l'Épée (18 pa), absent du texte extrait de la v1.20, est imprimé.
