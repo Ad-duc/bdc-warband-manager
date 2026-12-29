@@ -314,6 +314,61 @@
     white-space: nowrap;
     pointer-events: none;
   }
+  /* Battlefield map of a scenario, drawn with the text colour of the page */
+  .reader-content .reader-figure {
+    margin: 1rem auto;
+    max-width: 26rem;
+  }
+  .scenario-map {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: inherit;
+  }
+  .scenario-map .map-edge {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 0.3;
+  }
+  .scenario-map .map-grid {
+    stroke: currentColor;
+    stroke-width: 0.05;
+    opacity: 0.35;
+  }
+  .scenario-map .map-zone,
+  .scenario-map .map-area {
+    fill: currentColor;
+    fill-opacity: 0.22;
+    stroke: currentColor;
+    stroke-width: 0.12;
+  }
+  .scenario-map .map-street {
+    fill: currentColor;
+    fill-opacity: 0.1;
+    stroke: currentColor;
+    stroke-width: 0.08;
+  }
+  .scenario-map .map-measure {
+    stroke: currentColor;
+    stroke-width: 0.12;
+    stroke-dasharray: 0.5 0.35;
+  }
+  .scenario-map .map-arrow,
+  .scenario-map .map-marker {
+    fill: currentColor;
+  }
+  .scenario-map text {
+    fill: currentColor;
+  }
+  .scenario-map .map-label {
+    font-family: var(--font-gothic);
+    font-size: 1.7px;
+  }
+  .scenario-map .map-dimension {
+    font-family: var(--font-body);
+    font-size: 1.35px;
+    font-weight: 700;
+  }
   /* Feedback link under each heading, to a pre-filled GitHub issue */
   .reader-content .reader-feedback {
     margin: -0.75rem 0 0.25rem;

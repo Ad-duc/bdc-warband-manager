@@ -27,6 +27,7 @@ import { editUrl, issueUrl, trimQuote, type FeedbackTarget } from "./feedback.ts
 import { renderChapter, type Heading, type RenderedChapter } from "./markdown.ts";
 import { loadGlossary, type Glossary } from "./original-terms.ts";
 import { RulesSearch, SearchField } from "./RulesSearch.tsx";
+import { scenarioMapSvg } from "./scenario-maps.ts";
 
 interface Selected {
   text: string;
@@ -52,6 +53,15 @@ function render(chapter: Chapter, markdown: string, glossary: Glossary, t: TFunc
   return renderChapter(markdown, {
     originalTerms: "tooltip",
     glossary,
+    // Battlefield maps of the scenarios, each above its written legend.
+    ...(chapter.id === "scenarios"
+      ? {
+          figure: (index: number, description: string) => {
+            const html = scenarioMapSvg(index + 1, description);
+            return html === undefined ? undefined : { html, keepLegend: true };
+          },
+        }
+      : {}),
     feedbackLink: (heading) => ({
       href: issueUrl(targetFor(chapter, heading)),
       text: t("reader.feedback.link"),

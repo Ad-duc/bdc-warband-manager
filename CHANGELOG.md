@@ -17,6 +17,9 @@ version is given separately (playtest v1.21).
 
 ### Added
 
+- Rules print view: the printed French rules now follow the original book (cover with the logo, epigraph page, table of contents, a title page for each chapter, numbered pages) and are about 160 pages long instead of 290. Three options add the translation appendices: translator's notes at the end of each chapter, change logs, glossary.
+- Rules print view: two "Save as PDF" buttons download ready-made files (the book alone, or the complete edition), with a paginated, clickable table of contents.
+- Scenarios: the battlefield map of each of the nine scenarios is redrawn from the measurements of the rules, in the rules reader and in the printed book, in place of its written description.
 - New faction: the Nachtwraiths ("Spectres de la Nuit"), with their 4 origins and strongholds, 12 fighters, Spectral Armoury, two spell lores and two skill tables (playtest v1.20). The book gives them no name table, so the random fighter name button is hidden for this faction.
 - Scenarios: new scenarios VIII, Burn the Witch, and IX, Rumours of Relics (playtest v1.20).
 - Rules reader: new "Spectres de la Nuit" and "Modifications de la v1.20" chapters.
@@ -45,6 +48,7 @@ version is given separately (playtest v1.21).
 
 ### Fixed
 
+- Rules reader: the introduction quoted playtest v1.20 instead of v1.21; the legend of the scenario IX map measured the vaults from the battlefield edges instead of the centre, and the scenario V map named "The Holding" instead of "The Ruined Holding".
 - Group campaigns: a battle of scenario VII or later could not be saved from the battle assistant; any scenario of the book is now accepted.
 
 ## [1.4.0] - 2026-11-11

@@ -17,6 +17,9 @@ La version des règles du jeu est indiquée à part (version de test 1.21).
 
 ### Ajouté
 
+- Impression des règles : les règles en français imprimées suivent désormais le livre original (couverture avec le logo, page d'épigraphe, sommaire, page de titre pour chaque chapitre, pages numérotées) et font environ 160 pages au lieu de 290. Trois options ajoutent les annexes de la traduction : notes du traducteur à la fin de chaque chapitre, journaux des modifications, glossaire.
+- Impression des règles : deux boutons "Enregistrer en PDF" téléchargent des fichiers prêts à l'emploi (le livre seul, ou l'édition complète), avec un sommaire paginé et cliquable.
+- Scénarios : la carte du champ de bataille de chacun des neuf scénarios est redessinée à partir des cotes des règles, dans la liseuse et dans le livre imprimé, à la place de sa description écrite.
 - Nouvelle faction : les Spectres de la Nuit (Nachtwraiths), avec leurs 4 origines et repaires, 12 combattants, l'Armurerie spectrale, deux domaines de magie et deux tables de compétences (version de test 1.20). Le livre ne leur donne pas de table de noms : le bouton de nom au hasard des combattants est masqué pour cette faction.
 - Scénarios : nouveaux scénarios VIII, Brûlez la sorcière, et IX, Rumeurs de reliques (version de test 1.20).
 - Liseuse des règles : nouveaux chapitres "Spectres de la Nuit" et "Modifications de la v1.20".
@@ -45,6 +48,7 @@ La version des règles du jeu est indiquée à part (version de test 1.21).
 
 ### Corrigé
 
+- Liseuse des règles : l'introduction citait la version de test v1.20 au lieu de v1.21 ; la légende de la carte du scénario IX mesurait les chambres fortes depuis les bords du champ de bataille au lieu du centre, et celle du scénario V nommait "La Possession" au lieu de "La Possession en ruine".
 - Campagnes de groupe : une bataille du scénario VII ou d'un scénario suivant ne pouvait pas être enregistrée depuis l'assistant de bataille ; tous les scénarios du livre sont désormais acceptés.
 
 ## [1.4.0] - 2026-11-11

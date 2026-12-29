@@ -123,12 +123,54 @@ test("the print view lists every chapter in book order", async ({ page }) => {
   const book = page.getByTestId("rules-book");
   await expect(book).toBeVisible();
   await expect(book.getByText("Règles de la version de test 1.21", { exact: true })).toBeVisible();
-  await expect(page.getByTestId("rules-book-chapter")).toHaveCount(18);
-  await expect(
-    page.getByTestId("rules-book-chapter").nth(2).getByRole("heading", { level: 1 }),
-  ).toContainText("Chapitre 2 - Batailles");
+  await expect(book.getByText("Traduction française", { exact: true })).toBeVisible();
+  await expect(book.getByRole("img")).toHaveCount(9);
+  // Book edition by default: the twelve rules chapters, as in the original.
+  const chapters = page.getByTestId("rules-book-chapter");
+  await expect(chapters).toHaveCount(12);
+  await expect(chapters.nth(2).getByRole("heading", { level: 1 })).toContainText("Chapitre 2 - Batailles");
+  await expect(chapters.nth(2).locator(".rules-book-opener-numeral")).toHaveText("II");
+  await expect(book.getByRole("heading", { name: "Notes du traducteur" })).toHaveCount(0);
   await expect(book.locator(".reader-feedback")).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Imprimer" })).toBeEnabled();
+
+  // Each appendix of the translation can be added.
+  await page.getByRole("checkbox", { name: /^Notes du traducteur/ }).check();
+  await expect(book.getByRole("heading", { name: "Notes du traducteur" })).toHaveCount(12);
+  await page.getByRole("checkbox", { name: /^Journaux des modifications/ }).check();
+  await expect(chapters).toHaveCount(17);
+  await page.getByRole("checkbox", { name: /^Glossaire VO - VF/ }).check();
+  await expect(chapters).toHaveCount(18);
+  await expect(book.getByRole("navigation", { name: "Sommaire" }).getByRole("listitem")).toHaveCount(18);
+  await page.getByRole("checkbox", { name: /^Glossaire VO - VF/ }).uncheck();
+  await expect(chapters).toHaveCount(17);
+
+  // Without the ready-made files (local build), the page says how to get a PDF.
+  await expect(page.getByRole("link", { name: /Enregistrer en PDF/ })).toHaveCount(0);
+  await expect(page.getByText(/fichiers PDF prêts à l'emploi ne sont pas disponibles/)).toBeVisible();
   await page.getByRole("link", { name: "Retour au lecteur" }).click();
   await expect(page).toHaveURL(/#\/rules$/);
+});
+
+test("the print view offers the ready-made PDF files when they are published", async ({ page }) => {
+  await page.route("**/downloads/*.pdf", (route) =>
+    route.fulfill({ status: 200, contentType: "application/pdf", body: "%PDF-1.4" }),
+  );
+  await page.goto("./#/rules/print");
+  const bookPdf = page.getByRole("link", { name: "Enregistrer en PDF (livre)" });
+  await expect(bookPdf).toBeVisible();
+  await expect(bookPdf).toHaveAttribute("href", /downloads\/black-death-city-regles-fr-livre\.pdf$/);
+  await expect(page.getByRole("link", { name: "Enregistrer en PDF (édition complète)" })).toHaveAttribute(
+    "href",
+    /downloads\/black-death-city-regles-fr-complet\.pdf$/,
+  );
+  await expect(page.getByText(/fichiers PDF prêts à l'emploi ne sont pas disponibles/)).toHaveCount(0);
+});
+
+test("the scenarios chapter shows a map for each scenario, above its legend", async ({ page }) => {
+  await page.goto("./#/rules/scenarios");
+  const maps = page.locator(".reader-figure svg");
+  await expect(maps).toHaveCount(9);
+  await expect(maps.first()).toHaveAttribute("aria-label", /carte du champ de bataille/);
+  await expect(page.getByText('12", rayon de la zone du coin supérieur gauche').first()).toBeVisible();
 });

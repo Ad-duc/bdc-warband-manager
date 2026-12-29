@@ -67,6 +67,7 @@ npm run test:e2e            # Playwright, Chromium and Firefox, with axe-core
 npm run test:mutation       # Stryker on src/rules, about 20 minutes, report in reports/mutation/
 npm run generate:data       # rebuild verminkin, death-covens, the-blighted-cloister, nachtwraiths
 npm run fix:dice            # write every die with its count (1D6)
+npm run build:pdf           # PDF files of the French rules into dist/downloads/ (after a build)
 npm run format              # Prettier on the whole repository
 ```
 

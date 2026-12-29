@@ -60,7 +60,7 @@ describe("chapters", () => {
   });
 
   it("reports a missing file", async () => {
-    await expect(loadChapter({ id: "x", file: "99_missing.md", title: "X" })).rejects.toThrow(
+    await expect(loadChapter({ id: "x", file: "99_missing.md", title: "X", kind: "rules" })).rejects.toThrow(
       "99_missing.md",
     );
   });
