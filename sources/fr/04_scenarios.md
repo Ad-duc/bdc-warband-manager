@@ -564,7 +564,7 @@ Sinon, la bataille prend fin quand une bande (*warband*) part en déroute (*flee
 - 6", rayon de la zone du coin supérieur gauche
 - 8", largeur du carré central
 - 8", hauteur du carré central
-- La Possession (*The Holding*), sous le carré central
+- La Possession en ruine (*The Ruined Holding*), sous le carré central
 - 6", rayon de la zone du coin inférieur droit
 
 ### Rebondissements (*Twists*) - 1D6
@@ -1026,12 +1026,12 @@ Si la bataille prend fin alors qu'une chambre forte (*vault*) n'a pas encore ét
 
 **+5 Ouvrir une chambre forte (*Opening a Vault*).** Un combattant (*fighter*) gagne 5 d'expérience bonus (*bonus experience*) s'il était à 3" ou moins d'une chambre forte (*vault*) revendiquée (*claim*) par sa bande (*warband*) au moment où elle a été ouverte.
 
-[Schéma : carte du champ de bataille (*battlefield*), vue de dessus. Deux zones en quart de cercle sont tracées dans deux coins diagonalement opposés. Deux cercles sont placés sur l'autre diagonale, de part et d'autre du centre.]
+[Schéma : carte du champ de bataille (*battlefield*), vue de dessus. Deux zones en quart de cercle sont tracées dans deux coins diagonalement opposés. Deux chambres fortes sont placées de part et d'autre du centre, l'une en haut à droite, l'autre en bas à gauche.]
 
 - Point d'entrée (*Entry Point*), dans le coin supérieur gauche et dans le coin inférieur droit
 - 12", rayon de chacune des deux zones
 - Chambre forte (*Vault*), chacun des deux cercles
-- 8", distance de chaque chambre forte (*vault*) aux deux bords du champ de bataille (*battlefield edge*) les plus proches
+- 8", distance horizontale et distance verticale de chaque chambre forte (*vault*) au centre du champ de bataille (*centre of the battlefield*)
 
 ### Rebondissements (*Twists*) - 1D6
 
