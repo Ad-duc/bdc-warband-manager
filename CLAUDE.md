@@ -29,7 +29,8 @@ in `RULES_ASSUMPTIONS.md` (ids `A..` and `D..`, referred to by the tests).
 | Any other change                           | `CONTRIBUTING.md` (workflow and conventions) |
 
 The "Hard rules" of `docs/RULES_UPDATE.md` override any other habit for the
-first two: pull request only, never merge, never invent a rule, no AI
+first two: pull request only, no merge outside step 5.1 of the rules
+procedure, never invent a rule, no AI
 mention, no typographic characters, commits authored by the owner without
 trailers.
 
@@ -150,7 +151,9 @@ Branch naming, commit style and the pull request routine are detailed in
   (pushing tags, deleting remote branches): report it to Adrien with the steps
   to do it on GitHub, never work around the restriction.
 - Never rewrite history, force push or merge a pull request without an
-  explicit request from Adrien naming the action.
+  explicit request from Adrien naming the action. Single exception: the rules
+  watcher merges its own pull request under the conditions of step 5.1 of
+  `docs/RULES_UPDATE.md`.
 - The CI (`.github/workflows/ci.yml`) runs every check and the e2e tests, and
   deploys `main` to GitHub Pages. `mutation.yml` runs Stryker every Monday
   and on demand.

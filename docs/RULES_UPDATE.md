@@ -3,7 +3,7 @@
   Role:     Procedure followed by the weekly rules watcher (scheduled agent run)
             and by any maintainer when a new Black Death City rules version is
             published: detect, fetch, compare, translate, update the data,
-            test, open a pull request.
+            test, open a pull request, merge it when every check is green.
   Author:   Adrien Duclaud
   Created:  2026-10-12
   License:  MIT
@@ -26,8 +26,9 @@ committed (over 100 MB, GitHub limit): only their extracted text is.
 
 ## Hard rules
 
-1. Never push to `main`, never force push, never merge. Every change goes
-   through a pull request that Adrien reviews and merges.
+1. Never push to `main`, never force push. Every change goes through a pull
+   request. The watcher merges its own pull request only when every condition
+   of step 5.1 holds; in any other case Adrien reviews and merges it.
 2. Never invent a rule. When the new text is ambiguous, contradicts itself or
    leaves a gap ("pg xx", blank value), keep the data open, write an entry in
    `RULES_ASSUMPTIONS.md` and list it under "Questions" in the pull request.
@@ -196,6 +197,47 @@ Fichiers touchés`.
 6. Vérifications: the commands run and their result.
 7. Reminder: "Copier `sources/fr/` dans le dossier Nextcloud Traduction FR
    après fusion" (the Nextcloud folder is not updated by the watcher).
+8. Fusion: "Fusion automatique" when step 5.1 applies, otherwise "En attente
+   de relecture" with the condition that failed.
+
+### 5.1 Merge when everything is green
+
+Adrien asked for the site to follow the rules without waiting for him
+(decision of 2026-12-15). The watcher merges a pull request it opened with
+this procedure when all of the following hold, and only then:
+
+- the branch is `rules/v<version>` or `rules-watch/<yyyy-mm-dd>`, the base is
+  `main` and the pull request is not a draft;
+- the branch starts from `main` and holds only the commits of this run: it is
+  not stacked on another open pull request (an earlier rules version still
+  waiting for Adrien, for example), whose commits would be merged with it.
+  Check that `git log --format=%H origin/main..HEAD` lists nothing that is
+  also in the branch of another open pull request;
+- the "Questions" section is empty: no ambiguity, no gap, no contradiction
+  was found, and no reading was added to `RULES_ASSUMPTIONS.md` apart from
+  the `Dnn` entry "Move to playtest v<version> (data)";
+- no validated glossary term was changed, and no generator, schema, test
+  threshold or check was weakened to make the run pass;
+- every command of step 4 passed locally;
+- the "CI" workflow finished with `success` on the last commit of the branch,
+  and GitHub reports the pull request as mergeable without conflict.
+
+```bash
+SHA=$(git rev-parse HEAD)
+gh api "repos/Ad-duc/bdc-warband-manager/commits/$SHA/check-runs" \
+  --jq '.check_runs[] | "\(.name) \(.status) \(.conclusion)"'   # poll every minute, 45 minutes at most
+gh api -X PUT "repos/Ad-duc/bdc-warband-manager/pulls/$N/merge" \
+  -f merge_method=merge -f sha="$SHA"
+```
+
+After the merge, wait for the "CI" run of `main` (it deploys GitHub Pages)
+and report its result. If it fails, do not revert and do not push a fix to
+`main`: report the failure and the run link to Adrien.
+
+When one condition fails, or when the CI is still running after 45 minutes,
+leave the pull request open, name the condition in its body and in the run
+summary, and stop. A pull request opened by anything else than this
+procedure is never merged by the watcher.
 
 ## 6. Secondary changes only (exit 11)
 
