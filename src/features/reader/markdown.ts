@@ -9,7 +9,8 @@
  *              out of the text: kept as a tooltip on the French term (rules
  *              reader) or removed (print view). Optionally, a feedback link
  *              after each heading (rules reader), built from the heading and
- *              its line.
+ *              its line. Optionally, a drawing in place of a diagram
+ *              description ("[Schéma : ...]" paragraph).
  * Author:      Adrien Duclaud
  * Created:     2026-10-12
  * License:     MIT
@@ -54,7 +55,23 @@ export interface RenderOptions {
   originalTerms?: OriginalTermsMode;
   /** Glossary used to find the French words of each original term. */
   glossary?: Glossary;
+  /**
+   * Drawing for the diagram descriptions of the chapter: called for each
+   * "[Schéma : ...]" paragraph with its 0-based rank and its plain text.
+   * A returned figure takes the place of the paragraph; without `keepLegend`
+   * the list that follows it (the legend) is dropped as well.
+   */
+  figure?: (index: number, description: string) => Figure | undefined;
 }
+
+export interface Figure {
+  /** Trusted markup of the drawing (an inline SVG). */
+  html: string;
+  keepLegend?: boolean;
+}
+
+/** Start of a diagram description in the translation. */
+const DIAGRAM = /^\[Schéma\s?:/;
 
 interface OriginalTermToken {
   type: "originalTerm";
@@ -73,6 +90,9 @@ const ESCAPES: Record<string, string> = {
   '"': "&quot;",
   "'": "&#39;",
 };
+
+/** Placeholder of a figure in the rendered text (letters only: left as is by Markdown). */
+const FIGURE_MARK = "bdcfigureplaceholder";
 
 /** Headers of a cost column, as written in the French translation. */
 const COST_HEADERS = new Set(["Coût", "Pièces d'argent", "Prix"]);
@@ -103,7 +123,7 @@ export function slugify(text: string): string {
 }
 
 export function renderChapter(markdown: string, options: RenderOptions = {}): RenderedChapter {
-  const { prefix = "s", feedbackLink, originalTerms = "hide", glossary } = options;
+  const { prefix = "s", feedbackLink, originalTerms = "hide", glossary, figure } = options;
   const { text: source, terms } = markOriginalTerms(withDiceCount(markdown), originalTerms, glossary);
   const used = new Map<string, number>();
   const sections: Section[] = [];
@@ -187,6 +207,37 @@ export function renderChapter(markdown: string, options: RenderOptions = {}): Re
     lines.set(token, line);
     line += (token.raw.match(/\n/g) ?? []).length;
   }
-  const html = marked.parser(tokens);
+
+  // Diagram descriptions that have a drawing: the paragraph becomes a
+  // placeholder, swapped for the figure once the chapter is rendered (raw
+  // HTML is escaped by the renderer, so the markup cannot go through it).
+  const figures: string[] = [];
+  if (figure !== undefined) {
+    let rank = 0;
+    for (let at = 0; at < tokens.length; at += 1) {
+      const token = tokens[at];
+      if (token?.type !== "paragraph" || !DIAGRAM.test(token.raw)) continue;
+      const drawing = figure(rank, plainHeading(token.raw.trim().replace(/^\[|\]$/g, "")));
+      rank += 1;
+      if (drawing === undefined) continue;
+      const mark = `${FIGURE_MARK}${figures.length}`;
+      figures.push(drawing.html);
+      tokens[at] = {
+        type: "paragraph",
+        raw: mark,
+        text: mark,
+        tokens: [{ type: "text", raw: mark, text: mark }],
+      };
+      if (drawing.keepLegend === true) continue;
+      let next = at + 1;
+      while (tokens[next]?.type === "space") next += 1;
+      if (tokens[next]?.type === "list") tokens.splice(at + 1, next - at);
+    }
+  }
+
+  let html = marked.parser(tokens);
+  figures.forEach((markup, index) => {
+    html = html.replace(`<p>${FIGURE_MARK}${index}</p>`, `<figure class="reader-figure">${markup}</figure>`);
+  });
   return { html, sections, headings };
 }

@@ -16,28 +16,71 @@ export interface Chapter {
   file: string;
   /** Short French title for the navigation. */
   title: string;
+  /**
+   * Part of the book: the rules themselves (as in the original), a change
+   * log of the translation, or the glossary. The print view leaves the last
+   * two out unless they are asked for.
+   */
+  kind: ChapterKind;
 }
+
+export type ChapterKind = "rules" | "journal" | "glossary";
 
 /** Book order: introduction, chapters, factions, reference, change log, glossary. */
 export const CHAPTERS: readonly Chapter[] = [
-  { id: "introduction", file: "01_introduction.md", title: "Introduction" },
-  { id: "concepts-de-base", file: "02_concepts-de-base.md", title: "Concepts de base" },
-  { id: "batailles", file: "03_batailles.md", title: "Batailles" },
-  { id: "scenarios", file: "04_scenarios.md", title: "Scénarios" },
-  { id: "bandes", file: "05_bandes-regles-generales.md", title: "Bandes : règles générales" },
-  { id: "guild-mercenaries", file: "06_guild-mercenaries.md", title: "Mercenaires de la Guilde" },
-  { id: "verminkin", file: "07_verminkin.md", title: "Vermineux" },
-  { id: "death-covens", file: "08_death-covens.md", title: "Cabales de la Mort" },
-  { id: "the-blighted-cloister", file: "09_the-blighted-cloister.md", title: "Le Cloître gangrené" },
-  { id: "nachtwraiths", file: "13_nachtwraiths.md", title: "Spectres de la Nuit" },
-  { id: "campagnes", file: "12_campagne.md", title: "Campagnes" },
-  { id: "reference", file: "10_aide-de-jeu.md", title: "Référence" },
-  { id: "journal-1-21", file: "11_journal-modifications-1.21.md", title: "Modifications de la v1.21" },
-  { id: "journal-1-20", file: "11_journal-modifications-1.20.md", title: "Modifications de la v1.20" },
-  { id: "journal-1-11", file: "11_journal-modifications-1.11.md", title: "Modifications de la v1.11" },
-  { id: "journal-1-10", file: "11_journal-modifications-1.10.md", title: "Modifications de la v1.10" },
-  { id: "journal-1-03", file: "11_journal-modifications-1.03.md", title: "Modifications de la v1.03" },
-  { id: "glossaire", file: "00_glossaire.md", title: "Glossaire VO - VF" },
+  { id: "introduction", file: "01_introduction.md", title: "Introduction", kind: "rules" },
+  { id: "concepts-de-base", file: "02_concepts-de-base.md", title: "Concepts de base", kind: "rules" },
+  { id: "batailles", file: "03_batailles.md", title: "Batailles", kind: "rules" },
+  { id: "scenarios", file: "04_scenarios.md", title: "Scénarios", kind: "rules" },
+  { id: "bandes", file: "05_bandes-regles-generales.md", title: "Bandes : règles générales", kind: "rules" },
+  {
+    id: "guild-mercenaries",
+    file: "06_guild-mercenaries.md",
+    title: "Mercenaires de la Guilde",
+    kind: "rules",
+  },
+  { id: "verminkin", file: "07_verminkin.md", title: "Vermineux", kind: "rules" },
+  { id: "death-covens", file: "08_death-covens.md", title: "Cabales de la Mort", kind: "rules" },
+  {
+    id: "the-blighted-cloister",
+    file: "09_the-blighted-cloister.md",
+    title: "Le Cloître gangrené",
+    kind: "rules",
+  },
+  { id: "nachtwraiths", file: "13_nachtwraiths.md", title: "Spectres de la Nuit", kind: "rules" },
+  { id: "campagnes", file: "12_campagne.md", title: "Campagnes", kind: "rules" },
+  { id: "reference", file: "10_aide-de-jeu.md", title: "Référence", kind: "rules" },
+  {
+    id: "journal-1-21",
+    file: "11_journal-modifications-1.21.md",
+    title: "Modifications de la v1.21",
+    kind: "journal",
+  },
+  {
+    id: "journal-1-20",
+    file: "11_journal-modifications-1.20.md",
+    title: "Modifications de la v1.20",
+    kind: "journal",
+  },
+  {
+    id: "journal-1-11",
+    file: "11_journal-modifications-1.11.md",
+    title: "Modifications de la v1.11",
+    kind: "journal",
+  },
+  {
+    id: "journal-1-10",
+    file: "11_journal-modifications-1.10.md",
+    title: "Modifications de la v1.10",
+    kind: "journal",
+  },
+  {
+    id: "journal-1-03",
+    file: "11_journal-modifications-1.03.md",
+    title: "Modifications de la v1.03",
+    kind: "journal",
+  },
+  { id: "glossaire", file: "00_glossaire.md", title: "Glossaire VO - VF", kind: "glossary" },
 ];
 
 const loaders = import.meta.glob<string>("../../../sources/fr/[0-9][0-9]_*.md", {

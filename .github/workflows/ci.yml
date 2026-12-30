@@ -1,6 +1,7 @@
 # File:     .github/workflows/ci.yml
 # Role:     Continuous integration: type check, lint, format, data and i18n
-#           checks, unit tests, then end-to-end tests on Chromium and Firefox.
+#           checks, unit tests, then end-to-end tests on Chromium and Firefox,
+#           and the PDF files of the French rules (scripts/build-rules-pdf.ts).
 #           On main, the build is published to GitHub Pages.
 # Author:   Adrien Duclaud
 # Created:  2026-10-12
@@ -40,6 +41,8 @@ jobs:
       - run: npm run test:coverage
       - run: npx playwright install --with-deps chromium firefox
       - run: npm run test:e2e
+      # PDF files of the French rules, added to the build made by the e2e tests
+      - run: npm run build:pdf
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main'
         with:

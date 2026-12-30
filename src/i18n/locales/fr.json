@@ -642,15 +642,30 @@
     },
     "print": {
       "title": "Imprimer les règles en français",
-      "intro": "L'ensemble de la traduction, dans l'ordre du livre : page de titre, sommaire puis les douze chapitres sur deux colonnes, en noir sur blanc.",
-      "help": "Format A4 portrait, échelle 100 %. Le livre complet fait environ 200 pages : vérifiez le nombre de pages dans l'aperçu du navigateur, imprimez en recto verso si votre imprimante le permet. Le navigateur peut aussi enregistrer le résultat en PDF.",
+      "intro": "Le livre des règles en français, mis en page comme l'original : couverture, épigraphe, sommaire, puis chaque chapitre ouvert par sa page de titre, texte sur deux colonnes, cartes des scénarios redessinées, en noir sur blanc.",
+      "help": "Format A4 portrait, échelle 100 %. Le livre seul fait environ 160 pages, l'édition complète environ 300 : vérifiez le nombre de pages dans l'aperçu du navigateur et imprimez en recto verso si votre imprimante le permet.",
       "back": "Retour au lecteur",
       "loading": "Préparation des chapitres...",
       "coverTitle": "Black Death City",
       "coverLabel": "Page de titre",
       "coverRules": "Règles de la version de test 1.21",
       "coverAuthor": "Par Sam Pearson",
-      "coverSource": "Imprimé depuis BDC Warband Manager, outil de fan non officiel : https://ad-duc.github.io/bdc-warband-manager/"
+      "coverSource": "Imprimé depuis BDC Warband Manager, outil de fan non officiel : https://ad-duc.github.io/bdc-warband-manager/",
+      "options": {
+        "legend": "Annexes de la traduction à ajouter au livre",
+        "translatorNotes": "Notes du traducteur et ajouts au glossaire, à la fin de chaque chapitre (environ 30 pages)",
+        "journals": "Journaux des modifications des versions 1.03 à 1.21 (environ 25 pages)",
+        "glossary": "Glossaire VO - VF (environ 85 pages)"
+      },
+      "pdf": {
+        "book": "Enregistrer en PDF (livre)",
+        "complete": "Enregistrer en PDF (édition complète)",
+        "help": "Les deux fichiers PDF sont prêts à l'emploi, avec pages numérotées et sommaire paginé : le livre seul, ou l'édition complète avec toutes les annexes. Pour une autre combinaison, cochez les annexes voulues puis utilisez Imprimer : le navigateur peut enregistrer le résultat en PDF.",
+        "unavailable": "Les fichiers PDF prêts à l'emploi ne sont pas disponibles ici (hors ligne ou version locale). Utilisez Imprimer : le navigateur peut enregistrer le résultat en PDF."
+      },
+      "coverTranslation": "Traduction française",
+      "epigraphLabel": "Épigraphe",
+      "chapterText": "{{title}} : texte du chapitre"
     },
     "feedback": {
       "notice": "Une faute, une règle mal traduite ? Proposez une correction depuis le lien sous chaque titre (sélectionnez d'abord le passage pour le citer), ou",

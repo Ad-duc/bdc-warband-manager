@@ -28,6 +28,7 @@
     "check:fast": "npm run typecheck && npm run format:check && npm run check:data && npm run check:i18n && npm run check:ui",
     "check": "npm run check:fast && npm run lint && npm run check:generated && npm run test:coverage",
     "build:glossary": "tsx scripts/build-glossary.ts",
+    "build:pdf": "tsx scripts/build-rules-pdf.ts",
     "generate:data": "tsx scripts/run-python.ts scripts/generators/generate.py",
     "check:generated": "tsx scripts/run-python.ts scripts/generators/generate.py --check",
     "fix:dice": "tsx scripts/run-python.ts scripts/generators/fix_dice.py",

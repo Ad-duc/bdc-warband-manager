@@ -44,7 +44,7 @@ règles et les nouveautés du jeu.
   fétiches, armes, armures et objets du jeu, regroupés dans des menus
   repliables puis par faction, avec un filtre par faction.
 - **Lire les règles en français** : la traduction complète, chapitre par
-  chapitre, avec sommaire, recherche dans tout le livre et glossaire VO-VF. Une faute, une règle mal
+  chapitre, avec sommaire, recherche dans tout le livre et glossaire VO-VF, à imprimer ou à enregistrer en PDF comme un livre. Une faute, une règle mal
   traduite ? Le lien "Proposer une correction" sous chaque titre ouvre un
   ticket GitHub déjà rempli (sélectionnez d'abord le passage pour le citer).
 - **Apprendre les règles en image** : le tutoriel rejoue pas à pas l'exemple
@@ -105,7 +105,7 @@ opened. Official game website:
 - Armoury and grimoire: every skill, signature spell, weapon, armour and
   item in collapsible menus, by faction.
 - French translation of the rules (with a link to report a correction on
-  GitHub), direction dice, read-only share links and JSON export.
+  GitHub, a printable book layout and ready-made PDF files), direction dice, read-only share links and JSON export.
 - Rules tutorial: the melee attack example of the book and a ranged attack
   house example, replayed step by step on a board seen from above.
 

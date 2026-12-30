@@ -642,15 +642,30 @@
     },
     "print": {
       "title": "Print the French rules",
-      "intro": "The whole translation in book order: title page, list of chapters, then the twelve chapters on two columns, black on white.",
-      "help": "A4 portrait, 100% scale. The whole book is about 200 pages: check the page count in the browser preview, print on both sides if your printer allows it. The browser can also save the result as a PDF.",
+      "intro": "The French rule book, laid out like the original: cover, epigraph, contents, then each chapter opened by its title page, text on two columns, redrawn scenario maps, black on white.",
+      "help": "A4 portrait, 100% scale. The book alone is about 160 pages, the complete edition about 300: check the page count in the browser preview and print on both sides if your printer allows it.",
       "back": "Back to the reader",
       "loading": "Preparing the chapters...",
       "coverTitle": "Black Death City",
       "coverLabel": "Title page",
       "coverRules": "Playtest rules v1.21",
       "coverAuthor": "By Sam Pearson",
-      "coverSource": "Printed from BDC Warband Manager, an unofficial fan tool: https://ad-duc.github.io/bdc-warband-manager/"
+      "coverSource": "Printed from BDC Warband Manager, an unofficial fan tool: https://ad-duc.github.io/bdc-warband-manager/",
+      "options": {
+        "legend": "Translation appendices to add to the book",
+        "translatorNotes": "Translator's notes and glossary additions, at the end of each chapter (about 30 pages)",
+        "journals": "Change logs of versions 1.03 to 1.21 (about 25 pages)",
+        "glossary": "English to French glossary (about 85 pages)"
+      },
+      "pdf": {
+        "book": "Save as PDF (book)",
+        "complete": "Save as PDF (complete edition)",
+        "help": "Both PDF files are ready to use, with numbered pages and a paginated table of contents: the book alone, or the complete edition with every appendix. For another combination, tick the appendices you want and use Print: the browser can save the result as a PDF.",
+        "unavailable": "The ready-made PDF files are not available here (offline or local version). Use Print: the browser can save the result as a PDF."
+      },
+      "coverTranslation": "French translation",
+      "epigraphLabel": "Epigraph",
+      "chapterText": "{{title}}: chapter text"
     },
     "feedback": {
       "notice": "A typo, a rule badly translated? Suggest a correction from the link under each heading (select the passage first to quote it), or",

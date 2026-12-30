@@ -1,9 +1,10 @@
 /*
  * File:        src/styles/rules-print.css
  * Role:        Book layout of the French rules for A4 paper (#/rules/print):
- *              a title page, the list of chapters, then each chapter on a new
- *              page with its text on two columns and its tables across the
- *              whole width. On screen the same layout is shown as a white
+ *              a cover, the epigraph, the list of chapters, then each chapter
+ *              opened by a title page, with its text on two columns and its
+ *              tables across the whole width. Printed pages are numbered at
+ *              the bottom (page margin box, where the browser supports it). On screen the same layout is shown as a white
  *              sheet; when printing, the frame of the application is hidden
  *              by print.css and the sheet fills the page.
  * Author:      Adrien Duclaud
@@ -25,14 +26,48 @@
   box-shadow: 0 0 0 2px var(--color-ink);
 }
 
-/* Title page */
+/* Cover */
 .rules-book-cover {
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
   min-height: 120mm;
   text-align: center;
   break-after: page;
+}
+.rules-book-cover-logo {
+  width: 70mm;
+  max-width: 60%;
+  height: auto;
+  margin: 0 0 8mm;
+}
+.rules-book-cover-translation {
+  font-size: 12pt;
+  font-style: italic;
+  margin: 0 0 16mm;
+}
+
+/* Epigraph: the quotation that opens the original, alone on its page */
+.rules-book-epigraph {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 80mm;
+  padding: 0 20mm;
+  text-align: center;
+  font-family: var(--font-hand);
+  font-size: 16pt;
+  line-height: 1.5;
+  break-after: page;
+}
+.rules-book-epigraph blockquote {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+.rules-book-epigraph p {
+  margin: 0 0 5mm;
 }
 .rules-book-cover-title {
   font-family: var(--font-gothic);
@@ -43,11 +78,11 @@
 .rules-book-cover-subtitle {
   font-family: var(--font-hand);
   font-size: 18pt;
-  margin: 0 0 10mm;
+  margin: 0 0 3mm;
 }
 .rules-book-cover-author {
   font-size: 14pt;
-  margin: 0 0 10mm;
+  margin: 0 0 12mm;
 }
 .rules-book-cover-note {
   font-size: 9pt;
@@ -60,10 +95,68 @@
   break-after: page;
 }
 .rules-book-toc ol {
-  list-style: decimal;
-  padding-left: 8mm;
+  list-style: none;
+  padding: 0;
   font-size: 12pt;
   line-height: 1.8;
+}
+.rules-book-toc li {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+}
+/* Dotted leader up to the page number (filled in the ready-made PDF files) */
+.rules-book-toc li::after {
+  content: "";
+  order: 1;
+  flex: 1;
+  border-bottom: 1px dotted var(--color-ink);
+}
+.rules-book-toc-page {
+  order: 2;
+  min-width: 8mm;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.rules-book-toc-page:empty {
+  display: none;
+}
+.rules-book-toc li:has(.rules-book-toc-page:empty)::after {
+  display: none;
+}
+
+/* Title page of a chapter: numeral, title, mood text and summary */
+.rules-book-opener {
+  padding: 30mm 18mm 0;
+  font-size: 11.5pt;
+  line-height: 1.5;
+  break-before: page;
+  break-after: page;
+}
+.rules-book-opener-numeral {
+  margin: 0 0 4mm;
+  text-align: center;
+  font-family: var(--font-gothic);
+  font-size: 54pt;
+  line-height: 1;
+}
+.rules-book-opener h1 {
+  margin: 0 0 12mm;
+  border-bottom: 2px solid var(--color-ink);
+  padding-bottom: 3mm;
+  text-align: center;
+  font-size: 30pt;
+}
+.rules-book-opener :where(p, ul, ol, blockquote) {
+  margin: 0 0 4mm;
+}
+.rules-book-opener :where(ul, ol) {
+  padding-left: 6mm;
+}
+.rules-book-opener blockquote {
+  border-left: 0;
+  padding: 0;
+  font-style: italic;
 }
 
 /* Chapters: two columns, tables and first-level titles across both */
@@ -128,6 +221,11 @@
 .rules-book-chapter .reader-table td {
   padding: 0.75mm 1.5mm;
 }
+.rules-book-chapter .reader-figure {
+  max-width: 78mm;
+  margin: 2mm auto 4mm;
+  break-inside: avoid;
+}
 .rules-book-chapter a {
   color: inherit;
   text-decoration: none;
@@ -142,8 +240,20 @@
   }
 }
 
+/* Printed pages of the book carry their number at the bottom. */
+@page rules {
+  size: A4 portrait;
+  margin: 12mm 12mm 16mm;
+  @bottom-center {
+    content: counter(page);
+    font-family: Georgia, serif;
+    font-size: 9pt;
+  }
+}
+
 @media print {
   .rules-book {
+    page: rules;
     width: auto;
     max-width: none;
     margin: 0;
@@ -152,6 +262,9 @@
   }
   .rules-book-cover {
     min-height: 240mm;
+  }
+  .rules-book-epigraph {
+    min-height: 220mm;
   }
   .rules-book-chapter {
     column-count: 2;

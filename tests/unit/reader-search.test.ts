@@ -22,7 +22,7 @@ import {
   search,
 } from "../../src/features/reader/search.ts";
 
-const CHAPTER: Chapter = { id: "test", file: "test.md", title: "Test" };
+const CHAPTER: Chapter = { id: "test", file: "test.md", title: "Test", kind: "rules" };
 
 const MARKDOWN = [
   "# Chapitre test",
