@@ -15,6 +15,8 @@ La version des règles du jeu est indiquée à part (version de test 1.21).
 
 ## [Non publié]
 
+## [1.5.0] - 2026-12-31
+
 ### Ajouté
 
 - Impression des règles : les règles en français imprimées suivent désormais le livre original (couverture avec le logo, page d'épigraphe, sommaire, page de titre pour chaque chapitre, pages numérotées) et font environ 160 pages au lieu de 290. Trois options ajoutent les annexes de la traduction : notes du traducteur à la fin de chaque chapitre, journaux des modifications, glossaire.
@@ -319,7 +321,8 @@ City.
   Celtiberian reste pour le titre de l'en-tête, le lecteur des règles et les
   feuilles imprimées.
 
-[Non publié]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.4.0...HEAD
+[Non publié]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.1.0...v1.2.0

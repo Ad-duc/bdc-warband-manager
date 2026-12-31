@@ -15,6 +15,8 @@ version is given separately (playtest v1.21).
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-31
+
 ### Added
 
 - Rules print view: the printed French rules now follow the original book (cover with the logo, epigraph page, table of contents, a title page for each chapter, numbered pages) and are about 160 pages long instead of 290. Three options add the translation appendices: translator's notes at the end of each chapter, change logs, glossary.
@@ -292,7 +294,8 @@ First complete release, built on the Black Death City playtest v1.03.
   use Trattatello, easier to read than Old Celtiberian. Old Celtiberian is
   kept for the header title, the rules reader and the printed sheets.
 
-[Unreleased]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/Ad-duc/bdc-warband-manager/compare/v1.1.0...v1.2.0
